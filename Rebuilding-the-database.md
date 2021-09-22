@@ -5,11 +5,12 @@ The import process will try to reimport all images, dark frames, timelapse video
 1. Delete the old sqlite DB at /var/lib/indi-allsky/indi-allsky.sqlite
 1. Remove the previous alembic migrations
 
-    rm alembic/versions/*.py
+        rm alembic/versions/*.py
 
 1. Recreate the DB with alembic
 
     alembic revision --autogenerate
+
     alembic upgrade head
 
 1. Restart indi-allsky.  This will recreate the camera ID in the database.
