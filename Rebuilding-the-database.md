@@ -9,13 +9,12 @@ The import process will try to reimport all images, dark frames, timelapse video
 
 1. Recreate the DB with alembic
 
-    alembic revision --autogenerate
-
-    alembic upgrade head
+        alembic revision --autogenerate
+        alembic upgrade head
 
 1. Restart indi-allsky.  This will recreate the camera ID in the database.
 1. Import data.  This can run concurrently with indi-allsky
 
-    ./allsky.py -c config.json dbImportImages
+        ./allsky.py -c config.json dbImportImages
 
 With a full 30 days of files, it can take about one hour to fully rebulid the database on Raspberry Pi 3 hardware.
