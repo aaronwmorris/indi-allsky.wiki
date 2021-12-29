@@ -1,6 +1,6 @@
 # General
 
-If you update indi-allsky, it may be necessary to upgrade the sqlite database schema.  The python library Alembic is used to manage the database models in code.
+If you update indi-allsky, it may be necessary to upgrade the sqlite database schema.  The python library [Alembic](https://alembic.sqlalchemy.org/) is used to manage the database models in code.
 
 1. Activate python virtual environment
 ```
