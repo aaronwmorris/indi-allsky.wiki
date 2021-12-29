@@ -6,7 +6,7 @@ If you update indi-allsky, it may be necessary to upgrade the sqlite database sc
 ```
 source virtualenv/indi-allsky/bin/activate
 ```
-1. [Backup](#backups)Backup the database
+1. [Backup](#backups) the database
 1. Run the database migration.
 ```
 alembic revision --autogenerate
