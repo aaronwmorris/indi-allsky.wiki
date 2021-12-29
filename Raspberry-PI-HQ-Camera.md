@@ -18,7 +18,7 @@ The camera port might need to be enabled for the HQ camera.  The setup.sh script
 
     sudo raspi-config nonint do_camera 0
 
-If you are running indi-allsky as a user other than pi, you also need to be member of the video group.  You must re-login to activate this change.
+If you are running indi-allsky as a user other than `pi`, you also need to be member of the `video` group.  You must re-login to activate this change.
 
     sudo usermod -a -G video "$USER"
 
