@@ -22,7 +22,7 @@ If you are running indi-allsky as a user other than `pi`, you also need to be me
 
     sudo usermod -a -G video "$USER"
 
-# Sony "Star Eater" Algorithm
+# DPC "Star Eater" Algorithm
 
 Defective Pixel Correction [DPC] is enabled by default on the Raspberry PI HQ camera (IMX477).  The setup.sh script automatically disables DPC and creates a system cronjob to disable at boot `/etc/cron.d/disable_star_eater`.
 
