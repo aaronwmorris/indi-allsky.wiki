@@ -14,7 +14,7 @@ indi-allsky will automatically take a 7s initial exposure to allow maximum expos
 
 # Raspberry PI Camera Port
 
-The camera port might need to be enabled for the HQ camera.  The setup.sh script performs the necessary configuration to enable the port.  Below is the manual command to enable the port.  A reboot will be necessary if the port needs to be enabled.
+The camera port might need to be enabled for the HQ camera.  The setup.sh script automatically performs the necessary configuration to enable the port.  Below is the manual command to enable the port.  A reboot will be necessary if the port needs to be enabled.
 
     sudo raspi-config nonint do_camera 0
 
@@ -24,7 +24,9 @@ If you are running indi-allsky as a user other than `pi`, you also need to be me
 
 # Sony "Star Eater" Algorithm
 
-Defective Pixel Correction [DPC] is enabled by default on the Raspberry PI HQ camera (IMX477).  DPC can be disabled with the following command
+Defective Pixel Correction [DPC] is enabled by default on the Raspberry PI HQ camera (IMX477).  The setup.sh script automatically disables DPC and creates a system cronjob to disable at boot `/etc/cron.d/disable_star_eater`.
+
+DPC can be disabled with the following command
 
     sudo vcdbg set imx477_dpc 0
 
