@@ -27,3 +27,14 @@ If you are running indi-allsky as a user other than `pi`, you also need to be me
 Defective Pixel Correction [DPC] is enabled by default on the Raspberry PI HQ camera (IMX477).  DPC can be disabled with the following command
 
     sudo vcdbg set imx477_dpc 0
+
+# Raspberry PI firmware update
+
+It may be necessary to update the raspberry pi firmwares to disable the "star eater" algorithm.  A reboot is necessary to complete this.
+
+```
+sudo rpi-update
+sudo reboot
+```
+
+* https://www.raspberrypi.com/documentation/computers/os.html#using-rpi-update
