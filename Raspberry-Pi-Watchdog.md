@@ -13,6 +13,7 @@ sudo tee /etc/systemd/system.conf.d/watchdog.conf <<EOF
 RuntimeWatchdogSec=10
 ShutdownWatchdogSec=10min 
 EOF
+
 ```
 
 Reboot!
