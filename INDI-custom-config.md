@@ -98,6 +98,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     },
     "SWITCHES" : {}
 }
+```
 
 ## Webcam resolution
 ```
