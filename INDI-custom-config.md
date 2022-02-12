@@ -1,0 +1,73 @@
+INDI provides a common interface for configuring astronomy equipment, but each device and vendor has custom options that can be configured via the custom INDI options.
+
+## INDI Debugging
+```
+{
+    "PROPERTIES" : {},
+    "SWITCHES" : {
+        "DEBUG" : {
+            "on"  : ["ENABLE"],
+            "off" : ["DISABLE"],
+        },
+        "DEBUG_LEVEL" : {
+            "on"  : ["DBG_ERROR", "DBG_WARNING", "DBG_SESSION", "DBG_DEBUG"],
+            "off" : ["DBG_EXTRA_1"],
+        },
+        "LOGGING_LEVEL" : {
+            "on"  : ["LOG_ERROR", "LOG_WARNING", "LOG_SESSION", "LOG_DEBUG"],
+            "off" : ["LOG_EXTRA_1"],
+        },
+        "LOG_OUTPUT" : {
+            "on"  : ["CLIENT_DEBUG", "FILE_DEBUG"],
+            "off" : [],
+        },
+    }
+}
+
+## ZWO 8-bit mode
+```
+{
+    "PROPERTIES" : {},
+    "SWITCHES" : {
+        "CCD_VIDEO_FORMAT" : {
+            "on"  : ["ASI_IMG_RAW8"],
+            "off" : ["ASI_IMG_RAW16"]
+        }
+    }
+}
+```
+
+## Svbony sv305 8-bit mode
+```
+{
+    "PROPERTIES" : {},
+    "SWITCHES" : {
+        "FRAME_FORMAT" : {
+            "on"  : ["FORMAT_RAW8"],
+            "off" : ["FORMAT_RAW12"]
+        }
+    }
+}
+```
+
+## Webcam resolution
+```
+{
+    "PROPERTIES" : {},
+    "SWITCHES" : {
+        "CAPTURE_VIDEO_SIZE" : {
+            "on" : ["1280x720"]
+        }
+}
+```
+
+```
+{
+    "PROPERTIES": {},
+    "SWITCHES": {
+        "V4L2_SIZE_DISCRETE": {
+            "on": ["1920x1080"]
+        }
+    }
+}
+```
