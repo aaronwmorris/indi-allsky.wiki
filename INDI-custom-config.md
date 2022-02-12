@@ -84,6 +84,21 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
+## CCD cooling
+```
+{
+    "PROPERTIES" : {
+        "CCD_TEMP_RAMP" : {
+            "RAMP_SLOPE"     : 2,
+            "RAMP_THRESHOLD" : 0.2
+        },
+        "CCD_TEMPERATURE" : {
+            "CCD_TEMPERATURE_VALUE" : -5.0
+        }
+    },
+    "SWITCHES" : {}
+}
+
 ## Webcam resolution
 ```
 {
