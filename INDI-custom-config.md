@@ -121,3 +121,16 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
+
+## CCD Simulator - Point at M13
+```
+{
+    "PROPERTIES" : {
+        "EQUATORIAL_PE" : {
+            "RA_PE"  : 16.7175,
+            "DEC_PE" : 36.4233
+        }
+    },
+    "SWITCHES" : {}
+}
+```
