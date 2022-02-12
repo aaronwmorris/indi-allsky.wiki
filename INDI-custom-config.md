@@ -69,6 +69,21 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
+## Canon resolution
+```
+{
+    "PROPERTIES" : {
+        "CCD_INFO" : {
+            "CCD_MAX_X" : 5184,
+            "CCD_MAX_Y" : 3456,
+            "CCD_PIXEL_SIZE" : 4.3,
+            "CCD_BITSPERPIXEL" : 16
+        }
+    },
+    "SWITCHES" : {}
+}
+```
+
 ## Webcam resolution
 ```
 {
