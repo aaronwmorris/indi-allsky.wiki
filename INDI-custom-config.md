@@ -23,6 +23,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
         },
     }
 }
+```
 
 ## ZWO 8-bit mode
 ```
