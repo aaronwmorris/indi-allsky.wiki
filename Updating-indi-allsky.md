@@ -3,15 +3,15 @@
 ```
 cd indi-allsky
 ```
-1. Pull the latest changes via git
+2. Pull the latest changes via git
 ```
 git pull origin master
 ```
-1. Re-run setup.sh to configure system
+3. Re-run setup.sh to configure system
 ```
 ./setup.sh
 ```
-1. Restart indi-allsky
+4. [Optional] Restart indi-allsky
 ```
 systemctl --user restart indi-allsky
 ```
