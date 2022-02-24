@@ -1,7 +1,7 @@
-Hardware:  Raspberry Pi 4
-OS: Raspbian 10
-Python: 3.7.3
-OpenCV:  opencv-python-headless 4.5.5.62
+* Hardware:  Raspberry Pi 4
+* OS: Raspbian 10
+* Python: 3.7.3
+* OpenCV:  opencv-python-headless 4.5.5.62
 
 ## PNG 9
 ```
