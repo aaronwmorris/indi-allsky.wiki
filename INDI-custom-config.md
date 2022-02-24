@@ -51,6 +51,19 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
+## PlayerOne 8-bit mode
+```
+{
+    "PROPERTIES" : {},
+    "SWITCHES" : {
+        "FRAME_FORMAT" : {
+            "on"  : ["POA_RAW8"],
+            "off" : ["POA_RAW16"]
+        }
+    }
+}
+```
+
 ## Touptek High Conversion Gain mode
 ```
 {
