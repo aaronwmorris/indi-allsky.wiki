@@ -1,5 +1,10 @@
 indi-allsky works on a wide variety of cameras across several vendors.  Picking the correct gain values is critical to getting the maximum performance of your camera.
 
+You can get information on your camera by running indi-allsky with the following command:
+```
+./allsky.sh cameraReport
+```
+
 | Camera     | Vendor     | Resolution  | Min Gain | Max Gain | Max Analog Gain  | Minimum Exposure | Bits    | Pixels | CFA  |
 | ---------- | ---------- | ----------- | -------- | -------- | ---------------- | ---------------- | ------- | ------ | ---- |
 | ASI120MC-S | ZWO        | 1280 x 960  | 0        | 100      | No info          | 0.000064         | 12 (16) | 3.75   | GRBG |
