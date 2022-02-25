@@ -4,6 +4,7 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | ---------- | ---------- | ----------- | -------- | -------- | ---------------- | ---------------- | ------- | ------ | ---- |
 | ASI120MC-S | ZWO        | 1280 x 960  | 0        | 100      | No info          | 0.000064         | 12 (16) | 3.75   | GRBG |
 | ASI290MM   | ZWO        | 1936 x 1096 | 0        | 600      | 300              | 0.000032         | 12 (16) | 2.9    |      |
+| ASI385MC   | ZWO        | 1936 x 1096 | 0        | 600      | No info          | 0.000032         | 12 (16) | 3.75   | RGGB |
 | SV305      | Svbony     | 1920 x 1080 | 10       | 720      | No info          | 0.000029         | 12 (12) | 2.9    | GRBG |
 | QHY5LII    | QHY        | 1280 x 960  | 0        | 29       | No info          | 0.000001         | 12      | 3.75   |      |
 | Mars C     | Player One | 1944 x 1096 | 0        | 800      | No info          | 0.00001          | 12 (16) | 2.9    | RGGB |
