@@ -10,4 +10,4 @@ sudo systemctl restart telegraf
 ```
 
 ## Dashboard template
-TBD
+The Dashboard json file is located at `examples/telegraf/indi-allsky_Camera_Stats.json`
