@@ -58,9 +58,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     "SWITCHES" : {
         "FRAME_FORMAT" : {
             "on"  : ["POA_RAW8"],
-            "off" : ["POA_RAW16"],
-            "off" : ["POA_RGB24"],
-            "off" : ["POA_MONO8"]
+            "off" : ["POA_RAW16", "POA_RGB24", "POA_MONO8"]
         }
     }
 }
