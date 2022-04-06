@@ -19,8 +19,8 @@ source virtualenv/indi-allsky/bin/activate
 * Darks will be generated in 5 second increments for the configured gain for night, moonmode, and day frames.
     * 10 exposures at each gain level are used to create the master darks.  The number of frames is configurable with `-C`.
 * This operation can take a while depending on your maximum exposure.
-    * 15s maximum exposure requires about 16 minutes to generate master darks
-    * 60s maximum exposure requires about 1 hour and 10 minutes
+    * 15s maximum exposure requires about 20 minutes to generate master darks
+    * 60s maximum exposure requires about 4 hours
 
 ## Options
 
