@@ -1,5 +1,5 @@
 # General
-indi-allsky fully automates the capture and processing of master dark calibration frames.  Currently, average and sigma clipping methods are supported.
+indi-allsky fully automates the capture and processing of master dark calibration frames.  Currently, sigma clipping and average methods are supported.
 
 1. Stop indi-allsky service
 ```
@@ -22,15 +22,15 @@ source virtualenv/indi-allsky/bin/activate
 
 ## Options
 
-* `average` - Capture and stack dark frames using average vaules
+* `average` - Capture and stack dark frames using average values
 * `sigmaclip` - Capture and stack dark using sigma clipping
-* `tempaverage` - Capture and stack (average) a set of dark frames for every 5 degrees of temperature change
+* `tempaverage` - Capture and stack (average) a set of dark frames for every 5c degrees of temperature change
 * `tempsigmaclip` - Capture and stack (sigma clipping) a set of dark frames for every 5c degrees of temperature change
 
 ## Temperature calibrated darks
 
-Using the `tempaverage` or `tempsigmaclip` options will generate a series of master darks at every 5 degree decrease.  Every 5 degree drop, a full set of darks will be generated at 5s exposure increments.
+Using the `tempaverage` or `tempsigmaclip` options will generate a series of master darks at every 5 degree decrease.  Every 5c degree drop, a full set of darks will be generated at 5s exposure increments.
 
-I would recommend a 3-6 foot USB cable so the camera can be placed in a freezer appliance while the computer can be kept room temperature.  As soon as the camera is placed in the freezer, start the darks.py program with the `tempsigmaclip` option.  A series of master darks will be generated at the initial temperature.  The program will then wait for the camera to decrease 5 degrees from the initial temperature and take a new series.  This will happen until the camera reaches equilibrium with the freezer.  When the minimum temperature is reached, the program will have to be manually cancelled with Control-c.
+I would recommend a 3-6 foot USB cable so the camera can be placed in a freezer appliance while the computer can be kept room temperature.  As soon as the camera is placed in the freezer, start the darks.py program with the `tempsigmaclip` option.  A series of master darks will be generated at the initial temperature.  The program will then wait for the camera to decrease 5c degrees from the initial temperature and take a new series.  This will happen until the camera reaches equilibrium with the freezer.  When the minimum temperature is reached, the program will have to be manually cancelled with Control-c.
 
-If the cameras temperature drops too fast, consider wrapping the camera in a single layer plastic freezer bag to slow down the rate of cooling.
+If the camera's temperature drops too fast, consider wrapping the camera in a single layer plastic freezer bag to slow down the rate of cooling.
