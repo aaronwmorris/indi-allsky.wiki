@@ -17,7 +17,7 @@ source virtualenv/indi-allsky/bin/activate
 ```
 
 * Darks will be generated in 5 second increments for the configured gain for night, moonmode, and day frames.
-    * 10 exposures at each gain level are used to create the master darks.  The number of frames is configurable with `-C`.
+    * 10 exposures at each gain level are used to create the master darks.  The number of frames is configurable with `--count`.
 * This operation can take a while depending on your maximum exposure.
     * 15s maximum exposure requires about 20 minutes to generate master darks
     * 30s maximum exposure requires about 45 minutes
@@ -31,6 +31,11 @@ source virtualenv/indi-allsky/bin/activate
 * `tempaverage` - Capture and stack (average) a set of dark frames for every 5c degrees of temperature change
 * `tempsigmaclip` - Capture and stack (sigma clipping) a set of dark frames for every 5c degrees of temperature change
 * `flush` - Delete all existing dark frames
+
+## Overrides
+`--count` - The number of exposures to stack for each exposure level (default: 10)
+`--time_delta` - The delta between each exposure level (default: 5 seconds)
+`--temp_delta` - The delta between each exposure set (default: 5)
 
 ## Temperature calibrated darks
 
