@@ -34,8 +34,8 @@ source virtualenv/indi-allsky/bin/activate
 
 ## Overrides
 * `--count` - The number of exposures to stack for each exposure level (default: 10)
-* `--time_delta` - The delta between each exposure level (default: 5 seconds)
-* `--temp_delta` - The delta between each exposure set (default: 5)
+* `--time_delta` - The time delta between each exposure level (default: 5 seconds)
+* `--temp_delta` - The temperature delta between each exposure set (default: 5 degrees)
 
 ## Temperature calibrated darks
 
