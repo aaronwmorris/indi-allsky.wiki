@@ -4,7 +4,8 @@
           id,
           createDate,
           ROUND(exposure, 1),
-          strftime('%s', createDate) - LAG(strftime('%s', createDate)) OVER (ORDER BY createDate) AS date_diff
+          strftime('%s', createDate) - LAG(strftime('%s', createDate))
+            OVER (ORDER BY createDate) AS date_diff
         FROM image
         WHERE
           createDate > datetime(datetime('now'), '-24 HOUR')
