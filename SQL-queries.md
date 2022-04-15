@@ -10,28 +10,29 @@ sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
 
 ```
 SELECT
-  id,
-  createDate,
-  ROUND(exposure, 1),
-  strftime('%s', createDate) - LAG(strftime('%s', createDate))
-    OVER (ORDER BY createDate) AS date_diff
-FROM image
+  i.id,
+  i.createDate,
+  ROUND(i.exposure, 1),
+  strftime('%s', i.createDate) - LAG(strftime('%s', i.createDate))
+    OVER (ORDER BY i.createDate) AS date_diff
+FROM image i
 WHERE
-  createDate > datetime(datetime('now'), '-24 HOUR')
+  i.createDate > datetime(datetime('now'), '-24 HOUR')
 ORDER BY
-  createDate DESC;
+  i.createDate DESC;
 ```
 
 * Show SQM values and relative increase from last SQM value for the last hour.
 
 ```
 SELECT
-  id,
-  createDate,
-  CAST(sqm AS int),
-  CAST((sqm - LAG(sqm) OVER (ORDER BY createDate)) AS int)
-FROM image
+  i.id,
+  i.createDate,
+  CAST(i.sqm AS int),
+  CAST((i.sqm - LAG(i.sqm) OVER (ORDER BY i.createDate)) AS int)
+FROM image i
 WHERE
-  createDate > datetime(datetime('now'), '-1 HOUR')
-ORDER BY createDate DESC;
+  i.createDate > datetime(datetime('now'), '-1 HOUR')
+ORDER BY
+  i.createDate DESC;
 ```
