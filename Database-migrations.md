@@ -9,8 +9,8 @@ source virtualenv/indi-allsky/bin/activate
 1. [Backup](#backups) the database
 1. Run the database migration.
 ```
-alembic revision --autogenerate
-alembic upgrade head
+flask db revision --autogenerate
+flask db upgrade head
 ```
 
 # Backups
