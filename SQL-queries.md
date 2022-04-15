@@ -1,3 +1,11 @@
+# General
+Start a sqlite session with the following command
+```
+sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
+```
+
+## Queries
+
 * Show number of seconds between each image and the last image for the last 24 hours.
 
         SELECT
