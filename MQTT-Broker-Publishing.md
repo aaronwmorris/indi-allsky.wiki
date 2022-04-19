@@ -34,7 +34,7 @@ Mosquitto will be setup with the following ports:
 | 8081 | websockets with encryption |
 
 ## MQTT clients
-You can use a mqtt client such as `MQTT Dash` on Android to subscribe to a local mosquitto server and view the data published in readtime.
+You can use a mqtt client such as `MQTT Dash` on Android to subscribe to a local mosquitto server and view the data published in real-time.
 https://play.google.com/store/apps/details?id=net.routix.mqttdash
 
 [[https://github.com/aaronwmorris/indi-allsky/blob/master/content/screenshot_mqtt_dash.jpg | width=300px]]
