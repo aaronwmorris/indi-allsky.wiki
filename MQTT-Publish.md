@@ -1,0 +1,34 @@
+# General
+indi-allsky has the built-in capability to publish data from your all sky camera to an MQTT broker service.
+
+You can find the settings related to the MQTT service in the configuration form.
+
+## Topics
+The default base topic is `indi-allsky/`.  This can be overridden in the config section.
+| Topic                  | Type      | Data |
+| ---------------------- | --------- | ---- |
+| indi-allsky/latest     | bytearray | Latest binary image |
+| indi-allsky/sqm        | float     | SQM value |
+| indi-allsky/stars      | int       | Number of stars detected |
+| indi-allsky/exposure   | float     | Last camera exposure |
+| indi-allsky/bin        | int       | Camera bin value |
+| indi-allsky/temp       | float     | Last camera temperature reading |
+| indi-allsky/sunalt     | float     | Sun altitude |
+| indi-allsky/moonalt    | float     | Moon altiude |
+| indi-allsky/moonphase  | float     | Moon phase % |
+| indi-allsky/moonmode   | bool      | True if indi-allsky has detected moon mode |
+| indi-allsky/night      | bool      | True if indi-allsky is in night mode |
+
+
+## Local broker
+Included in the repository is a script that an quickly deploy a Mosquitto MQTT broker to your system.
+
+The script is at `./misc/setup_mosquitto.sh`.  The script will ask for a password for the `indi-allsky` mqtt user.
+
+Mosquitto will be setup with the following ports:
+| Port | Service |
+| ---- | ------- |
+| 1883 | mqtt no encryption (loopback only) |
+| 8883 | mqtt with encryption |
+| 8080 | websockets no encryption (loopback only) |
+| 8081 | websockets with encryption |
