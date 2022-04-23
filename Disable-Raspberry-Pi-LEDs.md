@@ -13,7 +13,7 @@ EOF
 
 Make script executable
 ```
-chmod 755 /usr/local/bin/disable_leds.sh
+sudo chmod 755 /usr/local/bin/disable_leds.sh
 ```
 
 Add script to crontab
