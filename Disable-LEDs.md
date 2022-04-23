@@ -1,7 +1,8 @@
-# Raspberry Pi
+# General
 
 Create a script in /usr/local/bin
 
+## Raspberry Pi
 /usr/local/bin/disable_leds.sh
 ```
 sudo tee /usr/local/bin/disable_leds.sh <<EOF
