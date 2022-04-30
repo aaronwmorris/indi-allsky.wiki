@@ -8,3 +8,4 @@
 
 # DO NOT BUY
 * Geniatech SoCs
+    * The hardware looks decent, but the boards appear to have Android installed to the eMMC and it is extremely difficult to get the boards to boot to the TF Card slot.
