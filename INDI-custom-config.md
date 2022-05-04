@@ -121,6 +121,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
         "CAPTURE_VIDEO_SIZE" : {
             "on" : ["1280x720"]
         }
+    }
 }
 ```
 
