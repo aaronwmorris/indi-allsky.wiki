@@ -7,11 +7,16 @@ cd indi-allsky
 ```
 git pull origin master
 ```
-3. Re-run setup.sh to configure system
+3. Stop indi-allsky & gunicorn
+```
+systemctl --user stop indi-allsky
+systemctl --user stop gunicorn-indi-allsky.socket
+```
+4. Re-run setup.sh to configure system
 ```
 ./setup.sh
 ```
-4. [Optional] Restart indi-allsky
+5. Restart indi-allsky
 ```
-systemctl --user restart indi-allsky
+systemctl --user start indi-allsky
 ```
