@@ -14,6 +14,17 @@ EOF
 
 ```
 
+## AML-S905X-CC (Le Potato)
+```
+sudo tee /usr/local/bin/disable_leds.sh <<EOF
+#!/bin/bash
+
+echo 0 > /sys/class/leds/librecomputer\:blue/brightness
+echo 0 > /sys/class/leds/librecomputer\:system-status/brightness
+EOF
+
+```
+
 Make script executable
 ```
 sudo chmod 755 /usr/local/bin/disable_leds.sh
