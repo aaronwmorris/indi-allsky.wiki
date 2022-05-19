@@ -24,6 +24,7 @@ echo 0 > /sys/class/leds/librecomputer\:system-status/brightness
 EOF
 
 ```
+* Note: The red power LED cannot be disabled in software.
 
 Make script executable
 ```
@@ -37,4 +38,3 @@ sudo tee /etc/cron.d/disable_leds <<EOF
 EOF
 
 ```
-* Note: The red power LED cannot be disabled in software.
