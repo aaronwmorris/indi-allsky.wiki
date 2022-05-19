@@ -37,3 +37,4 @@ sudo tee /etc/cron.d/disable_leds <<EOF
 EOF
 
 ```
+* Note: The red power LED cannot be disabled in software.
