@@ -5,12 +5,12 @@ Armbian uses a few optimizations to reduce writes to the SDcard such as zram and
 * Edit ```/etc/fstab```
 * Comment out the /tmp mount
 
-## zlog
-* Edit ```/etc/default/armbian-zram-config```
-* Set ```ENABLED=false```
-
 ## ramlog
 * Edit ```/etc/default/armbian-ramlog```
+* Set ```ENABLED=false```
+
+## zram (optional)
+* Edit ```/etc/default/armbian-zram-config```
 * Set ```ENABLED=false```
 
 REBOOT!
