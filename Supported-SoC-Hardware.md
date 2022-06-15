@@ -6,7 +6,7 @@
 | Raspberry Pi Zero   | Raspberry Pi Foundation | Broadcom ARM  | Raspbian 10      | 512MB RAM is sufficient to support image capture.  Not enough ram to build videos with ffmpeg. |
 | Rock 3A             | Radxa                   | Rockchip ARM  | Ubuntu 20.04     | PlayerOne Astronomy cameras do not work.  ZWO and QHY cameras work fine. |
 | AML-S905X-CC (Le Potato) | Libre Computer     | Amlogic ARM   | Armbian 22.02    | PlayerOne Astronomy cameras do not work.  ZWO and QHY cameras work fine. |
-| Orange Pi Zero 2 |  | OrangePi                | Allwinner ARM | Armbian 22.05    | |
+| Orange Pi Zero 2    | OrangePi                | Allwinner ARM | Armbian 22.05    | |
 
 # DO NOT BUY
 * Geniatech SoCs
