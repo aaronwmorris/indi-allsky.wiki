@@ -9,6 +9,9 @@ echo "vm.swappiness = 1" | sudo tee /etc/sysctl.d/90-swappiness.conf
 sudo sysctl --system
 ```
 
+### Armbian swappiness
+The swappiness setting may have to be commented out in ```/etc/sysctl.conf```
+
 ## Increase Swap space
 * Edit `/etc/dphys-swapfile`
 * Set `CONF_SWAPSIZE=512` to increase to 512MB
@@ -17,6 +20,9 @@ sudo dphys-swapfile swapoff
 sudo dphys-swapfile setup
 sudo dphys-swapfile swapon
 ```
+
+### Armbian swap
+* /etc/default/armbian-zram-config
 
 ## Decrease video ram
 * sudo raspi-config
