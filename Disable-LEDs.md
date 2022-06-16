@@ -13,6 +13,16 @@ echo 0 > /sys/class/leds/led0/brightness
 EOF
 
 ```
+## Orange Pi
+```
+sudo tee /usr/local/bin/disable_leds.sh <<EOF
+#!/bin/bash
+
+echo 0 > /sys/class/leds/green\:status/brightness
+echo 0 > /sys/class/leds/red\:power/brightness
+EOF
+
+```
 
 ## AML-S905X-CC (Le Potato)
 ```
