@@ -16,6 +16,9 @@ systemctl --user stop gunicorn-indi-allsky.socket
 ```
 ./setup.sh
 ```
+ * If you get a message about repositories not being valid, you may have to re-enable NTP time sync
+
+        sudo timedatectl set-ntp true
 5. Restart indi-allsky
 ```
 systemctl --user start indi-allsky
