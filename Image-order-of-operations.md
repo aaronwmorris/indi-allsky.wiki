@@ -5,10 +5,10 @@
 1. Downsample to 8-bit
 1. Flip verticle
 1. Flip hoizontal
-1. Crop
 1. Calculate ADU
 1. Detect stars
 1. Line detection
+1. Crop
 1. White balance
 1. Contrast enhance
 1. Scale image
