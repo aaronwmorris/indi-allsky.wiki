@@ -17,12 +17,9 @@ Using a Mask, arbitrary boundaries can be set to exclude/include only specific a
 Mask:
 ![asi385_mask](https://user-images.githubusercontent.com/17464290/179874201-48b720ea-701f-46f8-9570-3eec1092d773.png)
 
-Using this mask, the resulting image looks like this.
+Using this mask, the resulting detection area looks like this.
 ![masked_stars](https://user-images.githubusercontent.com/17464290/179874268-c831554a-c12e-4409-bb73-a561367b8e41.jpg)
 
 ## Line Detection
 A straight line in the mask will be detected as an edge/line in the meteor detection code.  indi-allsky will blur the edges of the detection mask to prevent false positives due to the mask.
 ![mask_blur_linedetect](https://user-images.githubusercontent.com/17464290/179874448-58669472-5445-49c6-bab7-a5ec5aae01a6.jpg)
-
-
-
