@@ -16,7 +16,8 @@ Applying a rotation of -45 degrees will rotate the image 45 degrees CW.
 
 # Example
 This is the approximate location of the meridian in the image above.  The correct rotation setting should be [+] 35 to 45 degrees.
-![meridian](https://user-images.githubusercontent.com/17464290/180097057-747e5b2a-81d2-42b3-8701-b76cf896b744.jpg)
+
+![meridian](https://user-images.githubusercontent.com/17464290/180097298-6d4bb65f-7dfc-4ca4-8d5c-571189dcb283.jpg)
 
 
 
