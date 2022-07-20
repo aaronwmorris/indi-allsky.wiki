@@ -12,7 +12,7 @@ The default RoI for this image look like this.  The central region is automatica
 ![default_roi](https://user-images.githubusercontent.com/17464290/179874008-f92a48c1-5c3d-4e33-a267-6ecfef545a17.jpg)
 
 ## Detection Mask
-Using a Mask, arbitrary boundaries can be set to exclude/include only specific areas of the image.
+Using a Mask, arbitrary boundaries can be set to exclude/include only specific areas of the image.  White areas of mask are retained, while black areas are masked out.
 
 Mask:
 ![asi385_mask](https://user-images.githubusercontent.com/17464290/179874201-48b720ea-701f-46f8-9570-3eec1092d773.png)
