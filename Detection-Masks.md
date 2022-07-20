@@ -23,3 +23,5 @@ Using this mask, the resulting detection area looks like this.
 ## Line Detection
 A straight line in the mask will be detected as an edge/line in the meteor detection code.  indi-allsky will blur the edges of the detection mask to prevent false positives due to the mask.
 ![mask_blur_linedetect](https://user-images.githubusercontent.com/17464290/179874448-58669472-5445-49c6-bab7-a5ec5aae01a6.jpg)
+
+Note:  The edges in the mask need a little distance between contours of obstructions and the edge of the mask due to the blurring that is applied.
