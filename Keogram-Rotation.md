@@ -15,7 +15,9 @@ Applying a rotation of -45 degrees will rotate the image 45 degrees CW.
 ![rotated](https://user-images.githubusercontent.com/17464290/180095177-803500ee-3266-430c-85cb-0c2247117f61.jpg)
 
 # Example
-This is the approximate location of the meridian in the image above.  The correct rotation setting should be [+] 35 to 45 degrees.
+This is the approximate location of the meridian in the image above.  There are two possible rotation settings:
+* [+]35 to 45 degrees for a CW rotation
+* -125 to -135 degrees for a CCW rotation if you wish to flip the keogram orientation
 
 ![meridian](https://user-images.githubusercontent.com/17464290/180097298-6d4bb65f-7dfc-4ca4-8d5c-571189dcb283.jpg)
 
