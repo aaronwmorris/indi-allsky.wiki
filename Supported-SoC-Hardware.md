@@ -4,9 +4,11 @@
 | Raspberry Pi 4      | Raspberry Pi Foundation | Broadcom ARM  | Raspbian 10 & 11<br />Ubuntu Mate (20.04) | 32 and 64 bit modes work |
 | Raspberry Pi 3      | Raspberry Pi Foundation | Broadcom ARM  | Raspbian 10      | |
 | Raspberry Pi Zero   | Raspberry Pi Foundation | Broadcom ARM  | Raspbian 10      | 512MB RAM is sufficient to support image capture.  Not enough ram to build videos with ffmpeg. |
-| Rock 3A             | Radxa                   | Rockchip ARM  | Ubuntu 20.04     | PlayerOne Astronomy cameras do not work.  ZWO and QHY cameras work fine. |
-| AML-S905X-CC (Le Potato) | Libre Computer     | Amlogic ARM   | Armbian 22.02    | PlayerOne Astronomy cameras do not work.  ZWO and QHY cameras work fine. |
-| Orange Pi Zero 2    | OrangePi                | Allwinner ARM | Armbian 22.05    | PlayerOne Astronomy cameras do not work.  ZWO and QHY cameras work fine. |
+| Rock 3A             | Radxa                   | Rockchip ARM  | Ubuntu 20.04     | |
+| AML-S905X-CC (Le Potato) | Libre Computer     | Amlogic ARM   | Armbian 22.02    | |
+| Orange Pi Zero 2    | OrangePi                | Allwinner ARM | Armbian 22.05    | |
+
+* Note:  My previous notes about PlayerOne Astronomy was likely just due to a driver problem (regardless of the SoC).  https://github.com/indilib/indi-3rdparty/issues/591
 
 # DO NOT BUY
 * Geniatech SoCs
