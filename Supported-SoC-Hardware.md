@@ -5,7 +5,7 @@
 | Raspberry Pi 3      | Raspberry Pi Foundation | Broadcom ARM  | Raspbian 10      | |
 | Raspberry Pi Zero   | Raspberry Pi Foundation | Broadcom ARM  | Raspbian 10      | 512MB RAM is sufficient to support image capture.  Not enough ram to build videos with ffmpeg. |
 | Rock 3A             | Radxa                   | Rockchip ARM  | Ubuntu 20.04     | |
-| AML-S905X-CC (Le Potato) | Libre Computer     | Amlogic ARM   | Armbian 22.02    | |
+| AML-S905X-CC (Le Potato) | Libre Computer     | Amlogic ARM   | Armbian 22.02    | I had issues with some of the USB ports not working for cameras. |
 | Orange Pi Zero 2    | OrangePi                | Allwinner ARM | Armbian 22.05    | |
 
 * Note:  My previous notes about PlayerOne Astronomy was likely just due to a driver problem (regardless of the SoC).  https://github.com/indilib/indi-3rdparty/issues/591
