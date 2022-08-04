@@ -41,7 +41,7 @@ sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "DELETE FROM alembic_version;"
 # from the indi-allsky folder
 rm migrations/versions/*.py
 
-# now rerun setup
+# now rerun setup.sh
 ```
 
 ## Rebuilding database
@@ -52,5 +52,5 @@ rm /var/lib/indi-allsky/indi-allsky.sqlite
 # from the indi-allsky folder
 rm migrations/versions/*.py
 
-# now rerun setup
+# now rerun setup.sh
 ```
