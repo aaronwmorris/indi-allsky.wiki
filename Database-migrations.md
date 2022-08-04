@@ -30,3 +30,27 @@ mv /var/lib/indi-allsky/indi-allsky.sqlite /var/lib/indi-allsky/indi-allsky.sqli
 ```
 gunzip -c /var/lib/indi-allsky/backup_20211231_010101.sql.gz | sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
 ```
+
+# Fixing broken migrations
+If your database has gotten out of sync with the data base migrations, use this method to get things in sync.
+Errors like: `can't locate revision 70e85aa35a98 exited abnormally`
+or `ERROR [flask_migrate] Error: Could not determine revision id from filename xxxxxxxxxxxxxx.py`
+```
+sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "DELETE FROM alembic_version;"
+
+# from the indi-allsky folder
+rm migrations/versions/*.py
+
+# now rerun setup
+```
+
+## Rebuilding database
+If you need to rebuild the database, use the following method.
+```
+rm /var/lib/indi-allsky/indi-allsky.sqlite
+
+# from the indi-allsky folder
+rm migrations/versions/*.py
+
+# now rerun setup
+```
