@@ -12,10 +12,10 @@ systemctl --user disable gunicorn-indi-allsky.service
 ## Delete services
 If you want to permanently delete the services
 ```
-rm -i /home/$USER/.config/systemd/user/indiserver.service
-rm -i /home/$USER/.config/systemd/user/indi-allksy.service
-rm -i /home/$USER/.config/systemd/user/gunicorn-indi-allsky.socket
-rm -i /home/$USER/.config/systemd/user/gunicorn-indi-allsky.service
+rm -i "$HOME/.config/systemd/user/indiserver.service"
+rm -i "$HOME/.config/systemd/user/indi-allksy.service"
+rm -i "$HOME/.config/systemd/user/gunicorn-indi-allsky.socket"
+rm -i "$HOME/.config/systemd/user/gunicorn-indi-allsky.service"
 systemctl --user daemon-reload
 ```
 
@@ -25,3 +25,6 @@ indi-allsky uses the following folders for operation
 * `/var/log/indi-allsky/` <- logs
 * `/var/www/html/allsky/` <- images and videos
 * `/var/lib/indi-allsky/` <- database, insignificant space usage
+
+# Git checkout
+Finally, delete the git checkout folder
