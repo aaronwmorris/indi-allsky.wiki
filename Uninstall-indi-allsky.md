@@ -3,9 +3,23 @@ If you wish to remove or disable indi-allsky
 # Disable services
 Running the following commands is sufficient to stop the program from running, but it will remain installed.
 ```
-systemctl --user disable indiserver
-systemctl --user disable indi-allsky
+systemctl --user disable indiserver.service
+systemctl --user disable indi-allsky.service
+systemctl --user disable gunicorn-indi-allsky.socket
+systemctl --user disable gunicorn-indi-allsky.service
 ```
+
+## Delete services
+```
+rm -i /home/$USER/.config/systemd/user/indiserver.service
+rm -i /home/$USER/.config/systemd/user/indi-allksy.service
+rm -i /home/$USER/.config/systemd/user/gunicorn-indi-allsky.socket
+rm -i /home/$USER/.config/systemd/user/gunicorn-indi-allsky.service
+systemctl --user daemon-reload
+```
+
+# Delete services
+/.config/systemd/user/
 
 # Folders
 indi-allsky uses the following folders for operation
