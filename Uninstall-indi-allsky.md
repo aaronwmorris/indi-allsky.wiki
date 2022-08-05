@@ -26,5 +26,20 @@ indi-allsky uses the following folders for operation
 * `/var/www/html/allsky/` <- images and videos
 * `/var/lib/indi-allsky/` <- database, insignificant space usage
 
+# Web server
+The default install of indi-allsky installs Apache web server
+
+## Disable indi-allsky site config
+```
+sudo a2dissite indi-allsky
+sudo systemctl restart apache2
+```
+
+## Disable Apache
+```
+sudo a2dissite indi-allsky
+sudo systemctl disable apache2
+```
+
 # Git checkout
 Finally, delete the git checkout folder
