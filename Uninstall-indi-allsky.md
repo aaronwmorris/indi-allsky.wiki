@@ -10,6 +10,7 @@ systemctl --user disable gunicorn-indi-allsky.service
 ```
 
 ## Delete services
+If you want to permanently delete the services
 ```
 rm -i /home/$USER/.config/systemd/user/indiserver.service
 rm -i /home/$USER/.config/systemd/user/indi-allksy.service
@@ -17,9 +18,6 @@ rm -i /home/$USER/.config/systemd/user/gunicorn-indi-allsky.socket
 rm -i /home/$USER/.config/systemd/user/gunicorn-indi-allsky.service
 systemctl --user daemon-reload
 ```
-
-# Delete services
-/.config/systemd/user/
 
 # Folders
 indi-allsky uses the following folders for operation
