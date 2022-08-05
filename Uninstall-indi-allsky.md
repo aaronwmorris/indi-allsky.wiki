@@ -12,4 +12,4 @@ indi-allsky uses the following folders for operation
 * `/etc/indi-allsky/` <- configuration, insignificant space usage
 * `/var/log/indi-allsky/` <- logs
 * `/var/www/html/allsky/` <- images and videos
-* `/var/lib/indi-allsky/` <- database
+* `/var/lib/indi-allsky/` <- database, insignificant space usage
