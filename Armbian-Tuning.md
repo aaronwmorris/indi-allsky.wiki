@@ -17,7 +17,7 @@ Once indi-allsky is built and running, these services can be re-enabled.
 
 ## Install dphys-swapfile
 ```
-apt-get install dphys-swapfile
+sudo apt-get install dphys-swapfile
 ```
 
 REBOOT!
