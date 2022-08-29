@@ -15,4 +15,9 @@ Once indi-allsky is built and running, these services can be re-enabled.
 * Edit ```/etc/default/armbian-zram-config```
 * Set ```ENABLED=false```
 
+## Install dphys-swapfile
+```
+apt-get install dphys-swapfile
+```
+
 REBOOT!
