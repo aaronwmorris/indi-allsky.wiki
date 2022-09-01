@@ -34,7 +34,7 @@ gunzip -c /var/lib/indi-allsky/backup_20211231_010101.sql.gz | sqlite3 /var/lib/
 # Fixing broken migrations
 If your database has gotten out of sync with the database migrations, use this method to get things in sync.
 
-Errors like: `can't locate revision 70e85aa35a98 exited abnormally`
+Errors like: `can't locate revision xxxxxxxxxxxx exited abnormally`
 
 or `ERROR [flask_migrate] Error: Could not determine revision id from filename xxxxxxxxxxxxxx.py`
 ```
