@@ -11,6 +11,7 @@ This is the default template
 Exposure {exposure:0.6f}
 Gain {gain:d}
 Temp {temp:0.1f}{temp_unit:s}
+Stars {stars:d}
 ```
 
 # Variables
