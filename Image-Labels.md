@@ -14,7 +14,7 @@ Temp {temp:0.1f}{temp_unit:s}
 Stars {stars:d}
 ```
 
-# Variables
+## Variables
 
 | Name         | Type         | Info |
 | ------------ | ------------ | ---- |
@@ -22,6 +22,18 @@ Stars {stars:d}
 | exposure     | float        | Image exposure |
 | gain         | int          | Camera gain |
 | temp         | float        | Camera temperature |
+| temp_unit    | str          | Temperature unit |
 | sqm          | float        | SQM average |
 | stars        | int          | Star count |
 | detections   | str          | Line detections (True or False) |
+
+## Full example
+```
+{timestamp:%Y%m%d %H:%M:%S}
+Exposure {exposure:0.6f}
+Gain {gain:d}
+Temp {temp:0.1f}{temp_unit:s}
+SQM {sqm:0.0f}
+Stars {stars:d}
+Detections {detections:s}
+```
