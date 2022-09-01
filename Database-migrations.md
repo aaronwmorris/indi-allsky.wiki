@@ -41,7 +41,7 @@ or `ERROR [flask_migrate] Error: Could not determine revision id from filename x
 sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "DELETE FROM alembic_version;"
 
 # from the indi-allsky folder
-rm migrations/versions/*.py
+rm /var/lib/indi-allsky/migrations/versions/*.py
 
 # now rerun setup.sh
 ```
@@ -52,7 +52,7 @@ If you need to rebuild the database, use the following method.
 rm /var/lib/indi-allsky/indi-allsky.sqlite
 
 # from the indi-allsky folder
-rm migrations/versions/*.py
+rm /var/lib/indi-allsky/migrations/versions/*.py
 
 # now rerun setup.sh
 ```
