@@ -7,6 +7,8 @@ You can get information on your camera by running indi-allsky with the following
 
 | Camera     | Vendor     | Resolution  | Min Gain | Max Gain | Max Analog Gain  | Minimum Exposure | Bits    | Pixels | CFA  |
 | ---------- | ---------- | ----------- | -------- | -------- | ---------------- | ---------------- | ------- | ------ | ---- |
+| IMX477     | RPi        | 4056 x 3040 | 1        | 16       | 16 ?             | 0.001 ?          | 12      | 1.55   | BGGR |
+| IMX378     | Waveshare  | 4056 x 3040 | 1        | 16       | 16 ?             | 0.001 ?          | 12      | 1.55   | BGGR |
 | ASI120MC-S | ZWO        | 1280 x 960  | 0        | 100      | No info          | 0.000064         | 12 (16) | 3.75   | GRBG |
 | ASI290MM   | ZWO        | 1936 x 1096 | 0        | 600      | 300              | 0.000032         | 12 (16) | 2.9    |      |
 | ASI385MC   | ZWO        | 1936 x 1096 | 0        | 600      | 300              | 0.000032         | 12 (16) | 3.75   | RGGB |
