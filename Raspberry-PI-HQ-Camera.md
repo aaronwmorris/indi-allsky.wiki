@@ -1,5 +1,7 @@
 # General
 
+_Note: The below information is only for the indi interface, not libcamera._
+
 The Raspberry PI HQ Camera is supported via the indi_rpicam server, however there are some issues with exposures.
 
 In order to take long exposures, an initial throw away exposure must be taken.  The throw away exposure must be the first exposure taken after starting the indiserver process.
