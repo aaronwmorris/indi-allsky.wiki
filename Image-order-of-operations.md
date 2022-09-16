@@ -10,6 +10,9 @@
 1. Line detection
 1. Crop
 1. White balance
+    1. SCNR
+    1. Manual WB
+    1. Auto WB
 1. Contrast enhance
 1. Scale image
 1. Write text
