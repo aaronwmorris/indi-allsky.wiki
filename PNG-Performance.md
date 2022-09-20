@@ -2,6 +2,7 @@
 * OS: Raspbian 10
 * Python: 3.7.3
 * OpenCV:  opencv-python-headless 4.5.5.62
+* Image:  1920x1080
 
 ## PNG 9
 ```
