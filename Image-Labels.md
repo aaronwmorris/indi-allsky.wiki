@@ -26,6 +26,10 @@ Stars {stars:d}
 | sqm          | float        | SQM average |
 | stars        | int          | Star count |
 | detections   | str          | Line detections (True or False) |
+| sun_alt      | float        | Sun altitude |
+| moon_alt     | float        | Moon altitude |
+| moon_phase   | float        | Moon phase percentage |
+| sun_moon_sep | float        | Angular separation of sun and moon |
 
 ## Full example
 ```
@@ -36,4 +40,8 @@ Temp {temp:0.1f}{temp_unit:s}
 SQM {sqm:0.0f}
 Stars {stars:d}
 Detections {detections:s}
+Sun Alt {sun_alt:0.1f}
+Moon Alt {moon_alt:0.1f}
+Moon Phase {moon_phase:0.1f}%
+Sun/Moon Separation {sun_moon_sep:0.1f}
 ```
