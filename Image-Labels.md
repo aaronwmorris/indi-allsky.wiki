@@ -19,6 +19,7 @@ Stars {stars:d}
 | Name         | Type         | Info |
 | ------------ | ------------ | ---- |
 | timestamp    | datetime     | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
+| ts           | datetime     | Shortcut for `timestamp` |
 | exposure     | float        | Image exposure |
 | gain         | int          | Camera gain |
 | temp         | float        | Camera temperature |
