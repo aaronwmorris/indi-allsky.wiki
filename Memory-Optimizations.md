@@ -28,6 +28,7 @@ sudo dphys-swapfile swapon
 * sudo raspi-config
     * 4 Performance Options -> P2 GPU Memory
     * Set memory to 16MB
+        * libcamera requires at least 32MB GPU memory for imx477 and imx378
 * Reboot
 
 ## Disable GUI
