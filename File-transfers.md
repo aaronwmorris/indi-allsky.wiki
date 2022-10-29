@@ -16,12 +16,13 @@ indi-allsky supports several methods of file transfers.  All are implemented usi
 ## PycURL SFTP
 SFTP protocol implemented via libcurl.
 
-Does *not* support relative remote paths.  You may use tilde `~` for the remote home directory.
+* Does *not* support relative remote paths.  You may use tilde `~` for the remote home directory.
+* You may have to manually accept the remote hostkey using ssh on the command line before file transfers can occur.
 
 ## Paramiko SFTP
 SFTP protocol implemented via the paramiko module.
 
-Supports relative remote paths.
+* Supports relative remote paths.
 
 # FTP
 ## PycURL FTP
@@ -33,20 +34,20 @@ FTP protocol using Python's native ftp support.
 ## PycURL FTPES
 FTPES protocol via libcurl.
 
-ftpes sessions start like a regular FTP session on port 21, but negotiate TLS encryption for authentication and data transfers.  Similar to START_TLS with SMTP or LDAP.
+* ftpes sessions start like a regular FTP session on port 21, but negotiate TLS encryption for authentication and data transfers.  Similar to START_TLS with SMTP or LDAP.
 
 ## Python FTPES
 FTPES protocol via Python's native ftp support.
 
-ftpes sessions start like a regular FTP session on port 21, but negotiate TLS encryption for authentication and data transfers.  Similar to START_TLS with SMTP or LDAP.
+* ftpes sessions start like a regular FTP session on port 21, but negotiate TLS encryption for authentication and data transfers.  Similar to START_TLS with SMTP or LDAP.
 
 ## PycURL FTPS
 FTPS protocol via libcurl.
 
-FTPS is implicitly encrypted for the full session.
+* FTPS is implicitly encrypted for the full session.
 
 # HTTP
 ## PycURL WebDAV
 HTTPS protocol via libcurl.
 
-Remote server must support webdav/web disk.
+*Remote server must support webdav/web disk.
