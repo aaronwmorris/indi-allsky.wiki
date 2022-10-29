@@ -1,0 +1,52 @@
+# Overview
+indi-allsky supports several methods of file transfers.  All are implemented using native python features and modules.
+
+| Protocol       | Class Name          | Port | Description |
+| -------------- | ------------------- | ---- | ----------- |
+| ftp            | pycurl_ftp          | 21   | FTP via pycurl |
+|                | python_ftp          | 21   | FTP via ftplib |
+| ftpes          | pycurl_ftpes        | 21   | FTPS (explicit) via pycurl |
+|                | python_ftpes        | 21   | FTPS (explicit) via ftplib |
+| ftps           | pycurl_ftps         | 990  | FTPS (implicit) via pycurl |
+| sftp           | pycurl_sftp         | 22   | SFTP via pycurl |
+|                | paramiko_sftp       | 22   | SFTP via paramiko |
+| webdav (https) | pycurl_webdav_https | 443  | HTTPS PUT via pycurl |
+
+# SFTP
+## PycURL SFTP
+SFTP protocol implemented via libcurl.
+
+Does *not* support relative remote paths.  You may use tilde `\`` for the remote home directory.
+
+## Paramiko SFTP
+SFTP protocol implemented via the paramiko module.
+
+Supports relative remote paths.
+
+# FTP
+## PycURL FTP
+FTP protocol implemented via libcurl.
+
+## Python FTP
+FTP protocol using Python's native ftp support.
+
+## PycURL FTPES
+FTPES protocol via libcurl.
+
+ftpes sessions start like a regular FTP session on port 21, but negotiate TLS encryption for authentication and data transfers.  Similar to START_TLS with SMTP or LDAP.
+
+## Python FTPES
+FTPES protocol via Python's native ftp support.
+
+ftpes sessions start like a regular FTP session on port 21, but negotiate TLS encryption for authentication and data transfers.  Similar to START_TLS with SMTP or LDAP.
+
+## PycURL FTPS
+FTPS protocol via libcurl.
+
+FTPS is implicitly encrypted for the full session.
+
+# HTTP
+## PycURL WebDAV
+HTTPS protocol via libcurl.
+
+Remote server must support webdav/web disk.
