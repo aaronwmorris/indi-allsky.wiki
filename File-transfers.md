@@ -52,3 +52,7 @@ HTTP(S) protocol via libcurl.
 
 * Remote server must support webdav/web disk.
 * Encrypted when endpoint is `https://`
+
+# Notes
+
+* libcurl error codes:  https://curl.se/libcurl/c/libcurl-errors.html
