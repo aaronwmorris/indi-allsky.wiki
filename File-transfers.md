@@ -16,7 +16,7 @@ indi-allsky supports several methods of file transfers.  All are implemented usi
 ## PycURL SFTP
 SFTP protocol implemented via libcurl.
 
-Does *not* support relative remote paths.  You may use tilde `\`` for the remote home directory.
+Does *not* support relative remote paths.  You may use tilde `~` for the remote home directory.
 
 ## Paramiko SFTP
 SFTP protocol implemented via the paramiko module.
