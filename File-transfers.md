@@ -50,4 +50,4 @@ FTPS protocol via libcurl.
 ## PycURL WebDAV
 HTTPS protocol via libcurl.
 
-*Remote server must support webdav/web disk.
+* Remote server must support webdav/web disk.
