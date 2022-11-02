@@ -7,19 +7,19 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     "SWITCHES" : {
         "DEBUG" : {
             "on"  : ["ENABLE"],
-            "off" : ["DISABLE"],
+            "off" : ["DISABLE"]
         },
         "DEBUG_LEVEL" : {
             "on"  : ["DBG_ERROR", "DBG_WARNING", "DBG_SESSION", "DBG_DEBUG"],
-            "off" : ["DBG_EXTRA_1"],
+            "off" : ["DBG_EXTRA_1"]
         },
         "LOGGING_LEVEL" : {
             "on"  : ["LOG_ERROR", "LOG_WARNING", "LOG_SESSION", "LOG_DEBUG"],
-            "off" : ["LOG_EXTRA_1"],
+            "off" : ["LOG_EXTRA_1"]
         },
         "LOG_OUTPUT" : {
             "on"  : ["CLIENT_DEBUG", "FILE_DEBUG"],
-            "off" : [],
+            "off" : []
         }
     }
 }
