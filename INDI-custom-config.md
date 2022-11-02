@@ -20,7 +20,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
         "LOG_OUTPUT" : {
             "on"  : ["CLIENT_DEBUG", "FILE_DEBUG"],
             "off" : [],
-        },
+        }
     }
 }
 ```
