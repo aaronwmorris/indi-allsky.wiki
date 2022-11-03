@@ -65,6 +65,7 @@ SFTP protocol implemented via the paramiko module.
         * `$HOME/.ssh/id_dsa`
         * `$HOME/.ssh/id_ecdsa`
         * `$HOME/.ssh/id_ed25519`
+* Host key validation is disabled by default
 
 # FTP
 ## PycURL FTP
@@ -77,16 +78,19 @@ FTP protocol using Python's native ftp support.
 FTPES protocol via libcurl.
 
 * ftpes sessions start like a regular FTP session on port 21, but negotiate TLS encryption for authentication and data transfers.  Similar to START_TLS with SMTP or LDAP.
+* Certificate validation is disabled by default
 
 ## Python FTPES
 FTPES protocol via Python's native ftp support.
 
 * ftpes sessions start like a regular FTP session on port 21, but negotiate TLS encryption for authentication and data transfers.  Similar to START_TLS with SMTP or LDAP.
+* Certificate validation is disabled by default
 
 ## PycURL FTPS
 FTPS protocol via libcurl.
 
 * FTPS is implicitly encrypted for the full session.
+* Certificate validation is disabled by default
 
 # HTTP
 ## PycURL WebDAV
@@ -94,6 +98,7 @@ HTTP(S) protocol via libcurl.
 
 * Remote server must support webdav/web disk.
 * Encrypted when endpoint is `https://`
+* Certificate validation is disabled by default
 
 # Notes
 
