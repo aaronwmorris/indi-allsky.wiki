@@ -21,13 +21,26 @@ SFTP protocol implemented via libcurl.
 * Use `PycURL Options` for key based authentication
     * Only supports rsa keys in PEM format when libcurl compiled with libgcrypt (Debian, Raspbian, etc)
         * Convert keys using `ssh-keygen -p -m PEM -f /home/pi/.ssh/id_rsa`
+        * If ssh key starts with `-----BEGIN OPENSSH PRIVATE KEY-----` **IT WILL NOT WORK**
 
-        {
-            "SSH_PRIVATE_KEYFILE": "/home/pi/.ssh/id_rsa",
-            "SSH_PUBLIC_KEYFILE": "/home/pi/.ssh/id_rsa.pub",
-            "SSH_AUTH_TYPES": 1,
-            "VERBOSE": 0
-        }
+### Unencrypted key
+```
+{
+    "SSH_PRIVATE_KEYFILE": "/home/aaron/.ssh/id_rsa",
+    "SSH_PUBLIC_KEYFILE": "/home/aaron/.ssh/id_rsa.pub",
+    "SSH_AUTH_TYPES": 1
+}
+```
+
+### Encrypted key
+```
+{
+    "SSH_PRIVATE_KEYFILE": "/home/aaron/.ssh/id_rsa",
+    "SSH_PUBLIC_KEYFILE": "/home/aaron/.ssh/id_rsa.pub",
+    "KEYPASSWD": "foobar",
+    "SSH_AUTH_TYPES": 1
+}
+```
 
 ## Paramiko SFTP
 SFTP protocol implemented via the paramiko module.
