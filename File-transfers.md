@@ -61,7 +61,7 @@ SFTP protocol implemented via the paramiko module.
 * Use Private Key input for key based authentication (public key is not used)
 * Supports relative and full remote paths.
     * Does **not** support tilde `~` shortcut
-* Automatically uses ssh keys (rsa, dsa, ecdsa, ed25519) if located at default paths
+* Automatically detects and uses ssh keys (rsa, dsa, ecdsa, ed25519) if located at default paths
     * https://docs.paramiko.org/en/stable/api/client.html#paramiko.client.SSHClient.connect
         * `$HOME/.ssh/id_rsa`
         * `$HOME/.ssh/id_dsa`
