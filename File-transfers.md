@@ -12,6 +12,14 @@ indi-allsky supports several methods of file transfers.  All are implemented usi
 |                | paramiko_sftp       | 22   | SFTP via paramiko |
 | webdav (https) | pycurl_webdav_https | 443  | HTTPS PUT via pycurl |
 
+# PycURL Options
+  * You may add additional libcurl configuration options via the `PycURL Options` entry
+  * Options may be added with `CURLOPT_` prefix or without
+  * Examples
+      * https://curl.se/libcurl/c/CURLOPT_VERBOSE.html
+      * https://curl.se/libcurl/c/CURLOPT_SSH_PRIVATE_KEYFILE.html
+      * https://curl.se/libcurl/c/CURLOPT_SSH_AUTH_TYPES.html
+
 # SFTP
 ## PycURL SFTP
 SFTP protocol implemented via libcurl.
