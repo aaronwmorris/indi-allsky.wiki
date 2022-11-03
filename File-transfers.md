@@ -18,11 +18,26 @@ SFTP protocol implemented via libcurl.
 
 * Does *not* support relative remote paths.  You may use tilde `~` for the remote home directory.
 * You may have to manually accept the remote hostkey using ssh on the command line before file transfers can occur.
+* Use `PycURL Options` for key based authentication
+    * Only supports rsa keys in PEM format
+        * Convert keys using `ssh-keygen -p -m PEM -f /home/pi/.ssh/id_rsa`
+
+    {
+        "SSH_PRIVATE_KEYFILE": "/home/pi/.ssh/id_rsa",
+        "SSH_PUBLIC_KEYFILE": "/home/pi/.ssh/id_rsa.pub",
+        "SSH_AUTH_TYPES": 1,
+        "VERBOSE": 0
+    }
 
 ## Paramiko SFTP
 SFTP protocol implemented via the paramiko module.
 
 * Supports relative remote paths.
+* Automatically uses ssh keys (rsa, dsa, ecdsa) if located at default paths
+   * https://docs.paramiko.org/en/stable/api/client.html#paramiko.client.SSHClient.connect
+       * `$HOME/.ssh/id_rsa`
+       * `$HOME/.ssh/id_dsa`
+       * `$HOME/.ssh/id_ecdsa`
 
 # FTP
 ## PycURL FTP
