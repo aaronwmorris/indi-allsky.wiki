@@ -29,6 +29,7 @@ SFTP protocol implemented via libcurl.
 * Use `PycURL Options` for key based authentication
     * Only supports rsa keys in PEM format when libcurl compiled with libgcrypt (Debian, Raspbian, etc)
         * Convert keys using `ssh-keygen -p -m PEM -f /home/pi/.ssh/id_rsa`
+            * Correct key:  `-----BEGIN RSA PRIVATE KEY-----`
             * If ssh key starts with `-----BEGIN OPENSSH PRIVATE KEY-----` **IT WILL NOT WORK**
 
 ### Unencrypted key
