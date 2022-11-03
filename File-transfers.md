@@ -45,12 +45,13 @@ SFTP protocol implemented via libcurl.
 ## Paramiko SFTP
 SFTP protocol implemented via the paramiko module.
 
-* Supports relative remote paths.
+* Supports relative and full remote paths.
+    * Does **not** support tilde `~` shortcut
 * Automatically uses ssh keys (rsa, dsa, ecdsa) if located at default paths
-   * https://docs.paramiko.org/en/stable/api/client.html#paramiko.client.SSHClient.connect
-       * `$HOME/.ssh/id_rsa`
-       * `$HOME/.ssh/id_dsa`
-       * `$HOME/.ssh/id_ecdsa`
+    * https://docs.paramiko.org/en/stable/api/client.html#paramiko.client.SSHClient.connect
+        * `$HOME/.ssh/id_rsa`
+        * `$HOME/.ssh/id_dsa`
+        * `$HOME/.ssh/id_ecdsa`
 
 # FTP
 ## PycURL FTP
