@@ -28,9 +28,10 @@ SFTP protocol implemented via libcurl.
 * You may have to manually accept the remote hostkey using ssh on the command line before file transfers can occur.
 * Use `PycURL Options` for key based authentication
     * Only supports rsa keys in PEM format when libcurl compiled with libgcrypt (Debian, Raspbian, etc)
-        * Convert keys using `ssh-keygen -p -m PEM -f /home/pi/.ssh/id_rsa`
-            * Correct key:  `-----BEGIN RSA PRIVATE KEY-----`
-            * If ssh key starts with `-----BEGIN OPENSSH PRIVATE KEY-----` **IT WILL NOT WORK**
+        * Does **not** support dsa, ecdsa, or ed25519 keys
+    * Convert keys using `ssh-keygen -p -m PEM -f /home/pi/.ssh/id_rsa`
+        * Correct key:  `-----BEGIN RSA PRIVATE KEY-----`
+        * If ssh key starts with `-----BEGIN OPENSSH PRIVATE KEY-----` **IT WILL NOT WORK**
 
 ### Unencrypted key
 ```
@@ -58,11 +59,12 @@ SFTP protocol implemented via the paramiko module.
 
 * Supports relative and full remote paths.
     * Does **not** support tilde `~` shortcut
-* Automatically uses ssh keys (rsa, dsa, ecdsa) if located at default paths
+* Automatically uses ssh keys (rsa, dsa, ecdsa, ed25519) if located at default paths
     * https://docs.paramiko.org/en/stable/api/client.html#paramiko.client.SSHClient.connect
         * `$HOME/.ssh/id_rsa`
         * `$HOME/.ssh/id_dsa`
         * `$HOME/.ssh/id_ecdsa`
+        * `$HOME/.ssh/id_ed25519`
 
 # FTP
 ## PycURL FTP
