@@ -82,6 +82,39 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
+## Altair raw mode
+```
+{
+    "PROPERTIES": {},
+    "SWITCHES": {
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "INDI_RAW"
+            ]
+        }
+    }
+}
+```
+
+## Altair 224C full resolution
+```
+{
+    "PROPERTIES": {},
+    "SWITCHES": {
+        "CCD_RESOLUTION": {
+            "on": [
+                "1280 x 960"
+            ]
+        },
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "INDI_RAW"
+            ]
+        }
+    }
+}
+```
+
 ## Canon resolution
 ```
 {
