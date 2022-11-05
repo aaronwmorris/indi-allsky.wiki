@@ -69,7 +69,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 {
     "PROPERTIES" : {
         "TC_HGC_SET" : {
-            "HCG Threshold" : 100,
+            "HCG Threshold" : 900,
             "HCG/LCG gain ratio" : 4.5
         }
     },
