@@ -169,15 +169,31 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
-## CCD Simulator - Point at M13
+## CCD Simulator - Point at M13, cooling, color, custom config
 ```
 {
-    "PROPERTIES" : {
-        "EQUATORIAL_PE" : {
-            "RA_PE"  : 16.7175,
-            "DEC_PE" : 36.4233
+    "PROPERTIES": {
+        "SCOPE_INFO": {
+            "FOCAL_LENGTH": 3000,
+            "APERTURE": 300
+        },
+        "EQUATORIAL_PE": {
+            "RA_PE": 16.7175,
+            "DEC_PE": 36.4233
+        },
+        "CCD_TEMP_RAMP": {
+            "RAMP_SLOPE": 5,
+            "RAMP_THRESHOLD": 1
+        },
+        "CCD_TEMPERATURE": {
+            "CCD_TEMPERATURE_VALUE": -1.2
         }
     },
-    "SWITCHES" : {}
+    "SWITCHES": {
+        "SIMULATE_BAYER": {
+            "on": ["INDI_ENABLED"],
+            "off": ["INDI_DISABLED"]
+        }
+    }
 }
 ```
