@@ -174,7 +174,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     "PROPERTIES": {},
     "TEXT": {
         "ONLINE_PATH": {
-            "URL_PATH": "http://10.11.12.13/cgi-bin/api.cgi?cmd=Snap&channel=0&rs=abcdefg123456789&user=username&password=password"
+            "URL_PATH": "https://10.11.12.13/cgi-bin/api.cgi?cmd=Snap&channel=0&rs=abcdefg123456789&user=username&password=password"
         }
     },
     "SWITCHES": {
