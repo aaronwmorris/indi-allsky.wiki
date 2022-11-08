@@ -186,7 +186,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
         }
     }
 }
-
+```
 
 ## CCD Simulator - Point at M13, cooling, color, custom config
 ```
