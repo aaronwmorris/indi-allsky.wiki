@@ -157,7 +157,6 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
-
 ```
 {
     "PROPERTIES": {},
@@ -168,6 +167,26 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
+
+## Webcam - IP Camera - Reolink
+{
+    "PROPERTIES": {},
+    "TEXT": {
+        "ONLINE_PATH": {
+            "URL_PATH": "http://10.11.12.13/cgi-bin/api.cgi?cmd=Snap&channel=0&rs=abcdefg123456789&user=username&password=password"
+        }
+    },
+    "SWITCHES": {
+        "CAPTURE_DEVICE": {
+            "on": ["IP Camera"]
+        },
+        "ONLINE_PROTOCOL": {
+            "on": ["HTTP"],
+            "off": ["CUSTOM"]
+        }
+    }
+}
+
 
 ## CCD Simulator - Point at M13, cooling, color, custom config
 ```
