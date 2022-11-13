@@ -1,3 +1,4 @@
+1. Save FITS
 1. Dark frame calibration
 1. Calculate jSQM
 1. Debayer
