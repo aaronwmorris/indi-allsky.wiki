@@ -4,6 +4,7 @@
 1. Debayer
 1. Save RAW
 1. Downsample to 8-bit
+1. Rotate
 1. Flip verticle
 1. Flip hoizontal
 1. Calculate ADU
