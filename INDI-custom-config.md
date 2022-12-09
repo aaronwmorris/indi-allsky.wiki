@@ -25,6 +25,16 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
+## Temperature ramp
+```
+    "PROPERTIES" : {
+        "CCD_TEMP_RAMP": {
+            "RAMP_SLOPE": 5,
+            "RAMP_THRESHOLD": 1
+        }
+    }
+```
+
 ## ZWO 8-bit mode
 ```
 {
@@ -200,13 +210,6 @@ INDI provides a common interface for configuring astronomy equipment, but each d
         "EQUATORIAL_PE": {
             "RA_PE": 16.7175,
             "DEC_PE": 36.4233
-        },
-        "CCD_TEMP_RAMP": {
-            "RAMP_SLOPE": 5,
-            "RAMP_THRESHOLD": 1
-        },
-        "CCD_TEMPERATURE": {
-            "CCD_TEMPERATURE_VALUE": -1.2
         }
     },
     "SWITCHES": {
