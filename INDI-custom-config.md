@@ -136,7 +136,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
 {
     "PROPERTIES" : {
         "CCD_TEMP_RAMP" : {
-            "RAMP_SLOPE"     : 2,
+            "RAMP_SLOPE"     : 5,
             "RAMP_THRESHOLD" : 0.5
         }
     },
