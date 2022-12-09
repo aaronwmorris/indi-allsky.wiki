@@ -25,16 +25,6 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
-## Temperature ramp
-```
-    "PROPERTIES" : {
-        "CCD_TEMP_RAMP": {
-            "RAMP_SLOPE": 5,
-            "RAMP_THRESHOLD": 1
-        }
-    }
-```
-
 ## ZWO 8-bit mode
 ```
 {
@@ -141,15 +131,13 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 
 ## CCD cooling
+indi-allsky has native support for controlling temperature, however, you can still control the rate of temperature change
 ```
 {
     "PROPERTIES" : {
         "CCD_TEMP_RAMP" : {
             "RAMP_SLOPE"     : 2,
-            "RAMP_THRESHOLD" : 0.2
-        },
-        "CCD_TEMPERATURE" : {
-            "CCD_TEMPERATURE_VALUE" : -5.0
+            "RAMP_THRESHOLD" : 0.5
         }
     },
     "SWITCHES" : {}
