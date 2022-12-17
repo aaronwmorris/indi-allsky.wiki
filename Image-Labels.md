@@ -46,6 +46,7 @@ Exposure {exposure:0.6f}
 Gain {gain:d}
 Temp {temp:0.1f}{temp_unit:s}
 Stacking {stack_method:s}
+Stack Count {stack_count:d}
 Stars {stars:d}
 SQM {sqm:0.0f}
 Detections {detections:s}
@@ -53,6 +54,4 @@ Sun Alt {sun_alt:0.1f}
 Moon Alt {moon_alt:0.1f}
 Moon Phase {moon_phase:0.1f}%
 Sun/Moon Separation {sun_moon_sep:0.1f}
-Stacking {stack_method:s}
-Stack Count {stack_count:d}
 ```
