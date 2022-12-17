@@ -17,3 +17,12 @@ Add to `/boot/config.txt`
 ```
 dtoverlay=imx378
 ```
+
+# Customizations
+The command used to generate images with libcamera-raw may be customized.
+
+## IMX477 and IMX378
+Bin2 mode (half resolution)
+```
+--mode 2028:1520
+```
