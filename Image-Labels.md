@@ -7,10 +7,12 @@ https://docs.python.org/3/library/string.html#formatspec
 ## Defaults
 This is the default template
 ```
-{timestamp:%Y%m%d %H:%M:%S}
+{timestamp:%Y.%m.%d %H:%M:%S}
+Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
 Gain {gain:d}
 Temp {temp:0.1f}{temp_unit:s}
+Stacking {stack_method:s}
 Stars {stars:d}
 ```
 
@@ -31,18 +33,26 @@ Stars {stars:d}
 | moon_alt     | float        | Moon altitude |
 | moon_phase   | float        | Moon phase percentage |
 | sun_moon_sep | float        | Angular separation of sun and moon |
+| latitude     | float        | Latitude |
+| longitude    | float        | Longitude |
+| stack_method | str          | Stacking method |
+| stack_count  | int          | Stack count |
 
 ## Full example
 ```
-{timestamp:%Y%m%d %H:%M:%S}
+{timestamp:%Y.%m.%d %H:%M:%S}
+Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
 Gain {gain:d}
 Temp {temp:0.1f}{temp_unit:s}
-SQM {sqm:0.0f}
+Stacking {stack_method:s}
 Stars {stars:d}
+SQM {sqm:0.0f}
 Detections {detections:s}
 Sun Alt {sun_alt:0.1f}
 Moon Alt {moon_alt:0.1f}
 Moon Phase {moon_phase:0.1f}%
 Sun/Moon Separation {sun_moon_sep:0.1f}
+Stacking {stack_method:s}
+Stack Count {stack_count:d}
 ```
