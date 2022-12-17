@@ -26,3 +26,14 @@ Bin2 mode (half resolution).  This is useful with SoCs with lower memory resourc
 ```
 --mode 2028:1520
 ```
+
+## 64mp Hawk-eye
+Bin2 (16mp)
+```
+--mode 4624:3472
+```
+
+Bin4 (4mp)
+```
+--mode 2312:1736
+```
