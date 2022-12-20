@@ -196,8 +196,8 @@ indi-allsky has native support for controlling temperature, however, you can sti
             "APERTURE": 45
         },
         "SIMULATOR_SETTINGS": {
-            "SIM_SATURATION": 10,
-            "SIM_SKYGLOW": 18.0,
+            "SIM_SATURATION": 9.0,
+            "SIM_SKYGLOW": 10.5,
             "SIM_ROTATION": 90.0
         }
     },
