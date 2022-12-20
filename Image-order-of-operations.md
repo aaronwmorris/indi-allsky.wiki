@@ -1,6 +1,7 @@
 1. Save FITS
 1. Dark frame calibration
 1. Calculate jSQM
+1. Stack
 1. Debayer
 1. Save RAW
 1. Downsample to 8-bit
