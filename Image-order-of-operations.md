@@ -4,7 +4,6 @@
 1. Rotate
 1. Flip vertical
 1. Flip horizontal
-1. Crop
 1. Stack
 1. Debayer
 1. Save RAW
@@ -17,6 +16,7 @@
     1. Manual WB
     1. Auto WB
 1. Contrast enhance
+1. Crop
 1. Scale image
 1. Write text
 1. Save image
