@@ -187,18 +187,17 @@ indi-allsky has native support for controlling temperature, however, you can sti
 }
 ```
 
-## CCD Simulator - Point at M13, cooling, color, custom config
+## CCD Simulator - color, custom config
 ```
 {
     "PROPERTIES": {
         "SCOPE_INFO": {
-            "FOCAL_LENGTH": 3000,
-            "APERTURE": 300
+            "FOCAL_LENGTH": 300,
+            "APERTURE": 150
         },
-        "EQUATORIAL_PE": {
-            "RA_PE": 16.7175,
-            "DEC_PE": 36.4233
-        }
+        "SIMULATOR_SETTINGS" : {
+            "SIM_SATURATION" : 12
+        },
     },
     "SWITCHES": {
         "SIMULATE_BAYER": {
