@@ -192,11 +192,12 @@ indi-allsky has native support for controlling temperature, however, you can sti
 {
     "PROPERTIES": {
         "SCOPE_INFO": {
-            "FOCAL_LENGTH": 300,
-            "APERTURE": 150
+            "FOCAL_LENGTH": 45,
+            "APERTURE": 45
         },
-        "SIMULATOR_SETTINGS" : {
-            "SIM_SATURATION" : 12
+        "SIMULATOR_SETTINGS": {
+            "SIM_SATURATION": 10,
+            "SIM_SKYGLOW": 18.0
         }
     },
     "SWITCHES": {
