@@ -18,29 +18,31 @@ Stars {stars:d}
 
 ## Variables
 
-| Name         | Type         | Info |
-| ------------ | ------------ | ---- |
-| timestamp    | datetime     | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
-| ts           | datetime     | Shortcut for `timestamp` |
-| exposure     | float        | Image exposure |
-| gain         | int          | Camera gain |
-| temp         | float        | Camera temperature |
-| temp_unit    | str          | Temperature unit |
-| sqm          | float        | SQM average |
-| stars        | int          | Star count |
-| detections   | str          | Line detections (True or False) |
-| sun_alt      | float        | Sun altitude |
-| moon_alt     | float        | Moon altitude |
-| moon_phase   | float        | Moon phase percentage |
-| sun_moon_sep | float        | Angular separation of sun and moon |
-| latitude     | float        | Latitude |
-| longitude    | float        | Longitude |
-| stack_method | str          | Stacking method |
-| stack_count  | int          | Stack count |
+| Name           | Type         | Info |
+| -------------- | ------------ | ---- |
+| timestamp      | datetime     | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
+| ts             | datetime     | Shortcut for `timestamp` |
+| exposure       | float        | Image exposure |
+| gain           | int          | Camera gain |
+| temp           | float        | Camera temperature |
+| temp_unit      | str          | Temperature unit |
+| sqm            | float        | SQM average |
+| stars          | int          | Star count |
+| detections     | str          | Line detections (True or False) |
+| sun_alt        | float        | Sun altitude |
+| moon_alt       | float        | Moon altitude |
+| moon_phase     | float        | Moon phase percentage |
+| sun_moon_sep   | float        | Angular separation of sun and moon |
+| latitude       | float        | Latitude |
+| longitude      | float        | Longitude |
+| sidereal_time  | str          | Local apparent sidereal time |
+| stack_method   | str          | Stacking method |
+| stack_count    | int          | Stack count |
 
 ## Full example
 ```
 {timestamp:%Y.%m.%d %H:%M:%S}
+{sidereal_time:s}
 Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
 Gain {gain:d}
