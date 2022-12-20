@@ -2,8 +2,9 @@
 1. Save FITS
 1. Calculate jSQM
 1. Rotate
-1. Flip verticle
-1. Flip hoizontal
+1. Flip vertical
+1. Flip horizontal
+1. Crop
 1. Stack
 1. Debayer
 1. Save RAW
@@ -11,7 +12,6 @@
 1. Calculate ADU
 1. Detect stars
 1. Line detection
-1. Crop
 1. White balance
     1. SCNR
     1. Manual WB
