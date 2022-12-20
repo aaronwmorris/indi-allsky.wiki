@@ -197,7 +197,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
         },
         "SIMULATOR_SETTINGS" : {
             "SIM_SATURATION" : 12
-        },
+        }
     },
     "SWITCHES": {
         "SIMULATE_BAYER": {
