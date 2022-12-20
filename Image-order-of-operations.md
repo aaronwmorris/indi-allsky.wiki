@@ -1,22 +1,21 @@
-1. Dark frame calibration
 1. Save FITS
+1. Dark frame calibration
 1. Calculate jSQM
-1. Rotate
-1. Flip vertical
-1. Flip horizontal
-1. Stack
 1. Debayer
 1. Save RAW
 1. Downsample to 8-bit
+1. Rotate
+1. Flip verticle
+1. Flip hoizontal
 1. Calculate ADU
 1. Detect stars
 1. Line detection
+1. Crop
 1. White balance
     1. SCNR
     1. Manual WB
     1. Auto WB
 1. Contrast enhance
-1. Crop
 1. Scale image
 1. Write text
 1. Save image
