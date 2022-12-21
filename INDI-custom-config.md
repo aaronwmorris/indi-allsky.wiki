@@ -145,6 +145,17 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
+## Altair Offset
+```
+{
+    "PROPERTIES" : {
+        "CCD_OFFSET" : {
+            "OFFSET" : 10
+        }
+    },
+    "SWITCHES" : {}
+}
+```
 
 # DSLR
 ## Canon resolution
