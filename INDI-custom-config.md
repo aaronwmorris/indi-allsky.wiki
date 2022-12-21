@@ -95,6 +95,24 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
+## Altair 290C full resolution
+```
+{
+    "PROPERTIES": {},
+    "SWITCHES": {
+        "CCD_RESOLUTION": {
+            "on": [
+                "1920 x 1080"
+            ]
+        },
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "INDI_RAW"
+            ]
+        }
+    }
+}
+```
 
 ## Altair 224C full resolution
 ```
