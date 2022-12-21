@@ -24,7 +24,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
-
+# ZWO
 ## ZWO 8-bit mode
 ```
 {
@@ -37,7 +37,19 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
+## ZWO Offset
+```
+{
+    "PROPERTIES" : {
+        "CCD_CONTROLS" : {
+            "Offset" : 10
+        }
+    },
+    "SWITCHES" : {}
+}
+```
 
+# Svbony
 ## Svbony sv305 8-bit mode
 ```
 {
@@ -51,6 +63,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
+# PlayerOne Astronomy
 ## PlayerOne 8-bit mode
 ```
 {
@@ -63,7 +76,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
-
+# Touptek
 ## Touptek High Conversion Gain mode
 ```
 {
@@ -133,6 +146,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
+# DSLR
 ## Canon resolution
 ```
 {
@@ -162,6 +176,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
 }
 ```
 
+# Webcam
 ## Webcam resolution
 ```
 {
@@ -205,6 +220,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
 }
 ```
 
+# Simulator
 ## CCD Simulator - color, custom config
 ```
 {
