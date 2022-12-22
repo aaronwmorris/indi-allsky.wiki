@@ -12,6 +12,8 @@ The web interface is designed to run with a self-signed server certificate.  The
 * [HSTS](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) to enforce HTTPS mode
 * Session cookies are set with secure flag
 
+Web authentication is currently provided by a simple realm based authentication (ie .htaccess) at the web server level.
+
 # Privileged Access
 The indi-allsky OS user is assigned the following designated privileged actions:
 * Shutdown/reboot system (via web inteface)
