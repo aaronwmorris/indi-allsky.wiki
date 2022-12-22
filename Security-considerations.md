@@ -1,0 +1,18 @@
+# Design principles
+I have tried to take security considerations as a first class design principle.  While there may be some compromises security-wise, I have tried to do the Right Thing© to minimize risks.
+
+# Web Interface
+The web interface is designed to run with a self-signed server certificate.  The certificate is generated on first run of setup.sh and is stored in with the system server certificates in `/usr/local/share/ca-certificates/` and added to the system trust store.
+* 4096 bit key
+* SHA512 hash
+* SAN extension
+
+[Flask](https://flask.palletsprojects.com/) is used as the application server layer.  CSRF tokens are used for all server interactions and should prevent most cross-site scripting attacks.
+
+# Privileged Access
+The indi-allsky OS user is assigned the following designated privileged actions:
+* Shutdown/reboot system (via web inteface)
+* Set system time (via web interface)
+* Auto-mount USB sticks
+
+All of these activities are performed via standard [SystemD](https://www.freedesktop.org/wiki/Software/systemd/) and [udisks](https://www.freedesktop.org/wiki/Software/udisks/) interfaces.  Privileges are assigned using standard [polkit](http://www.freedesktop.org/wiki/Software/polkit) definitions.
