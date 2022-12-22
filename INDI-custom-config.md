@@ -240,16 +240,27 @@ indi-allsky has native support for controlling temperature, however, you can sti
             "FOCAL_LENGTH": 45,
             "APERTURE": 45
         },
+        "CCD_OFFSET": {
+            "OFFSET": 10
+        },
         "SIMULATOR_SETTINGS": {
+            "SIM_XRES": 1920,
+            "SIM_YRES": 1080,
+            "SIM_XSIZE": 2.4,
+            "SIM_YSIZE": 2.4,
             "SIM_SATURATION": 9.0,
-            "SIM_SKYGLOW": 10.5,
+            "SIM_SKYGLOW": 11.0,
             "SIM_ROTATION": 90.0
         }
     },
     "SWITCHES": {
         "SIMULATE_BAYER": {
-            "on": ["INDI_ENABLED"],
-            "off": ["INDI_DISABLED"]
+            "on": [
+                "INDI_ENABLED"
+            ],
+            "off": [
+                "INDI_DISABLED"
+            ]
         }
     }
 }
