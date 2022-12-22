@@ -8,6 +8,9 @@ The web interface is designed to run with a self-signed server certificate.  The
 * SAN extension
 
 [Flask](https://flask.palletsprojects.com/) is used as the application server layer.  CSRF tokens are used for all server interactions and should prevent most cross-site scripting attacks.
+* CSRF to prevent XSS attacks
+* HSTS to enforce HTTPS mode
+* Session cookies are set with secure flag
 
 # Privileged Access
 The indi-allsky OS user is assigned the following designated privileged actions:
