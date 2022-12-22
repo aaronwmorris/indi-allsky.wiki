@@ -76,6 +76,18 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
+## PlayerOne Offset
+```
+{
+    "PROPERTIES" : {
+        "CCD_CONTROLS" : {
+            "Offset" : 80
+        }
+    },
+    "SWITCHES" : {}
+}
+```
+
 # Touptek
 ## Touptek High Conversion Gain mode
 ```
@@ -146,6 +158,19 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 ## Altair Offset
+```
+{
+    "PROPERTIES" : {
+        "CCD_OFFSET" : {
+            "OFFSET" : 10
+        }
+    },
+    "SWITCHES" : {}
+}
+```
+
+# QHY
+## QHY Offset
 ```
 {
     "PROPERTIES" : {
