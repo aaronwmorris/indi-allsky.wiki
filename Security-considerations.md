@@ -8,7 +8,7 @@ The web interface is designed to run with a self-signed server certificate.  The
 * SAN extension
 
 [Flask](https://flask.palletsprojects.com/) is used as the application server layer.  CSRF tokens are used for all server interactions and should prevent most cross-site scripting attacks.
-* [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery) to prevent XSS attacks
+* [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery) tokens to prevent XSS attacks
 * [HSTS](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) to enforce HTTPS mode
 * Session cookies are set with secure flag
 
