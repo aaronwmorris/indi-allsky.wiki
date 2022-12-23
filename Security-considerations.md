@@ -21,3 +21,6 @@ The indi-allsky OS user is assigned the following designated privileged actions:
 * Auto-mount USB sticks
 
 All of these activities are performed via standard [SystemD](https://www.freedesktop.org/wiki/Software/systemd/) and [udisks](https://www.freedesktop.org/wiki/Software/udisks/) interfaces.  Privileges are assigned using standard [polkit](http://www.freedesktop.org/wiki/Software/polkit) definitions.
+
+# Warnings
+* Images and videos may be deleted from the web interface.  There are facilities to prevent accidental deletion, however there are no access controls to prevent access to these functions once a user is able to login.  All valid users have full privileges.
