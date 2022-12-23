@@ -24,3 +24,4 @@ All of these activities are performed via standard [SystemD](https://www.freedes
 
 # Warnings
 * Images and videos may be deleted from the web interface.  There are facilities to prevent accidental deletion, however there are no access controls to prevent access to these functions once a user is able to login.  All valid users have full privileges.
+* indi-allsky uses various astronomy and image manipulation related python libraries.  Most of these libraries are community managed and may contain security vulnerabilities.
