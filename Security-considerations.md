@@ -1,6 +1,15 @@
 # Design principles
 I have tried to take security considerations as a first class design principle.  While there may be some compromises security-wise, I have tried to do the Right Thing© to minimize risks.
 
+# General
+* All software components run as a non-privileged (non-root) user.  Any user may be used--the pi user is not assumed.
+    * indiserver
+    * indi-allsky
+    * flask
+* The user used will be added as a member of the following groups for device access:
+    * `video` - Access to web cameras
+    * `dialout` - Access to serial ports
+
 # Privileged Access
 The indi-allsky OS user is assigned the following designated privileged actions:
 * Shutdown/reboot system (via web inteface)
