@@ -3,7 +3,7 @@
 1. Calculate jSQM
 1. Stack
 1. Debayer
-1. Save RAW
+1. Save RAW (non-stacked)
 1. Downsample to 8-bit
 1. Rotate
 1. Flip verticle
