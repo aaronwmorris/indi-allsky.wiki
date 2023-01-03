@@ -49,6 +49,18 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
+## ZWO USB Bandwidth
+```
+{
+    "PROPERTIES" : {
+        "CCD_CONTROLS" : {
+            "BandWidth" : 40
+        }
+    },
+    "SWITCHES" : {}
+}
+```
+
 # Svbony
 ## Svbony sv305 8-bit mode
 ```
