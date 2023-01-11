@@ -28,14 +28,17 @@ The web interface is designed to run with a self-signed server certificate.  The
 [Flask](https://flask.palletsprojects.com/) is used as the application server layer.  CSRF tokens are used for all server interactions and should prevent most cross-site scripting attacks.
 * [CSRF](https://en.wikipedia.org/wiki/Cross-site_request_forgery) tokens to prevent XSS attacks
 * [HSTS](https://en.wikipedia.org/wiki/HTTP_Strict_Transport_Security) to enforce HTTPS mode
+* Argon2 password hashing
 * Session cookies are set with secure flag
 * [SQLAlchemy](https://www.sqlalchemy.org/) ORM to prevent SQL injection attacks
-
-Web authentication is currently provided by a simple realm based authentication (ie .htaccess) at the web server level.
+* 3 levels of access control
+    * Anonymous - only able to view images and videos
+    * Staff - Able to view indi-allsky and system configuration, not able to make changes
+    * Admin - Full administrative control
+* Authentication is provided by [flask-login](https://flask-login.readthedocs.io/) and is controlled via IDs in the indi-allsky database.
 
 # File transfers
 indi-allsky supports several secure (and unsecure) file transfer protocols.  indi-allsky may bypass certificate and host key validations for convenience.
 
 # Warnings
-* Images and videos may be deleted from the web interface.  There are facilities to prevent accidental deletion, however there are no access controls to prevent access to these functions once a user is able to login.  All valid users have full privileges.
 * indi-allsky uses various astronomy and image manipulation related python libraries.  Most of these libraries are community managed and may contain security vulnerabilities.
