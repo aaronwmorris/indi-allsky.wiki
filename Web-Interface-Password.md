@@ -1,22 +1,31 @@
 # General
 
-The default credentials for the web interface are
-* User: `admin`
-* Password: `secret`
+The initial credentials for the web interface are created during the run of the setup.sh script.
+
 
 ## Change password
 The web interface password may be changed with the following commands:
 ```
-htpasswd /etc/indi-allsky/apache.passwd admin
+./misc/usertool.py resetpass -u username
 ```
 
 ## New Users
 New users may be added with the following commands:
 ```
-htpasswd /etc/indi-allsky/apache.passwd username
+./misc/usertool.py adduser -u username
+```
+
+## Set user as administrator
+```
+./misc/usertool.py setadmin -u username
+```
+
+## Deactivate/lock user
+```
+./misc/usertool.py setinactive -u username
 ```
 
 ## Delete Uses
 ```
-htpasswd -D /etc/indi-allsky/apache.passwd username
+./misc/usertool.py deleteuser -u username
 ```
