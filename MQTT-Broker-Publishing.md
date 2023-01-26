@@ -18,6 +18,19 @@ The default base topic is `indi-allsky/`.  This can be overridden in the config 
 | indi-allsky/moonphase  | float     | Moon phase % |
 | indi-allsky/moonmode   | bool      | True if indi-allsky has detected moon mode |
 | indi-allsky/night      | bool      | True if indi-allsky is in night mode |
+| indi-allsky/latitude   | float     | Latitude |
+| indi-allsky/longitude  | float     | Longitude |
+| indi-allsky/sidereal_time | str    | Sidereal time |
+| indi-allsky/cpu/user      | float  | User CPU Usage (percent) |
+| indi-allsky/cpu/system    | float  | System CPU Usage |
+| indi-allsky/cpu/nice      | float  | Nice CPU Usage |
+| indi-allsky/cpu/iowait    | float  | IO Wait CPU Usage |
+| indi-allsky/cpu/total     | float  | Total CPU Usage |
+| indi-allsky/memory/user   | float  | Memory Usage (percent) |
+| indi-allsky/memory/cached | float  | Cached Memory Usage |
+| indi-allsky/memory/total  | float  | Total Memory Usage |
+| indi-allsky/disk/root     | float  | Root Filesystem Usage (percent) |
+| indi-allsky/disk/MOUNTPOINT | float  | Filesystem Usage (for each mountpoint) |
 
 
 ## Local broker
