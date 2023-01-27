@@ -36,10 +36,11 @@ source virtualenv/indi-allsky/bin/activate
 * `--count` - The number of exposures to stack for each exposure level (default: 10)
 * `--time_delta` - The time delta between each exposure level (default: 5 seconds)
 * `--temp_delta` - The temperature delta between each exposure set (default: 5 degrees)
+* `--no-daytime` - Disable generating daytime dark calibration frames
 
 ## Temperature calibrated darks
 
-Using the `tempaverage` or `tempsigmaclip` options will generate a series of master darks at every 5c degree decrease.  Every 5c degree drop, a full set of darks will be generated at 5s exposure increments.
+Using the `tempaverage` or `tempsigmaclip` options will generate a series of master darks at every 5c degree decrease.  Every 5c degree drop, a full set of darks will be generated at 5s exposure increments.  Generating daytime dark frames is automatically disabled in these modes.
 
 I would recommend a 3-6 foot USB cable so the camera can be placed in a freezer or refrigerator appliance while the computer can be kept room temperature.  As soon as the camera is placed in the freezer, start the darks.py program with the `tempsigmaclip` option.  A series of master darks will be generated at the initial temperature.  The program will then wait for the camera to decrease 5c degrees from the initial temperature and take a new series.  This will happen until the camera reaches equilibrium with the freezer.  When the minimum temperature is reached, the program will have to be manually cancelled with `control-c`.
 
