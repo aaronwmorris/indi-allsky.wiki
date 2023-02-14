@@ -35,7 +35,7 @@ SFTP protocol implemented via libcurl.
         * If ssh key starts with `-----BEGIN OPENSSH PRIVATE KEY-----` **IT WILL NOT WORK**
 
 ### Unencrypted key
-```
+```json
 {
     "SSH_PRIVATE_KEYFILE": "/home/aaron/.ssh/id_rsa",
     "SSH_PUBLIC_KEYFILE": "/home/aaron/.ssh/id_rsa.pub",
@@ -45,7 +45,7 @@ SFTP protocol implemented via libcurl.
 ```
 
 ### Encrypted key
-```
+```json
 {
     "SSH_PRIVATE_KEYFILE": "/home/aaron/.ssh/id_rsa",
     "SSH_PUBLIC_KEYFILE": "/home/aaron/.ssh/id_rsa.pub",
