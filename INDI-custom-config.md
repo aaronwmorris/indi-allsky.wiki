@@ -1,7 +1,7 @@
 INDI provides a common interface for configuring astronomy equipment, but each device and vendor has custom options that can be configured via the custom INDI options.
 
 ## INDI Debugging
-```
+```json
 {
     "PROPERTIES" : {},
     "SWITCHES" : {
@@ -26,7 +26,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 # ZWO
 ## ZWO 8-bit mode
-```
+```json
 {
     "PROPERTIES" : {},
     "SWITCHES" : {
@@ -38,7 +38,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 ## ZWO Offset
-```
+```json
 {
     "PROPERTIES" : {
         "CCD_CONTROLS" : {
@@ -50,7 +50,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 
 ## ZWO USB Bandwidth
-```
+```json
 {
     "PROPERTIES" : {
         "CCD_CONTROLS" : {
@@ -63,7 +63,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 
 # Svbony
 ## Svbony sv305 8-bit mode
-```
+```json
 {
     "PROPERTIES" : {},
     "SWITCHES" : {
@@ -77,7 +77,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 
 # PlayerOne Astronomy
 ## PlayerOne 8-bit mode
-```
+```json
 {
     "PROPERTIES" : {},
     "SWITCHES" : {
@@ -89,7 +89,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 ## PlayerOne Offset
-```
+```json
 {
     "PROPERTIES" : {
         "CCD_CONTROLS" : {
@@ -102,7 +102,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 
 # Touptek
 ## Touptek High Conversion Gain mode
-```
+```json
 {
     "PROPERTIES" : {
         "TC_HGC_SET" : {
@@ -120,7 +120,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 
 ## Altair raw mode
-```
+```json
 {
     "PROPERTIES": {},
     "SWITCHES": {
@@ -133,7 +133,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 ## Altair 290C full resolution
-```
+```json
 {
     "PROPERTIES": {},
     "SWITCHES": {
@@ -152,7 +152,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 
 ## Altair 224C full resolution
-```
+```json
 {
     "PROPERTIES": {},
     "SWITCHES": {
@@ -170,7 +170,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 ## Altair Offset
-```
+```json
 {
     "PROPERTIES" : {
         "CCD_OFFSET" : {
@@ -183,7 +183,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 
 # QHY
 ## QHY Offset
-```
+```json
 {
     "PROPERTIES" : {
         "CCD_OFFSET" : {
@@ -196,7 +196,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 
 # DSLR
 ## Canon resolution
-```
+```json
 {
     "PROPERTIES" : {
         "CCD_INFO" : {
@@ -212,7 +212,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 
 ## CCD cooling
 indi-allsky has native support for controlling temperature, however, you can still control the rate of temperature change
-```
+```json
 {
     "PROPERTIES" : {
         "CCD_TEMP_RAMP" : {
@@ -226,7 +226,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
 
 # Webcam
 ## Webcam resolution
-```
+```json
 {
     "PROPERTIES" : {},
     "SWITCHES" : {
@@ -236,7 +236,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
     }
 }
 ```
-```
+```json
 {
     "PROPERTIES": {},
     "SWITCHES": {
@@ -248,7 +248,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
 ```
 
 ## Webcam - IP Camera - Reolink
-```
+```json
 {
     "PROPERTIES": {},
     "TEXT": {
