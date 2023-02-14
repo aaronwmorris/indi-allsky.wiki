@@ -3,7 +3,7 @@ These instructions are mainly for Raspberry PI hardware.  If your hardware has 4
 
 ## Decrease swappiness
 This will decrease the rate at which the Linux kernel will swap out memory pages to the swap file and reduce disk I/O.
-```
+```bash
 echo "vm.swappiness = 1" | sudo tee /etc/sysctl.d/90-swappiness.conf
 
 sudo sysctl --system
@@ -15,7 +15,7 @@ The swappiness setting may have to be commented out in ```/etc/sysctl.conf```
 ## Increase Swap space
 * Edit `/etc/dphys-swapfile`
 * Set `CONF_SWAPSIZE=512` to increase to 512MB
-```
+```bash
 sudo dphys-swapfile swapoff
 sudo dphys-swapfile setup
 sudo dphys-swapfile swapon
@@ -32,7 +32,7 @@ sudo dphys-swapfile swapon
 * Reboot
 
 ## Disable GUI
-```
+```bash
 systemctl set-default multi-user.target
 
 reboot
