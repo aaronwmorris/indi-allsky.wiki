@@ -10,7 +10,7 @@ indi-allsky has a bit of code to workaround this issue.  Periodically (every ~5 
 
 ## INDI_CONFIG_DEFAULTS
 The following config is necessary to force the camera back into 16-bit mode.
-```
+```json
 {
     "PROPERTIES": {},
     "SWITCHES": {
