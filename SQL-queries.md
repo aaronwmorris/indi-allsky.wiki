@@ -1,6 +1,6 @@
 # General
 Start a sqlite session with the following command
-```
+```bash
 sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
 ```
 
@@ -8,7 +8,7 @@ sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
 
 * Show number of seconds between each image and the last image for the last 24 hours.
 
-```
+```sql
 SELECT
   i.id,
   i.createDate,
@@ -24,7 +24,7 @@ ORDER BY
 
 * Show SQM values and relative increase from last SQM value for the last hour.
 
-```
+```sql
 SELECT
   i.id,
   i.createDate,
