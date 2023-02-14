@@ -37,8 +37,8 @@ SFTP protocol implemented via libcurl.
 ### Unencrypted key
 ```json
 {
-    "SSH_PRIVATE_KEYFILE": "/home/aaron/.ssh/id_rsa",
-    "SSH_PUBLIC_KEYFILE": "/home/aaron/.ssh/id_rsa.pub",
+    "SSH_PRIVATE_KEYFILE": "/home/pi/.ssh/id_rsa",
+    "SSH_PUBLIC_KEYFILE": "/home/pi/.ssh/id_rsa.pub",
     "SSH_AUTH_TYPES": 1,
     "VERBOSE": 0
 }
@@ -47,8 +47,8 @@ SFTP protocol implemented via libcurl.
 ### Encrypted key
 ```json
 {
-    "SSH_PRIVATE_KEYFILE": "/home/aaron/.ssh/id_rsa",
-    "SSH_PUBLIC_KEYFILE": "/home/aaron/.ssh/id_rsa.pub",
+    "SSH_PRIVATE_KEYFILE": "/home/pi/.ssh/id_rsa",
+    "SSH_PUBLIC_KEYFILE": "/home/pi/.ssh/id_rsa.pub",
     "KEYPASSWD": "foobar",
     "SSH_AUTH_TYPES": 1,
     "VERBOSE": 0
