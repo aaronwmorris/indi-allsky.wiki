@@ -270,7 +270,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
 
 # Simulator
 ## CCD Simulator - color, custom config
-```
+```json
 {
     "PROPERTIES": {
         "SCOPE_INFO": {
