@@ -4,7 +4,7 @@ Create a script in /usr/local/bin
 
 ## Raspberry Pi
 /usr/local/bin/disable_leds.sh
-```
+```bash
 sudo tee /usr/local/bin/disable_leds.sh <<EOF
 #!/bin/bash
 
@@ -37,7 +37,7 @@ dtparam=eth_led1=4
 
 
 ## Orange Pi
-```
+```bash
 sudo tee /usr/local/bin/disable_leds.sh <<EOF
 #!/bin/bash
 
@@ -48,7 +48,7 @@ EOF
 ```
 
 ## AML-S905X-CC (Le Potato)
-```
+```bash
 sudo tee /usr/local/bin/disable_leds.sh <<EOF
 #!/bin/bash
 
@@ -60,12 +60,12 @@ EOF
 * Note: The red power LED cannot be disabled in software.
 
 Make script executable
-```
+```bash
 sudo chmod 755 /usr/local/bin/disable_leds.sh
 ```
 
 Add script to crontab
-```
+```bash
 sudo tee /etc/cron.d/disable_leds <<EOF
 @reboot root /usr/local/bin/disable_leds.sh >/dev/null 2>&1
 EOF
