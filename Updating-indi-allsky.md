@@ -23,3 +23,12 @@ systemctl --user stop gunicorn-indi-allsky.socket
 ```
 systemctl --user start indi-allsky
 ```
+
+# Rename master branch to main
+The master branch was renamed to `main` on Feb 17, 2023.  The following commands may be used to rename the branch on your local clone.
+```
+git branch -m master main
+git fetch origin
+git branch -u origin/main main
+git remote set-head origin -a
+```
