@@ -2,19 +2,19 @@
 indi-allsky fully automates the capture and processing of master dark calibration frames.  Currently, sigma clipping and average methods are supported.
 
 ## Acquire Dark Frames
-
+1. Cover your camera lens with something thick enough to block *ALL* light.
 1. Stop indi-allsky service
-```
-systemctl --user stop indi-allsky
-```
-2. Activate the indi-allsky python virtual environment
-```
-source virtualenv/indi-allsky/bin/activate
-```
-3. Run darks.py to capture and stack dark frames
-```
-./darks.py sigmaclip
-```
+    ```
+    systemctl --user stop indi-allsky
+    ```
+1. Activate the indi-allsky python virtual environment
+    ```
+    source virtualenv/indi-allsky/bin/activate
+    ```
+1. Run darks.py to capture and stack dark frames
+    ```
+    ./darks.py sigmaclip
+    ```
 
 * Darks will be generated in 5 second increments for the configured gain for night, moonmode, and day frames.
     * 10 exposures at each gain level are used to create the master darks.  The number of frames is configurable with `--count`.
