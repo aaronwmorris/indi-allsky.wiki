@@ -23,3 +23,13 @@ echo "vm.swappiness = 1" | sudo tee /etc/sysctl.d/90-swappiness.conf
 
 sudo sysctl --system
 ```
+
+## tmpfs
+Utilize a memory backed filesystem for /tmp to reduce writes
+
+```
+# /etc/fstab
+...
+tmpfs /tmp tmpfs defaults,nosuid,size=256m 0 0
+...
+```
