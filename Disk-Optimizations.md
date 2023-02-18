@@ -1,3 +1,8 @@
+# General
+Reducing disk I/O on SD and MMC class storage devices can significantly extend their lifetime.
+
+You can monitor per-process disk IO with `sudo iotop -oPa`
+
 ## journald
 systemd journald logging contributes to a significant amount of disk I/O.  Changing the storage to `volatile` only logs to memory.  This can result in an **80% reduction** of IOs on a standard all sky system.
 
