@@ -18,6 +18,8 @@ The indi-allsky OS user is assigned the following designated privileged actions:
 
 All of these activities are performed via standard [SystemD](https://www.freedesktop.org/wiki/Software/systemd/) and [udisks](https://www.freedesktop.org/wiki/Software/udisks/) interfaces.  Privileges are assigned using standard [polkit](http://www.freedesktop.org/wiki/Software/polkit) definitions.
 
+# Passwords
+* There is an option to encrypt passwords in the database using [Fernet](https://cryptography.io/en/latest/fernet/) symmetric encryption.  The encryption key is stored in `/etc/indi-allsky/flask.json` as `PASSWORD_KEY`
 
 # Web Interface
 The web interface is designed to run with a self-signed server certificate.  The certificate is generated on first run of setup.sh and is stored in with the system server certificates in `/usr/local/share/ca-certificates/` and added to the system trust store.
