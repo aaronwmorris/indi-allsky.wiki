@@ -6,8 +6,7 @@ You can monitor per-process disk IO with `sudo iotop -oPa`
 ## journald
 systemd journald logging contributes to a significant amount of disk I/O.  Changing the storage to `volatile` only logs to memory.  This can result in an **80% reduction** of IOs on a standard all sky system.
 
-![Screenshot_20221220_232400](https://user-images.githubusercontent.com/17464290/219992022-acdb5ed3-acab-4ead-9796-067ddb75e05f.jpg)
-
+![Screenshot_20230219_205900](https://user-images.githubusercontent.com/17464290/219992113-0440463a-e339-4938-b62b-0f29f8da0076.png)
 
 ```bash
 sudo mkdir /etc/systemd/journald.conf.d
