@@ -22,14 +22,14 @@ GRANT ALL PRIVILEGES ON indi_allsky.* TO 'username'@'%' IDENTIFIED BY 'password'
 "SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://username:password@localhost/indi_allsky",
 
 # ssl
-"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://username:password@localhost/indi_allsky?ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity",
+"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://username:password@hostname/indi_allsky?ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity",
 ```
 
 ### PyMySQL
 ```
 # no ssl
-"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password123@localhost/indi_allsky",
+"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password@localhost/indi_allsky",
 
 # ssl
-"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password123@localhost/indi_allsky?ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity=false",
+"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password@hostname/indi_allsky?ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity=false",
 ```
