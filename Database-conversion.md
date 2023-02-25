@@ -5,6 +5,11 @@ Use these instructions to convert your Sqlite database to MariaDB/MySQL.
 
         systemctl --user stop indi-allsky
 
+1. Ensure your database schema is at the latest level
+
+        flask db revision --autogenerate
+        flask db upgrade head
+
 1. Create new mysql database
     * https://github.com/aaronwmorris/indi-allsky/wiki/MySQL-MariaDB-Information
 
