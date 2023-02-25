@@ -5,7 +5,7 @@ cd indi-allsky
 ```
 2. Pull the latest changes via git
 ```
-git pull origin master
+git pull origin main
 ```
 3. Stop indi-allsky & gunicorn
 ```
