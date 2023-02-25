@@ -8,10 +8,10 @@ CREATE DATABASE indi_allsky
 ## Create user
 ```
 # no ssl
-GRANT ALL PRIVILEGES ON indi_allsky.* TO 'username'@'localhost' IDENTIFIED BY 'password';
+GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'localhost' IDENTIFIED BY 'password';
 
 # ssl
-GRANT ALL PRIVILEGES ON indi_allsky.* TO 'username'@'%' IDENTIFIED BY 'password' REQUIRE SSL;
+GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'%' IDENTIFIED BY 'password' REQUIRE SSL;
 ```
 
 ## Connection strings
@@ -19,25 +19,25 @@ GRANT ALL PRIVILEGES ON indi_allsky.* TO 'username'@'%' IDENTIFIED BY 'password'
 ### mysqlconnector
 ```
 # socket
-"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://username:password@/indi_allsky?unix_socket=/var/run/mysqld/mysqld.sock",
+"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:password@/indi_allsky?unix_socket=/var/run/mysqld/mysqld.sock",
 
 # no ssl
-"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://username:password@localhost:3306/indi_allsky",
+"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:password@localhost:3306/indi_allsky",
 
 # ssl
-"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://username:password@hostname:3306/indi_allsky?ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity",
+"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:password@hostname:3306/indi_allsky?ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity",
 ```
 
 ### PyMySQL
 ```
 # socket
-"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password@/indi_allsky?unix_socket=/var/run/mysqld/mysqld.sock",
+"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://indi_allsky_own:password@/indi_allsky?unix_socket=/var/run/mysqld/mysqld.sock",
 
 # no ssl
-"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password@localhost:3306/indi_allsky",
+"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://indi_allsky_own:password@localhost:3306/indi_allsky",
 
 # ssl
-"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password@hostname:3306/indi_allsky?ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity=false",
+"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://indi_allsky_own:password@hostname:3306/indi_allsky?ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity=false",
 ```
 
 ## SSL config
