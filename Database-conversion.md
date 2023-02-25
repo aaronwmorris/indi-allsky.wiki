@@ -34,3 +34,4 @@ Use these instructions to convert your Sqlite database to MariaDB/MySQL.
     * This process can take 3-5 minutes on Raspberry Pi hardware, be patient
 
 1. Run migration script
+1. Restart indi-allsky
