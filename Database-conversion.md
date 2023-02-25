@@ -1,26 +1,30 @@
 # General
 
 Use these instructions to convert your Sqlite database to MariaDB/MySQL.
+1. Stop indi-allsky
+
+        systemctl --user stop indi-allsky
 
 1. Create new mysql database
     * https://github.com/aaronwmorris/indi-allsky/wiki/MySQL-MariaDB-Information
 
+1. Update SqlAlchemy URL and migration folder in `/etc/indi-allsky/flask.json`
+    * `SQLALCHEMY_DATABASE_URI`
+    * `MIGRATION_FOLDER` - set to `/var/lib/indi-allsky/migrations_mysql`
+
 1. Initialize new migrations
 
-        flask db init --directory /var/lib/indi-allsky/migrations_mysql
+        flask db init
 
 1. Create initial revision
 
-        flask db revision --autogenerate --directory /var/lib/indi-allsky/migrations_mysql
+        flask db revision --autogenerate
 
 1. Upgrade revision
 
-        flask db upgrade head --directory /var/lib/indi-allsky/migrations_mysql
+        flask db upgrade head
 
 1. Update conversion script with the mysql url
     * misc/migrate_db.py
 
 1. Run migration script
-1. Update SqlAlchemy URL and migration folder in `/etc/indi-allsky/flask.json`
-    * `SQLALCHEMY_DATABASE_URI`
-    * `MIGRATION_FOLDER`
