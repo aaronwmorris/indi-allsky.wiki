@@ -29,7 +29,8 @@ Use these instructions to convert your Sqlite database to MariaDB/MySQL.
 
         flask db upgrade head
 
-1. Update conversion script with the mysql url
-    * misc/migrate_db.py
+1. Update conversion script with the mysql DST_URL
+    * `misc/convert_db.py`
+    * This process can take 3-5 minutes on Raspberry Pi hardware, be patient
 
 1. Run migration script
