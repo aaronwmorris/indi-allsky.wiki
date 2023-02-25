@@ -18,6 +18,9 @@ GRANT ALL PRIVILEGES ON indi_allsky.* TO 'username'@'%' IDENTIFIED BY 'password'
 
 ### mysqlconnector
 ```
+# socket
+"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://username:password/indi_allsky?unix_socket=/var/run/mysqld/mysqld.sock",
+
 # no ssl
 "SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://username:password@localhost:3306/indi_allsky",
 
@@ -27,6 +30,9 @@ GRANT ALL PRIVILEGES ON indi_allsky.* TO 'username'@'%' IDENTIFIED BY 'password'
 
 ### PyMySQL
 ```
+# socket
+"SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password/indi_allsky?unix_socket=/var/run/mysqld/mysqld.sock",
+
 # no ssl
 "SQLALCHEMY_DATABASE_URI": "mysql+pymysql://username:password@localhost:3306/indi_allsky",
 
