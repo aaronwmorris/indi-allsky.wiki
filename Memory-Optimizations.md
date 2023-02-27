@@ -33,7 +33,7 @@ sudo dphys-swapfile swapon
 
 ## Disable GUI
 ```bash
-systemctl set-default multi-user.target
+sudo systemctl set-default multi-user.target
 
 reboot
 ``` 
