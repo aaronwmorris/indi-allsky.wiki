@@ -63,7 +63,7 @@ innodb_flush_log_at_trx_commit = 0
 ```
 
 ## Database setup
-* If you have existing configuration in a sqlite database, you can follow these instructions to migrate
+* If you have existing configuration in a sqlite database, you can follow these instructions to convert
     * https://github.com/aaronwmorris/indi-allsky/wiki/Database-conversion
 * If you want to start from scratch, delete the existing migrations from the sqlite database and ensure the connection URL is updated in `/etc/indi-allsky/flask.json`
 
