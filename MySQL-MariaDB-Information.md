@@ -1,5 +1,13 @@
+## Install
+```
+sudo apt-get install mariadb-server
+```
+
 ## Create database
 ```
+# assuming no password connecting to root from localhost
+sudo mysql -u root
+
 CREATE DATABASE indi_allsky
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
