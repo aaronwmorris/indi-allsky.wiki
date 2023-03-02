@@ -68,5 +68,6 @@ innodb_flush_log_at_trx_commit = 0
 * If you want to start from scratch, delete the existing migrations from the sqlite database and ensure the connection URL is updated in `/etc/indi-allsky/flask.json`
 
         rm -f /var/lib/indi-allsky/migrations/versions/*.py
+        
         flask db revision --autogenerate
         flask db upgrade head
