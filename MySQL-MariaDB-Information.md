@@ -59,6 +59,7 @@ File:  `/etc/indi-allsky/flask.json`
 innodb_file_per_table = 1
 lower_case_table_name = 0
 innodb_flush_log_at_trx_commit = 0
+...
 ```
 
 ## Database setup
