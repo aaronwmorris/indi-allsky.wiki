@@ -24,6 +24,8 @@ GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'%' IDENTIFIED BY 'pa
 
 ## Connection strings
 
+File:  `/etc/indi-allsky/flask.json`
+
 ### mysqlconnector
 ```
 # socket
@@ -69,3 +71,13 @@ require-secure-transport = on
 innodb_file_per_table = 1
 lower_case_table_name = 0
 innodb_flush_log_at_trx_commit = 0
+```
+
+## Database setup
+* If you have existing configuration in a sqlite database, you can follow these instructions to migrate
+    * https://github.com/aaronwmorris/indi-allsky/wiki/Database-conversion
+* If you want to start from scratch, delete the existing migrations from the sqlite database and ensure the connection URL is updated in `/etc/indi-allsky/flask.json`
+
+        rm -f /var/lib/indi-allsky/migrations/versions/*.py
+        flask db revision --autogenerate
+        flask db upgrade head
