@@ -50,6 +50,8 @@ GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'%' IDENTIFIED BY 'pa
 
 ## SSL config
 ```
+# File: /etc/mysql/mariadb.conf.d/50-server.cnf
+
 [mysqld]
 bind-address = 127.0.0.1
 #bind-address = 0.0.0.0
