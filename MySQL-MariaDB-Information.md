@@ -51,9 +51,9 @@ File:  `/etc/indi-allsky/flask.json`
 ```
 
 ## DB tuning (optional)
-```
-# File: /etc/mysql/mariadb.conf.d/50-server.cnf
+* File: /etc/mysql/mariadb.conf.d/50-server.cnf
 
+```
 [mysqld]
 ...
 innodb_file_per_table = 1
