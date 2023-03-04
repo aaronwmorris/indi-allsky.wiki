@@ -24,3 +24,7 @@ fudge 127.127.28.0 refid GPS stratum 1
 # Uncomment if not connected to internet
 #tos minclock 1 minsane 1
 ```
+
+# Validation
+
+Use `ntpq -p` to validate time is syncing from GPS.
