@@ -1,6 +1,6 @@
 # General
 
-While you can sync time within indi-allsky, it is much better to just let gpsd handle time sync itself with a GPS module.
+While you can sync time within indi-allsky, it is much better to just let ntpd handle time sync itself with a GPS module.
 
 
 ## Install gpsd
