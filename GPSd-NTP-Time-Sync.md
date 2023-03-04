@@ -1,0 +1,18 @@
+# General
+
+While you can sync time within indi-allsky, it is much better to just let gpsd handle time sync itself with a GPS module.
+
+## Install ntpsec
+
+```
+apt-get install ntpsec
+```
+
+## Configure
+
+Add the following to `/etc/ntpsec/ntp.conf`
+
+```
+server 127.127.28.0 minpoll 4 maxpoll 4 prefer
+fudge 127.127.28.0 refid GPS stratum 1
+```
