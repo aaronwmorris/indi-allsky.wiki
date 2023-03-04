@@ -20,4 +20,7 @@ Add the following to `/etc/ntpsec/ntp.conf`
 ```
 server 127.127.28.0 minpoll 4 maxpoll 4 prefer
 fudge 127.127.28.0 refid GPS stratum 1
+
+# Uncomment if not connected to internet
+#tos minclock 1 minsane 1
 ```
