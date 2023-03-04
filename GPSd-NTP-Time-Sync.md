@@ -2,10 +2,15 @@
 
 While you can sync time within indi-allsky, it is much better to just let gpsd handle time sync itself with a GPS module.
 
-## Install ntpsec
 
+## Install gpsd
 ```
-apt-get install ntpsec
+./misc/setup_gpsd.sh
+```
+
+## Install ntpsec
+```
+sudo apt-get install ntpsec
 ```
 
 ## Configure
