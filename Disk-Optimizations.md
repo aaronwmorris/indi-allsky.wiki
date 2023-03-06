@@ -23,6 +23,13 @@ EOF
 sudo systemctl restart systemd-journald 
 ```
 
+## ext4 commit interval
+Add `commit=300` to the mount options for the filesystems.
+* File: `/etc/fstab`
+
+        UUID=abcdabcd-1234-4c97-1234-181c2d402646   /   ext4    defaults,noatime,commit=300 0   1
+
+
 ## Decrease swappiness
 This will decrease the rate at which the Linux kernel will swap out memory pages to the swap file and reduce disk I/O.
 ```bash
