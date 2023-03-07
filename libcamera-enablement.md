@@ -29,6 +29,11 @@ Bin2 mode (half resolution).  This is useful with SoCs with lower memory resourc
 --mode 2028:1520
 ```
 
+Bin4 mode
+```
+--mode 1014:760
+```
+
 ### Jpeg mode
 ```
 --width 2028 --height 1520
