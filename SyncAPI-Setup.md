@@ -1,6 +1,10 @@
 # General
 indi-allsky provides a new web service API to synchronize images and videos to a remote indi-allsky [web] server.  indi-allsky is now capable of being its own remote web server instance.
 
+## Terms
+* `local` - The server connected to the camera
+* `remote` - The server receiving the uploaded files
+
 ## Generate API key
 On the remote indi-allsky server, after the web server is deployed, generate an API key for the remote user.  You may create a dedicated user account for the sync activity.
 
