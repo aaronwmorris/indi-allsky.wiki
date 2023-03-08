@@ -1,7 +1,7 @@
 # General
 indi-allsky provides a new web service API to synchronize images and videos to a remote indi-allsky [web] server.  indi-allsky is now capable of being its own remote web server instance.
 
-# Generate API key
+## Generate API key
 On the remote indi-allsky server, after the web server is deployed, generate an API key for the remote user.  You may create a dedicated user account for the sync activity.
 
 * Create user
@@ -24,7 +24,7 @@ On the remote indi-allsky server, after the web server is deployed, generate an 
 
         API key: 00000000000000000000000000000000000000000000000000
 
-# Setup syncapi in indi-allsky local instance
+## Setup syncapi in indi-allsky local instance
 Navigate to the config URL and enable the SyncAPI and add the following details.
 
 * Remote base URL
@@ -32,3 +32,35 @@ Navigate to the config URL and enable the SyncAPI and add the following details.
 * API key
 
 Save and restart
+
+### Enable multiple upload workers (optional)
+You may also enable multiple upload workers so that a single transfer does not halt all upload activities.  More workers requires more memory to support the additional processes.  2GB of memory is recommended for additional workers.
+
+# API Overview
+
+The SyncAPI is roughly idiomatic with a standard REST API, however there are some deviations.
+
+Images and videos have two components that are required for uploads:
+1. Metadata (create date, exposure, gain, etc)
+1. The file itself
+
+Normally, in a REST service, data is added using a JSON request, however in order to minimize the number of calls required to upload a file, the POST and PUT parameters are implemented as a `multipart/form-data` form upload.  The metadata and media file are uploaded as two separate file objects and processed in the same request.
+
+## Endpoints:
+| Type             | Endpoint |
+| ---------------- | -------- |
+| CAMERA           | sync/v1/camera |
+| IMAGE            | sync/v1/image |
+| VIDEO            | sync/v1/video |
+| KEOGRAM          | sync/v1/keogram |
+| STARTRAIL        | sync/v1/startrail |
+| STARTRAIL_VIDEO  | sync/v1/startrailvideo |
+| RAW_IMAGE        | sync/v1/rawimage (not currently used) |
+| FITS_IMAGE       | sync/v1/fitsimage (not currently used) |
+
+## Methods
+* GET - returns file ID and URI
+* POST - upload and add file (will not overwrite existing file)
+* PUT - upload and add/overwrite file
+* DELETE - delete file
+
