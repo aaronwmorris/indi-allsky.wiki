@@ -47,16 +47,16 @@ Images and videos have two components that are required for uploads:
 Normally, in a REST service, data is added using a JSON request, however in order to minimize the number of calls required to upload a file, the POST, PUT, and DELETE methods are implemented as a `multipart/form-data` form upload.  The metadata and media file are uploaded as two separate file objects and processed in the same request.
 
 ## Endpoints:
-| Type             | Endpoint |
-| ---------------- | -------- |
-| CAMERA           | sync/v1/camera |
-| IMAGE            | sync/v1/image |
-| VIDEO            | sync/v1/video |
-| KEOGRAM          | sync/v1/keogram |
-| STARTRAIL        | sync/v1/startrail |
-| STARTRAIL_VIDEO  | sync/v1/startrailvideo |
-| RAW_IMAGE        | sync/v1/rawimage (not currently used) |
-| FITS_IMAGE       | sync/v1/fitsimage (not currently used) |
+| Type             | Endpoint                | Note |
+| ---------------- | ----------------------- | ---- |
+| CAMERA           | sync/v1/camera          |      |
+| IMAGE            | sync/v1/image           |      |
+| VIDEO            | sync/v1/video           |      |
+| KEOGRAM          | sync/v1/keogram         |      |
+| STARTRAIL        | sync/v1/startrail       |      |
+| STARTRAIL_VIDEO  | sync/v1/startrailvideo  |      |
+| RAW_IMAGE        | sync/v1/rawimage        | not currently used |
+| FITS_IMAGE       | sync/v1/fitsimage       | not currently used |
 
 ## Methods
 * GET - returns file ID and URI
