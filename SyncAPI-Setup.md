@@ -28,8 +28,8 @@ On the remote indi-allsky server, after the web server is deployed, generate an 
 
         API key: 00000000000000000000000000000000000000000000000000
 
-## Setup syncapi in indi-allsky local instance
-Navigate to the config URL and enable the SyncAPI and add the following details.
+## Setup syncapi
+Navigate to the config URL in the local server and enable the SyncAPI and add the following details.
 
 * Remote base URL
 * Username
