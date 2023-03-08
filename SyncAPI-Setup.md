@@ -44,7 +44,7 @@ Images and videos have two components that are required for uploads:
 1. Metadata (create date, exposure, gain, etc)
 1. The file itself
 
-Normally, in a REST service, data is added using a JSON request, however in order to minimize the number of calls required to upload a file, the POST and PUT parameters are implemented as a `multipart/form-data` form upload.  The metadata and media file are uploaded as two separate file objects and processed in the same request.
+Normally, in a REST service, data is added using a JSON request, however in order to minimize the number of calls required to upload a file, the POST, PUT, and DELETE methods are implemented as a `multipart/form-data` form upload.  The metadata and media file are uploaded as two separate file objects and processed in the same request.
 
 ## Endpoints:
 | Type             | Endpoint |
