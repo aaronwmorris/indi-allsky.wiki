@@ -26,7 +26,7 @@ fxload under Debian 10 and 11 does not support USB3 (fx3) targets.  A newer vers
 
 * Install fxload
 
-        sudo install -o root -g root -m 755 fxload /usr/local/sbin
+        sudo install -o root -g root -m 755 ./.libs/fxload /usr/local/sbin
 
 ## Manual module load
 
