@@ -18,6 +18,8 @@ fxload under Debian 10 and 11 does not support USB3 (fx3) targets.  A newer vers
         ./autogen.sh
         ./configure --prefix=/usr/local
         make
+        
+        sudo make install
 
 * Build examples
 
