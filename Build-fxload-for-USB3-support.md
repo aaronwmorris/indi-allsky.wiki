@@ -48,14 +48,14 @@ transfer execution to Program Entry at 0x40014984
 ## Automatic load
 
 ```
-sudo tee /etc/udev/rules.d/99-qhy.rules <<EOF
-ACTION!="add", GOTO="qhy_end"
-SUBSYSTEM!="usb", GOTO="qhy_end"
+sudo tee /etc/udev/rules.d/99-qhyccd_custom.rules <<EOF
+ACTION!="add", GOTO="qhy_end_custom"
+SUBSYSTEM!="usb", GOTO="qhy_end_custom"
 
 ATTRS{idVendor}=="1618", ATTRS{idProduct}=="0485", RUN+="LD_LIBRARY_PATH=/usr/local/lib /usr/local/sbin/fxload -t fx3 -I /lib/firmware/qhy/QHY5III485.img -d 1618:0485"
 
 ATTRS{idVendor}=="1618", MODE="0666"
 
-LABEL="qhy_end"
+LABEL="qhy_end_custom"
 EOF
 ```
