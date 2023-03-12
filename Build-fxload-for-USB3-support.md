@@ -32,4 +32,17 @@ fxload under Debian 10 and 11 does not support USB3 (fx3) targets.  A newer vers
 
 ## Manual module load
 
-        sudo /usr/local/sbin/fxload -t fx3 -I /lib/firmware/qhy/QHY5III485.img -d 1618:0485
+        sudo LD_LIBRARY_PATH=/usr/local/lib /usr/local/sbin/fxload -t fx3 -I /lib/firmware/qhy/QHY5III485.img -d 1618:0485
+
+## Automatic load
+
+```
+ACTION!="add", GOTO="qhy_end"
+SUBSYSTEM!="usb", GOTO="qhy_end"
+
+ATTRS{idVendor}=="1618", ATTRS{idProduct}=="0485", RUN+="LD_LIBRARY_PATH=/usr/local/lib /usr/local/sbin/fxload -t fx3 -I /lib/firmware/qhy/QHY5III485.img -d 1618:0485"
+
+ATTRS{idVendor}=="1618", MODE="0666"
+
+LABEL="qhy_end"
+```
