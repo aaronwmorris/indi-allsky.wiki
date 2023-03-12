@@ -37,6 +37,7 @@ fxload under Debian 10 and 11 does not support USB3 (fx3) targets.  A newer vers
 ## Automatic load
 
 ```
+sudo tee /etc/udev/rules.d/99-qhy.rules <<EOF
 ACTION!="add", GOTO="qhy_end"
 SUBSYSTEM!="usb", GOTO="qhy_end"
 
@@ -45,4 +46,5 @@ ATTRS{idVendor}=="1618", ATTRS{idProduct}=="0485", RUN+="LD_LIBRARY_PATH=/usr/lo
 ATTRS{idVendor}=="1618", MODE="0666"
 
 LABEL="qhy_end"
+EOF
 ```
