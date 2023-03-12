@@ -55,13 +55,13 @@ echo | sudo tee /usr/lib/udev/rules.d/85-qhyccd.rules
 * Setup new custom rules
 ```
 sudo tee /etc/udev/rules.d/99-qhyccd_custom.rules <<EOF
-ACTION!="add", GOTO="qhy_end_custom"
-SUBSYSTEM!="usb", GOTO="qhy_end_custom"
+ACTION!="add", GOTO="qhy_end_new"
+SUBSYSTEM!="usb", GOTO="qhy_end_new"
 
-ATTRS{idVendor}=="1618", ATTRS{idProduct}=="0485", RUN+="LD_LIBRARY_PATH=/usr/local/lib /usr/local/sbin/fxload -t fx3 -I /lib/firmware/qhy/QHY5III485.img -d 1618:0485"
+ATTRS{idVendor}=="1618", ATTRS{idProduct}=="0485", ENV{LD_LIBRARY_PATH}="/usr/local/lib", RUN+="/usr/local/sbin/fxload -t fx3 -I /lib/firmware/qhy/QHY5III485.img -d 1618:0485"
 
 ATTRS{idVendor}=="1618", MODE="0666"
 
-LABEL="qhy_end_custom"
+LABEL="qhy_end_new"
 EOF
 ```
