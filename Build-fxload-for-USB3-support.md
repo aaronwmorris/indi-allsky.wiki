@@ -47,11 +47,6 @@ transfer execution to Program Entry at 0x40014984
 
 ## Automatic load
 
-* Clear the default rules
-```
-echo | sudo tee /usr/lib/udev/rules.d/85-qhyccd.rules
-```
-
 * Setup new custom rules
 ```
 sudo tee /etc/udev/rules.d/99-qhyccd_custom.rules <<EOF
