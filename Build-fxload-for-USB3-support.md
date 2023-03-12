@@ -34,6 +34,17 @@ fxload under Debian 10 and 11 does not support USB3 (fx3) targets.  A newer vers
 
         sudo LD_LIBRARY_PATH=/usr/local/lib /usr/local/sbin/fxload -t fx3 -I /lib/firmware/qhy/QHY5III485.img -d 1618:0485
 
+This should show the following:
+```
+microcontroller type: fx3
+/lib/firmware/qhy/QHY5III485.img: type Cypress IMG format
+open firmware image /lib/firmware/qhy/QHY5III485.img for RAM upload
+normal FW binary executable image with checksum
+FX3 bootloader version: 0x000000A9
+writing image...
+transfer execution to Program Entry at 0x40014984
+```
+
 ## Automatic load
 
 ```
