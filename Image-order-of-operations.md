@@ -17,6 +17,8 @@
     1. Manual WB
     1. Auto WB
 1. Contrast enhance
+1. Colorize (if grayscale)
+1. Logo overlay
 1. Scale image
 1. Write text
 1. Save image
