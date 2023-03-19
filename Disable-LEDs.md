@@ -14,6 +14,19 @@ EOF
 
 ```
 
+Make script executable
+```bash
+sudo chmod 755 /usr/local/bin/disable_leds.sh
+```
+
+Add script to crontab
+```bash
+sudo tee /etc/cron.d/disable_leds <<EOF
+@reboot root /usr/local/bin/disable_leds.sh >/dev/null 2>&1
+EOF
+
+```
+
 ### Alternative
 Add the following parameters to `/boot/config.txt`
 
@@ -58,16 +71,3 @@ EOF
 
 ```
 * Note: The red power LED cannot be disabled in software.
-
-Make script executable
-```bash
-sudo chmod 755 /usr/local/bin/disable_leds.sh
-```
-
-Add script to crontab
-```bash
-sudo tee /etc/cron.d/disable_leds <<EOF
-@reboot root /usr/local/bin/disable_leds.sh >/dev/null 2>&1
-EOF
-
-```
