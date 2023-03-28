@@ -33,6 +33,7 @@ This primarily affects QHY USB3 cameras.
         sudo install -o root -g root -m 755 ./.libs/fxload /usr/local/sbin
 
 ## Manual firmware load
+You will need to pick the correct firmware file for your camera model and the USB device ID.
 
         sudo LD_LIBRARY_PATH=/usr/local/lib /usr/local/sbin/fxload -t fx3 -I /lib/firmware/qhy/QHY5III485.img -d 1618:0485
 
