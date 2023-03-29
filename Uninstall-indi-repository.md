@@ -6,6 +6,7 @@ If you wish to manually compile indi, but you have already installed indi via As
 ```
 sudo apt-get remove indi-full libindi-data
 
+# cleanup orphaned packages
 sudo apt-get autoremove
 ```
 
