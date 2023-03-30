@@ -42,5 +42,8 @@ The web interface is designed to run with a self-signed server certificate.  The
 # File transfers
 indi-allsky supports several secure (and unsecure) file transfer protocols.  indi-allsky may bypass certificate and host key validations for convenience.
 
+# SyncAPI
+An internal REST-like interface is implemented to support synchronizing data between indi-allsky instances.  An API key is used for authentication.  The API key is hashed with a time component and is never directly transmitted over the network.  Even if a man-in-the-middle attack exposed the authentication hash, the hashed token would be invalid after 15 minutes.
+
 # Warnings
 * indi-allsky uses various astronomy and image manipulation related python libraries.  Most of these libraries are community managed and may contain security vulnerabilities.
