@@ -8,7 +8,14 @@ Welcome to the indi-allsky wiki!
 * [Dark Calibration Frames](Dark-Calibration-Frames)
 * [Keogram Rotation](Keogram-Rotation)
 * [Detection Masks](Detection-Masks)
+
+# Hardware
 * [Disable LEDs](Disable-LEDs)
+* [Supported SoC Hardware](Supported-SoC-Hardware)
+* [Raspberry Pi Watchdog](Raspberry-Pi-Watchdog)
+* [ASI120MC-S Camera Issues](ASI120MC-S-Camera-Issues)
+* [External Temperature Sensor](External-Temperature-Sensor)
+* [GPSd NTP Time-Sync](GPSd-NTP-Time-Sync)
 
 # Tuning
 * [Disk Optimizations](Disk-Optimizations)
