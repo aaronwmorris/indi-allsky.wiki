@@ -6,11 +6,13 @@ Welcome to the indi-allsky wiki!
 * [libcamera setup](libcamera-enablement)
 * [Image Labels](Image-Labels)
 * [Dark Calibration Frames](Dark-Calibration-Frames)
+* [Keogram Rotation](Keogram-Rotation)
 * [Detection Masks](Detection-Masks)
 * [Disable LEDs](Disable-LEDs)
 
 # Tuning
 * [Disk Optimizations](Disk-Optimizations)
+* [Memory Optimizations](Memory-Optimizations)
 * [Armbian Tuning](Armbian-Tuning)
 
 # Database
