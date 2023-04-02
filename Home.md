@@ -15,6 +15,9 @@ Welcome to the indi-allsky wiki!
 * [Memory Optimizations](Memory-Optimizations)
 * [Armbian Tuning](Armbian-Tuning)
 
+# Security
+* [Security considerations](Security-considerations)
+
 # Database
 * [Database Migrations](Database-migrations)
 * [Database Conversion](Database-conversion) - Migrate from SQLite to MySQL
