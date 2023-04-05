@@ -21,6 +21,12 @@ Add to `/boot/config.txt`
 dtoverlay=imx378
 ```
 
+### 64mp Hawk-eye
+```
+dtoverlay=arducam-pivariety
+gpu_mem=128
+```
+
 # Customizations
 The command used to generate images with libcamera-raw may be customized.
 
