@@ -2,6 +2,7 @@
 Please read the instructions on the Waveshare site
 * IMX477 - https://www.waveshare.com/wiki/IMX477_12.3MP_Camera
 * IMX378 - https://www.waveshare.com/wiki/IMX378-190_12.3MP_Camera
+* IMX519 - https://www.waveshare.com/wiki/IMX519-78_16MP_AF_Camera
 * 64mp HawkEye - https://www.arducam.com/64mp-ultra-high-res-camera-raspberry-pi/
 * IMX462 - https://www.waveshare.com/wiki/IMX462_2MP_Starlight_Camera
 
