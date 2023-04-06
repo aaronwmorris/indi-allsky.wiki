@@ -28,9 +28,15 @@ gpu_mem=128
 ```
 
 # Customizations
-The command used to generate images with libcamera-raw may be customized.
+The command used to generate images with libcamera-still may be customized.
 
-## IMX477 and IMX378
+## Focusing
+```
+--lens-position 7.1
+```
+
+## Binning
+### IMX477 and IMX378
 Bin2 mode (half resolution).  This is useful with SoCs with lower memory resources like Raspberry Pi 3.
 ```
 --mode 2028:1520
@@ -44,12 +50,12 @@ Bin4 mode
 --mode 1332:990:10
 ```
 
-### Jpeg mode
+#### Jpeg mode
 ```
 --width 2028 --height 1520
 ```
 
-## 64mp Hawk-eye
+### 64mp Hawk-eye
 Bin2 (16mp)
 ```
 --mode 4624:3472
