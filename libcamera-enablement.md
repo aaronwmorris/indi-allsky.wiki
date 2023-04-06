@@ -31,6 +31,7 @@ gpu_mem=128
 The command used to generate images with libcamera-still may be customized.
 
 ## Focusing
+Focusing will only work with camera modules with auto-focuser capability like the camera module 3
 ```
 --lens-position 7.1
 ```
