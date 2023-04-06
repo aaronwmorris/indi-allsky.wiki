@@ -23,7 +23,7 @@ dtoverlay=imx378
 
 ### 64mp Hawk-eye
 ```
-dtoverlay=arducam-pivariety
+dtoverlay=arducam-64mp
 gpu_mem=128
 ```
 
