@@ -8,6 +8,11 @@ Create a script in /usr/local/bin
 sudo tee /usr/local/bin/disable_leds.sh <<EOF
 #!/bin/bash
 
+# New names
+echo 0 > /sys/class/leds/ACT/brightness
+echo 0 > /sys/class/leds/PWR/brightness
+
+# Old names
 echo 0 > /sys/class/leds/led1/brightness
 echo 0 > /sys/class/leds/led0/brightness
 EOF
