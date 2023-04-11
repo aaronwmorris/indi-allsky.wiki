@@ -195,7 +195,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 
 # DSLR
-## Canon resolution
+## Canon resolution and RAW mode
 ```json
 {
     "PROPERTIES" : {
@@ -208,7 +208,13 @@ INDI provides a common interface for configuring astronomy equipment, but each d
             "CCD_BITSPERPIXEL" : 16
         }
     },
-    "SWITCHES" : {}
+    "SWITCHES": {
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "FORMAT_9"
+            ]
+        }
+    }
 }
 ```
 
