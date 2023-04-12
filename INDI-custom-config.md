@@ -217,6 +217,8 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
+* Canon 1300D: FORMAT_9
+* Canon 450D: FORMAT_7
 
 ## CCD cooling
 indi-allsky has native support for controlling temperature, however, you can still control the rate of temperature change
