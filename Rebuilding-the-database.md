@@ -22,7 +22,7 @@ The import process will try to reimport all images, dark frames, timelapse video
 With a full 30 days of files, it can take about one hour to fully rebulid the database on Raspberry Pi 3 hardware.
 
 # Integrity Check
-If the database has become corrupted, try to run an integrity check.
+If the database has become corrupted, try to run an integrity check.  A common error for a corrupted database is `sqlite3.DatabaseError: database disk image is malformed`
 
 ```
 sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
