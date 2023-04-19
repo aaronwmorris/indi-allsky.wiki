@@ -1,3 +1,5 @@
+# General
+
 If the sqlite database becomes corrupted or you move the files to a new device, you can easily rebuild the sqlite DB.
 
 The import process will try to reimport all images, dark frames, timelapse videos, and keograms.
@@ -18,3 +20,10 @@ The import process will try to reimport all images, dark frames, timelapse video
         ./allsky.py dbImportImages
 
 With a full 30 days of files, it can take about one hour to fully rebulid the database on Raspberry Pi 3 hardware.
+
+# Integrity Check
+If the database has become corrupted, try to run an integrity check.
+
+```
+sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
+```
