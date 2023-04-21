@@ -101,7 +101,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 
 # Touptek
-## Touptek High Conversion Gain mode
+## Touptek High Conversion Gain mode (old)
 ```json
 {
     "PROPERTIES" : {
@@ -114,6 +114,22 @@ INDI provides a common interface for configuring astronomy equipment, but each d
         "TC_HCG_CONTROL" : {
             "on"  : ["GAIN_HIGH"],
             "off" : ["GAIN_LOW", "GAIN_HDR"]
+        }
+    }
+}
+
+## New
+```json
+{
+    "PROPERTIES" : {},
+    "SWITCHES" : {
+        "TC_CONVERSION_GAIN": {
+            "on": [
+                "GAIN_HIGH"
+            ],
+            "off": [
+                "GAIN_LOW"
+            ]
         }
     }
 }
