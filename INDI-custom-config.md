@@ -117,6 +117,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
         }
     }
 }
+```
 
 ## New
 ```json
