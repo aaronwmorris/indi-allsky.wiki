@@ -119,7 +119,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
-## New
+## Touptek High Conversion Gain mode (new)
 ```json
 {
     "PROPERTIES" : {},
