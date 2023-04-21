@@ -13,8 +13,8 @@ sudo apt-get autoremove
 ## Remove repo
 ```
 # astroberry
-rm -i /etc/apt/sources.list.d/astroberry.list
+sudo rm -i /etc/apt/sources.list.d/astroberry.list
 
 # indi PPA
-rm -i /etc/apt/sources.list.d/mutlaqja*.list
+sudo rm -i /etc/apt/sources.list.d/mutlaqja*.list
 ```
