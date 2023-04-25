@@ -23,6 +23,7 @@ Stars {stars:d}
 | timestamp      | datetime     | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
 | ts             | datetime     | Shortcut for `timestamp` |
 | exposure       | float        | Image exposure |
+| rational_exp   | str          | Rational Exposure eg `1 1/4` (a work in progress) |
 | gain           | int          | Camera gain |
 | temp           | float        | Camera temperature |
 | temp_unit      | str          | Temperature unit |
