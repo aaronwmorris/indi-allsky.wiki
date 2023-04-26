@@ -6,7 +6,7 @@ Within the indi_asi code base, in asi_base.cpp, the indi server will try to tran
 Relevant code:  https://github.com/indilib/indi-3rdparty/blob/master/indi-asi/asi_base.cpp#L249
 
 ## The fix
-indi-allsky has a bit of code to workaround this issue.  Periodically (every ~5 minutes), indi-allsky will re-apply the `INDI_CONFIG_DEFAULTS` config options.  When the code changes the gain, resulting in the camera transitioning to 8-bit mode, within 5 minutes, the INDI_CONFIG_DEFAULTS options will allow the camera to be put back into 16-bit mode.
+indi-allsky has a bit of code to workaround this issue.  Periodically (every ~3 minutes), indi-allsky will re-apply the `INDI_CONFIG_DEFAULTS` config options.  When the code changes the gain, resulting in the camera transitioning to 8-bit mode, within 5 minutes, the INDI_CONFIG_DEFAULTS options will allow the camera to be put back into 16-bit mode.
 
 ## INDI_CONFIG_DEFAULTS
 The following config is necessary to force the camera back into 16-bit mode.
