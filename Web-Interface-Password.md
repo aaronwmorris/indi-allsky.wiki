@@ -2,6 +2,12 @@
 
 The initial credentials for the web interface are created during the run of the setup.sh script.
 
+Running usertool requires the indi-allsky virtualenv.
+
+```
+source virtualenv/indi-allsky/bin/activate
+```
+
 
 ## Change password
 The web interface password may be changed with the following commands:
