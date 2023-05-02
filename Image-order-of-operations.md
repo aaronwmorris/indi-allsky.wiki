@@ -4,6 +4,7 @@
 1. Stack
 1. Debayer
 1. Save RAW (non-stacked)
+1. Stretch
 1. Downsample to 8-bit
 1. Rotate
 1. Flip verticle
