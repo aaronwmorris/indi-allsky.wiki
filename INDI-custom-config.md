@@ -149,6 +149,28 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
+## Altair Hypercam 178C
+```json
+{
+    "PROPERTIES": {
+        "CCD_CONTROLS": {
+            "BandWidth": 40
+        }
+    },
+    "SWITCHES": {
+        "CCD_RESOLUTION": {
+            "on": [
+                "3040 x 2048"
+            ]
+        },
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "INDI_RAW"
+            ]
+        }
+    }
+}
+```
 ## Altair 290C full resolution
 ```json
 {
