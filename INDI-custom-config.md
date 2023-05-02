@@ -171,7 +171,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     }
 }
 ```
-## Altair 290C full resolution
+## Altair 290C resolution
 ```json
 {
     "PROPERTIES": {},
@@ -190,7 +190,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
-## Altair 224C full resolution
+## Altair 224C resolution
 ```json
 {
     "PROPERTIES": {},
