@@ -6,10 +6,12 @@
 1. Save RAW (non-stacked)
 1. Stretch
 1. Downsample to 8-bit
+1. Calculate ADU
 1. Rotate
+    1. 90 degree
+    1. Angle
 1. Flip verticle
 1. Flip hoizontal
-1. Calculate ADU
 1. Detect stars
 1. Line detection
 1. Crop
