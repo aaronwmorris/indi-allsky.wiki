@@ -12,6 +12,7 @@ Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
 Gain {gain:d}
 Temp {temp:0.1f}{temp_unit:s}
+Stretch {stretch:s}
 Stacking {stack_method:s}
 Stars {stars:d}
 ```
@@ -37,6 +38,9 @@ Stars {stars:d}
 | latitude       | float        | Latitude |
 | longitude      | float        | Longitude |
 | sidereal_time  | str          | Local apparent sidereal time |
+| stretch        | str          | Stretch enabled |
+| stretch_m1_gamma   | float    | Stretch Mode1 Gamma |
+| stretch_m1_stddevs | float    | Stretch Mode1 Standard Deviation cutoff |
 | stack_method   | str          | Stacking method |
 | stack_count    | int          | Stack count |
 
@@ -48,6 +52,9 @@ Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
 Gain {gain:d}
 Temp {temp:0.1f}{temp_unit:s}
+Stretch {stretch:s}
+Stretch Gamma {stretch_m1_gamma:0.1f}
+Stretch StdDevs {stretch_m1_stddevs:0.2f}
 Stacking {stack_method:s}
 Stack Count {stack_count:d}
 Stars {stars:d}
