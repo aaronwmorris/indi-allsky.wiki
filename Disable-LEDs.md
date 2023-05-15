@@ -87,3 +87,4 @@ echo 0 > /sys/class/leds/status/brightness
 EOF
 
 ```
+Note: The green power LED cannot be disabled in software.
