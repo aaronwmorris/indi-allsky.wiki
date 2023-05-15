@@ -76,3 +76,14 @@ EOF
 
 ```
 * Note: The red power LED cannot be disabled in software.
+
+## RockPi
+
+```bash
+sudo tee /usr/local/bin/disable_leds.sh <<EOF
+#!/bin/bash
+
+echo 0 > /sys/class/leds/status/brightness
+EOF
+
+```
