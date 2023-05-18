@@ -8,6 +8,10 @@ Running usertool requires the indi-allsky virtualenv.
 source virtualenv/indi-allsky/bin/activate
 ```
 
+## List users
+```
+./misc/usertool.py list
+```
 
 ## Change password
 The web interface password may be changed with the following commands:
