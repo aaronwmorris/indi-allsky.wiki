@@ -2,7 +2,10 @@
 
 ## docker-compose
 
-### Apple Silicon statement
+### Platforms
+* x86_64 seems to work fine
+
+#### Apple Silicon statement
 While indi has ARM64 support, Docker Desktop on M1+ Macs will not build all of the images due to some bugs in docker.  If you have more experience here, please let me know how we can fix this.
 
 
