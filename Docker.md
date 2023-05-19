@@ -70,6 +70,12 @@ The docker compose setup sets up a single container per process.
     * reverse proxy
 * mariadb_indi_allsky
     * MariaDB database
+* indi_base
+    * intermediate image
+    * does not run
+* indi_allsky_base
+    * intermediate image
+    * does not run
 
 ### Exposed Ports
 
