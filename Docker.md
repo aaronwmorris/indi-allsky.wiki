@@ -101,7 +101,7 @@ The docker compose setup sets up a single container per process.
 1. Rebuild containers
    * indi_allsky
    * gunicorn_indi_allsky
-   * nginx
+   * nginx_indi_allsky
 
             docker-compose build indi_allsky gunicorn_indi_allsky nginx_indi_allsky
 
