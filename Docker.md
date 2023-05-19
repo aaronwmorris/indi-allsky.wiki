@@ -45,6 +45,7 @@ docker-compose build
 ```
 docker-compose up --detach
 ```
+Note:  There are delays up to 60 for services to completely start
 
 ### Stop containers
 ```
@@ -58,11 +59,26 @@ The docker compose setup sets up a single container per process.
 
 ### Containers
 
-* indiserver (privileged)
+* indiserver
+    * privileged
 * indi-allsky capture process
 * gunicorn python application server
-* nginx reverse proxy
+    * Flask database migrations managed here
+* nginx
+    * reverse proxy
 * MariaDB database
+
+### Exposed Ports
+
+* nginx
+    * 8080:80
+    * 8443:443
+* indiserver
+    * 17624:7624
+* gunicorn
+    * 8000:8000 (commented out)
+* Mariadb
+    * 13306:3306 (commented out)
 
 ### Volumes
 
