@@ -43,6 +43,9 @@
 
         ./misc/upgrade_web.sh
 
+## Docker upgrade path
+
+https://github.com/aaronwmorris/indi-allsky/wiki/Docker#updating-indi-allsky
 
 # Rename master branch to main
 The master branch was renamed to `main` on Feb 17, 2023.  The following commands may be used to rename the branch on your local clone.
