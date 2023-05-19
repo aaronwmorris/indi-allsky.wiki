@@ -104,3 +104,9 @@ The docker compose setup sets up a single container per process.
    * nginx
 
             docker-compose build indi_allsky gunicorn_indi_allsky nginx_indi_allsky
+
+## Special scenarios
+
+### Start only web interface
+
+        docker-compose up nginx_indi_allsky
