@@ -43,9 +43,15 @@ docker-compose build
 
 ### Run containers
 ```
+docker-compose up
+
+or
+
 docker-compose up --detach
 ```
-Note:  There are delays up to 60 for services to completely start
+Notes
+* There are delays up to 60 for services to completely start
+* Your camera must be plugged in prior to starting the indiserver container
 
 ### Stop containers
 ```
