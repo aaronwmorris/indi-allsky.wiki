@@ -60,13 +60,16 @@ The docker compose setup sets up a single container per process.
 ### Containers
 
 * indiserver
-    * privileged
-* indi-allsky capture process
-* gunicorn python application server
+    * privileged container
+* indi_allsky
+    * capture process
+* gunicorn_indi_allsky
+    * python application server
     * Flask database migrations managed here
-* nginx
+* nginx_indi_allsky
     * reverse proxy
-* MariaDB database
+* mariadb_indi_allsky
+    * MariaDB database
 
 ### Exposed Ports
 
@@ -85,3 +88,19 @@ The docker compose setup sets up a single container per process.
 * images
 * migrations (flask)
 * database (MariaDB)
+
+## Updating indi-allsky
+1. Navigate to the current git clone
+
+        cd indi-allsky
+
+1. Pull the latest changes via git
+
+        git pull origin main
+
+1. Rebuild containers
+   * indi_allsky
+   * gunicorn_indi_allsky
+   * nginx
+
+            docker-compose build indi_allsky gunicorn_indi_allsky nginx_indi_allsky
