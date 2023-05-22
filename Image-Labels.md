@@ -34,6 +34,7 @@ Stars {stars:d}
 | sun_alt        | float        | Sun altitude |
 | moon_alt       | float        | Moon altitude |
 | moon_phase     | float        | Moon phase percentage |
+| moon_up        | str          | Moon above horizon |
 | sun_moon_sep   | float        | Angular separation of sun and moon |
 | latitude       | float        | Latitude |
 | longitude      | float        | Longitude |
@@ -43,6 +44,17 @@ Stars {stars:d}
 | stretch_m1_stddevs | float    | Stretch Mode1 Standard Deviation cutoff |
 | stack_method   | str          | Stacking method |
 | stack_count    | int          | Stack count |
+| mercury_alt    | float        | Mercury altitude |
+| mercury_up     | str          | Mercury above horizon |
+| venus_alt      | float        | Venus altitude |
+| venus_phase    | float        | Venus phase percentage |
+| venus_up       | str          | Venus above horizon |
+| mars_alt       | float        | Mars altitude |
+| mars_up        | str          | Mars above horizon |
+| jupiter_alt    | float        | Jupiter altitude |
+| jupiter_up     | str          | Jupiter above horizon |
+| saturn_alt     | float        | Saturn altitude |
+| saturn_up      | str          | Saturn above horizon |
 
 ## Full example
 ```
@@ -63,5 +75,12 @@ Detections {detections:s}
 Sun Alt {sun_alt:0.1f}
 Moon Alt {moon_alt:0.1f}
 Moon Phase {moon_phase:0.1f}%
+Moon {moon_up:s}
 Sun/Moon Separation {sun_moon_sep:0.1f}
+Mercury {mercury_alt:0.1f} {mercury_up:s}
+Venus {venus_alt:0.1f} {venus_up:s}
+Venus Phase: {venus_phase:0.1f}%
+Mars {mars_alt:0.1f} {mars_up:s}
+Jupiter {jupiter_alt:0.1f} {jupiter_up:s}
+Saturn {saturn_alt:0.1f} {saturn_up:s}
 ```
