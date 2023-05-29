@@ -51,6 +51,11 @@ Bin4 mode
 --mode 1332:990:10
 ```
 
+### Alternate tuning file
+```
+--tuning-file /usr/share/libcamera/ipa/raspberrypi/imx477_noir.json
+```
+
 #### Jpeg mode
 ```
 --width 2028 --height 1520
