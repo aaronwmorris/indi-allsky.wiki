@@ -20,6 +20,15 @@ indi-allsky supports several methods of file transfers.  All are implemented usi
       * https://curl.se/libcurl/c/CURLOPT_SSH_PRIVATE_KEYFILE.html
       * https://curl.se/libcurl/c/CURLOPT_SSH_AUTH_TYPES.html
 
+
+# File transfer variables
+| Name           | Type         | Info |
+| -------------- | ------------ | ---- |
+| timestamp      | datetime     | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
+| ts             | datetime     | Shortcut for `timestamp` |
+| day_date       | date         | Day reference for exposure.  Referencing the date when the timelapse set starts. |
+
+
 # SFTP
 ## PycURL SFTP
 SFTP protocol implemented via libcurl.
