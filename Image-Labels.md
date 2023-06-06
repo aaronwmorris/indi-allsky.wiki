@@ -24,6 +24,7 @@ Stars {stars:d}
 | timestamp      | datetime     | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
 | ts             | datetime     | Shortcut for `timestamp` |
 | exposure       | float        | Image exposure |
+| day_date       | date         | Day reference for exposure.  Referencing the date when the timelapse set starts. |
 | rational_exp   | str          | Rational Exposure eg `1 1/4` (a work in progress) |
 | gain           | int          | Camera gain |
 | temp           | float        | Camera temperature |
