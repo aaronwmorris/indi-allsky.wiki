@@ -63,6 +63,7 @@ Stars {stars:d}
 {sidereal_time:s}
 Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
+Day {daydate:%Y-%m-%d}
 Gain {gain:d}
 Temp {temp:0.1f}{temp_unit:s}
 Stretch {stretch:s}
