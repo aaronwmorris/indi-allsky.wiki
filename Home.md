@@ -25,6 +25,7 @@ Welcome to the indi-allsky wiki!
 
 # Security
 * [Security considerations](Security-considerations)
+* [Security Notifications](Security-Notifications)
 
 # Database
 * [Database Migrations](Database-migrations)
