@@ -1,6 +1,6 @@
 # Indi Allsky Docker support
 
-## docker-compose
+## docker compose v2
 
 ### Platforms
 * x86_64
@@ -32,6 +32,9 @@ INDIALLSKY_WEB_PASS=password
 INDIALLSKY_WEB_NAME=First Last
 INDIALLSKY_WEB_EMAIL=foobar@example.com
 
+INDIALLSKY_MOSQUITTO_USER=username
+INDIALLSKY_MOSQUITTO_PASS=password
+
 INDI_ALLSKY_MARIADB_HOST=docker_mariadb_indi_allsky_1
 INDI_ALLSKY_MARIADB_PORT=3306
 INDI_ALLSKY_MARIADB_SSL=false
@@ -45,16 +48,16 @@ MARIADB_PASSWORD=randomlygeneratedpassword
 ### Build containers
 
 ```
-docker-compose build
+docker compose build
 ```
 
 ### Run containers
 ```
-docker-compose up
+docker compose up
 
 or
 
-docker-compose up --detach
+docker compose up --detach
 ```
 Notes
 * There are delays up to 60 for services to completely start
@@ -62,7 +65,7 @@ Notes
 
 ### Stop containers
 ```
-docker-compose down
+docker compose down
 ```
 
 
@@ -72,9 +75,9 @@ The docker compose setup sets up a single container per process.
 
 ### Containers
 
-* indiserver
+* indiserver_indi_allsky
     * privileged container
-* indi_allsky
+* capture_indi_allsky
     * capture process
 * gunicorn_indi_allsky
     * python application server
@@ -83,6 +86,8 @@ The docker compose setup sets up a single container per process.
     * reverse proxy
 * mariadb_indi_allsky
     * MariaDB database
+* mosquitto_indi_allsky
+    * Mosquitto MQTT broker
 * indi_base
     * intermediate image
     * does not run
@@ -99,8 +104,11 @@ The docker compose setup sets up a single container per process.
     * 17624:7624
 * gunicorn
     * 8000:8000 (commented out)
-* Mariadb
+* MariaDB
     * 13306:3306 (commented out)
+* Mosqutto
+    * 18883:8883
+    * 18081:8081
 
 ### Volumes
 
@@ -118,14 +126,14 @@ The docker compose setup sets up a single container per process.
         git pull origin main
 
 1. Rebuild containers
-   * indi_allsky
+   * capture_indi_allsky
    * gunicorn_indi_allsky
    * nginx_indi_allsky
 
-            docker-compose build indi_allsky gunicorn_indi_allsky nginx_indi_allsky
+            docker compose build capture_indi_allsky gunicorn_indi_allsky nginx_indi_allsky
 
 ## Special scenarios
 
 ### Start only web interface
 
-        docker-compose up nginx_indi_allsky
+        docker compose up nginx_indi_allsky
