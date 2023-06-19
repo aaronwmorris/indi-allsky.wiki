@@ -35,6 +35,8 @@ INDIALLSKY_WEB_EMAIL=foobar@example.com
 INDIALLSKY_MOSQUITTO_USER=username
 INDIALLSKY_MOSQUITTO_PASS=password
 
+INDIALLSKY_WEB_GENERATE_APIKEY=false
+
 INDI_ALLSKY_MARIADB_HOST=docker_mariadb_indi_allsky_1
 INDI_ALLSKY_MARIADB_PORT=3306
 INDI_ALLSKY_MARIADB_SSL=false
@@ -60,8 +62,8 @@ or
 docker compose up --detach
 ```
 Notes
-* There are delays up to 60 for services to completely start
-* Your camera must be plugged in prior to starting the indiserver container
+* There are delays up to 120s for services to completely start
+* Your camera must be plugged in prior to starting the indiserver_indi_allsky container
 
 ### Stop containers
 ```
