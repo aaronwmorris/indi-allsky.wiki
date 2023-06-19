@@ -4,10 +4,8 @@
 
 ### Platforms
 * x86_64
-
-#### Apple Silicon statement
-While indi has ARM64 support, Docker Desktop on M1+ Macs will not build all of the images due to some bugs in docker.  If you have more experience here, please let me know how we can fix this.
-
+* arm64
+* Apple Silicon (Mac M1+)
 
 ### Setup
 Use the `setup_env.sh` script to setup your .env environment file and ssl certificates
