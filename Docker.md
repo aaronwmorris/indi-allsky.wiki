@@ -4,8 +4,12 @@
 
 ### Platforms
 * x86_64
+    * Linux
+    * Windows
+    * Mac
 * arm64
-* Apple Silicon (Mac M1+)
+    * Linux
+    * Mac - Apple Silicon (Mac M1+)
 
 ### Setup
 Use the `setup_env.sh` script to setup your .env environment file and ssl certificates
