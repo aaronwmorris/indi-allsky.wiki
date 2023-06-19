@@ -104,17 +104,19 @@ The docker compose setup sets up a single container per process.
     * 17624:7624
 * gunicorn
     * 8000:8000 (commented out)
-* MariaDB
+* mariadb
     * 13306:3306 (commented out)
-* Mosqutto
+* mosqutto
     * 18883:8883
     * 18081:8081
 
 ### Volumes
 
-* images
-* migrations (flask)
-* database (MariaDB)
+* images_indi_allsky
+* migrations_indi_allsky (flask)
+* database_indi_allsky (MariaDB)
+* mosquitto_indi_allsky (Mosquitto)
+
 
 ## Updating indi-allsky
 1. Navigate to the current git clone
