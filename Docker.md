@@ -75,23 +75,23 @@ The docker compose setup sets up a single container per process.
 
 ### Containers
 
-* indiserver_indi_allsky
+* indiserver.indi.allsky
     * privileged container
-* capture_indi_allsky
+* capture.indi.allsky
     * capture process
-* gunicorn_indi_allsky
+* gunicorn.indi.allsky
     * python application server
     * Flask database migrations managed here
-* nginx_indi_allsky
+* nginx.indi.allsky
     * reverse proxy
-* mariadb_indi_allsky
+* mariadb.indi.allsky
     * MariaDB database
-* mosquitto_indi_allsky
+* mosquitto.indi.allsky
     * Mosquitto MQTT broker
-* indi_base
+* indi.base
     * intermediate image
     * does not run
-* indi_allsky_base
+* indi.allsky.base
     * intermediate image
     * does not run
 
@@ -128,14 +128,14 @@ The docker compose setup sets up a single container per process.
         git pull origin main
 
 1. Rebuild containers
-   * capture_indi_allsky
-   * gunicorn_indi_allsky
-   * nginx_indi_allsky
+   * capture.indi.allsky
+   * gunicorn.indi.allsky
+   * nginx.indi.allsky
 
-            docker compose build capture_indi_allsky gunicorn_indi_allsky nginx_indi_allsky
+            docker compose build capture.indi.allsky gunicorn.indi.allsky nginx.indi.allsky
 
 ## Special scenarios
 
 ### Start only web interface
 
-        docker compose up nginx_indi_allsky
+        docker compose up nginx.indi.allsky
