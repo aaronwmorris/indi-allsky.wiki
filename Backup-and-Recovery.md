@@ -13,7 +13,7 @@ Backup and recovery of indi-allsky involves backing up 4 areas
 sqlite3 "/var/lib/indi-allsky/indi-allsky.sqlite" .dump | gzip -c > "backup_indi-allsky_sqlite_$(date +%Y%m%d_%H%M%S).sql.gz"
 
 # Restore
-gunzip -c backup_indi-allsky_00000000.sql.gz | sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
+gunzip -c backup_indi-allsky_sqlite_00000000.sql.gz | sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
 ```
 *Note: You can backup the binary sqlite database file itself, but it is **NOT** portable between platforms (eg ARM -> Intel)*
 
@@ -23,6 +23,9 @@ gunzip -c backup_indi-allsky_00000000.sql.gz | sqlite3 /var/lib/indi-allsky/indi
 mysqldump --host localhost --user indi_allsky_own -p indi_allsky | gzip -c > "backup_indi-allsky_mysql_$(date +%Y%m%d_%H%M%S).sql.gz"
 
 ## add --ssl for remote connections
+
+# Restore
+gunzip -c backup_indi-allsky_mysql_00000000.sql.gz | mysql --host localhost --user indi_allsky_own indi_allsky
 ```
 
 ## Database migrations
