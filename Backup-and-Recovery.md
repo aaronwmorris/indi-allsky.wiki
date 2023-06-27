@@ -24,9 +24,11 @@ mysqldump --host localhost --user indi_allsky_own -p indi_allsky | gzip -c > "ba
 
 ## add --ssl for remote connections
 
-# Restore
+# Restore (create database first)
 gunzip -c backup_indi-allsky_mysql_00000000.sql.gz | mysql --host localhost --user indi_allsky_own indi_allsky
 ```
+
+* Mysql database creation:  https://github.com/aaronwmorris/indi-allsky/wiki/MySQL-MariaDB-Information
 
 ## Database migrations
 ```
