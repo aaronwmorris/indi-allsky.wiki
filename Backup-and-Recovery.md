@@ -15,7 +15,7 @@ sqlite3 "/var/lib/indi-allsky/indi-allsky.sqlite" .dump | gzip -c > "backup_indi
 # Restore
 gunzip -c backup_indi-allsky_00000000.sql.gz | sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
 ```
-Note: You can backup the binary sqlite database file itself, but it is **NOT** portable between platforms (ARM -> Intel)
+*Note: You can backup the binary sqlite database file itself, but it is **NOT** portable between platforms (ARM -> Intel)*
 
 ### Mysql database
 ```
