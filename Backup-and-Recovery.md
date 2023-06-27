@@ -19,7 +19,11 @@ Note: You can backup the binary sqlite database file itself, but it is not porta
 
 ## Database migrations
 ```
+# Backup
 tar -C /var/lib/indi-allsky/migrations --exclude="*.py[oc]" -cvf - . | gzip -c > "backup_indi-allsky_migrations_$(date +%Y%m%d_%H%M%S).tgz"
+
+# Restore
+tar -C /var/lib/indi-allsky/migrations -xvfz backup_indi-allsky_migrations_00000000.tgz
 ```
 
 ## Flask config
