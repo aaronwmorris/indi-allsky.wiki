@@ -142,4 +142,4 @@ The docker compose setup sets up a single container per process.
 
 ### Start only web interface
 
-        docker compose up nginx.indi.allsky
+        docker compose up gunicorn.indi.allsky nginx.indi.allsky
