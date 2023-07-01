@@ -19,6 +19,7 @@
     1. SCNR
     1. Manual WB
     1. Auto WB
+1. Saturation
 1. Contrast enhance
 1. Colorize (if grayscale)
 1. Image Circle Mask
