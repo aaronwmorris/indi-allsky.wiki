@@ -136,7 +136,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 
-## Altair raw mode
+## Touptek & Altair raw mode
 ```json
 {
     "PROPERTIES": {},
