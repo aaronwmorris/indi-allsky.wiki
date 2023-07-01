@@ -1,6 +1,23 @@
 # General
 indi-allsky fully automates the capture and processing of master dark calibration frames.  Currently, sigma clipping and average methods are supported.
 
+## RAW mode
+
+The dark processing requires RAW, unprocessed data in order to build dark frames.  It is not possible to build dark frames from RGB or JPEG data.
+
+### Altair & Touptek
+The Altair and Touptek drivers start color cameras in INDI_RGB mode by default.  You must update the configuration to set the cameras to INDI_RAW mode
+
+https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#touptek--altair-raw-mode
+
+
+### Canon DSLR
+
+Canon cameras are normally started in JPEG mode by default and must be set to RAW mode.
+
+https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#canon-resolution-and-raw-mode
+
+
 ## Acquire Dark Frames
 1. Cover your camera lens with something thick enough to block *ALL* light.
 1. Stop indi-allsky service
