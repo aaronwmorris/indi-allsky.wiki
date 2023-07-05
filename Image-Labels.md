@@ -32,12 +32,30 @@ Exposure {exposure:0.6f}
 
 ## Label Location
 The location of the text can be changed using `xy:#,#` The numbers are X,Y coordinates.  The coordinates are persistent for all subsequent lines and can be changed as many times as you wish.
+
+A negative X coordinate will offset from the right side of the image.
+
+A negative Y coordinate will offset from the bottom of the image.
+
 ```
 # xy:100,200 color:0,255,0  coordinates may be combined with color
 {timestamp:%Y.%m.%d %H:%M:%S}
 Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
 ```
+
+## Text justification (Pillow-only)
+If you want to right (or center) justify your text, you can add an anchor configuration for Pillow.  A `ra` anchor combined with negative offsets will draw the text offset from the right/bottom of the image
+
+```
+{timestamp:%Y.%m.%d %H:%M:%S}
+# xy:-30,30 anchor:ra   right-ascender  This will draw text offset from the right top of the image.
+Lat {latitude:0.1f} Long {longitude:0.1f}
+# xy:30,60 anchor:la  left-ascender  Return to original location
+Exposure {exposure:0.6f}
+```
+
+https://pillow.readthedocs.io/en/stable/handbook/text-anchors.html#text-anchors
 
 ## OpenCV vs Pillow
 OpenCV only supports ASCII characters and limited internal fonts.  Pillow is much more capable with TrueType font support.
