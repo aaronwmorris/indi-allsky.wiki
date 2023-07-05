@@ -134,3 +134,11 @@ Jupiter {jupiter_alt:0.1f} {jupiter_up:s}
 # color:0,255,0
 Saturn {saturn_alt:0.1f} {saturn_up:s}
 ```
+
+Character test
+```
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+0123456789
+`~!@#$%^&*()-_=+[]\|;:'",<.>/?~
+```
