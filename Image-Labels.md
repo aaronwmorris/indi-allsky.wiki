@@ -7,6 +7,8 @@ https://docs.python.org/3/library/string.html#formatspec
 ## Defaults
 This is the default template
 ```
+# this is a comment
+# comments are ignored
 {timestamp:%Y.%m.%d %H:%M:%S}
 Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
