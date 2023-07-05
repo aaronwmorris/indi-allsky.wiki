@@ -17,6 +17,26 @@ Stacking {stack_method:s}
 Stars {stars:d}
 ```
 
+## Colors
+The color of the text may be changed by adding a formatted comment `color:#,#,#` The numbers are RGB color codes.
+```
+{timestamp:%Y.%m.%d %H:%M:%S}
+# color:255,0.0  additional text is ignored
+Lat {latitude:0.1f} Long {longitude:0.1f}
+# comment does nothing
+Exposure {exposure:0.6f}
+```
+
+## Location
+The location of the text can be changed using `xy:#,#` The numbers are X,Y coordinates.
+```
+{timestamp:%Y.%m.%d %H:%M:%S}
+# color:255,0.0  additional text is ignored
+Lat {latitude:0.1f} Long {longitude:0.1f}
+# xy:100,200 color:0,255,0  coordinates may be combined with color
+Exposure {exposure:0.6f}
+```
+
 ## Variables
 
 | Name           | Type         | Info |
