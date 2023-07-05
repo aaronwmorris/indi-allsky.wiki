@@ -45,7 +45,9 @@ Exposure {exposure:0.6f}
 ```
 
 ## Text justification (Pillow-only)
-If you want to right (or center) justify your text, you can add an anchor configuration for Pillow.  A `ra` anchor combined with negative offsets will draw the text offset from the right/bottom of the image
+If you want to right (or center) justify your text, you can add an anchor configuration for Pillow.  A `ra` anchor combined with negative offsets will draw the text offset from the right/bottom of the image.
+
+The default anchor is `la` for left-ascender.
 
 ```
 {timestamp:%Y.%m.%d %H:%M:%S}
