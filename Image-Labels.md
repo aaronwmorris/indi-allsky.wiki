@@ -21,6 +21,7 @@ Stars {stars:d}
 ## Label Colors
 The color of the text may be changed by adding a formatted comment `color:#,#,#` The numbers are RGB color codes.  The color is persistent for all subsequent lines and can be changed as many times as you wish.
 ```
+# default color is used if none specified
 {timestamp:%Y.%m.%d %H:%M:%S}
 # color:255,0.0  additional text is ignored
 Lat {latitude:0.1f} Long {longitude:0.1f}
