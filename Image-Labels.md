@@ -17,7 +17,7 @@ Stacking {stack_method:s}
 Stars {stars:d}
 ```
 
-## Colors
+## Label Colors
 The color of the text may be changed by adding a formatted comment `color:#,#,#` The numbers are RGB color codes.  The color is persistent for all subsequent lines and can be changed as many times as you wish.
 ```
 {timestamp:%Y.%m.%d %H:%M:%S}
@@ -28,7 +28,7 @@ Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
 ```
 
-## Location
+## Label Location
 The location of the text can be changed using `xy:#,#` The numbers are X,Y coordinates.  The coordinates are persistent for all subsequent lines and can be changed as many times as you wish.
 ```
 # xy:100,200 color:0,255,0  coordinates may be combined with color
