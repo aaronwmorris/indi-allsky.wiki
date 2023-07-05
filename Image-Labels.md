@@ -141,4 +141,6 @@ abcdefghijklmnopqrstuvwxyz
 ABCDEFGHIJKLMNOPQRSTUVWXYZ
 0123456789
 `~!@#$%^&*()-_=+[]\|;:'",<.>/?~
+# These glyphs will only work with Pillow (not OpenCV)
+¡¢£¤¥§©«»®°±¹²³µ™¶¼½¾¿÷ƒΔÀËÏÑÜßãäëñöΩπ∞€
 ```
