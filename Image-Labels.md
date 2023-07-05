@@ -39,6 +39,10 @@ Lat {latitude:0.1f} Long {longitude:0.1f}
 Exposure {exposure:0.6f}
 ```
 
+## OpenCV vs Pillow
+OpenCV only supports ASCII characters and limited internal fonts.  Pillow is much more capable with TrueType font support.
+
+
 ## Variables
 
 | Name           | Type         | Info |
