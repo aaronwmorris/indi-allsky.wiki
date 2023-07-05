@@ -81,30 +81,56 @@ Exposure {exposure:0.6f}
 
 ## Full example
 ```
+# rainbows!
 {timestamp:%Y.%m.%d %H:%M:%S}
+# color:255,0,0 red
 {sidereal_time:s}
+# color:255,165,0 orange
 Lat {latitude:0.1f} Long {longitude:0.1f}
+# color:255,255,0 yellow
 Exposure {exposure:0.6f}
+# color:0,255,0 green
 Day {day_date:%Y-%m-%d}
+# color:0,0,255 blue
 Gain {gain:d}
+# color:75,0,130 indigo
 Temp {temp:0.1f}{temp_unit:s}
+# color:127,0,255 violet
 Stretch {stretch:s}
+# color:255,0,0
 Stretch Gamma {stretch_m1_gamma:0.1f}
+# color:255,165,0
 Stretch StdDevs {stretch_m1_stddevs:0.2f}
+# color:255,255,0
 Stacking {stack_method:s}
+# color:0,255,0
 Stack Count {stack_count:d}
+# color:0,0,255
 Stars {stars:d}
+# color:75,0,130
 SQM {sqm:0.0f}
+# color:127,0,255
 Detections {detections:s}
+# color:255,0,0
 Sun Alt {sun_alt:0.1f}
+# color:255,165,0
 Moon Alt {moon_alt:0.1f}
+# color:255,255,0
 Moon Phase {moon_phase:0.1f}%
+# color:0,255,0
 Moon {moon_up:s}
+# color:0,0,255
 Sun/Moon Separation {sun_moon_sep:0.1f}
+# color:75,0,130
 Mercury {mercury_alt:0.1f} {mercury_up:s}
+# color:127,0,255
 Venus {venus_alt:0.1f} {venus_up:s}
+# color:255,0,0
 Venus Phase: {venus_phase:0.1f}%
+# color:255,165,0
 Mars {mars_alt:0.1f} {mars_up:s}
+# color:255,255,0
 Jupiter {jupiter_alt:0.1f} {jupiter_up:s}
+# color:0,255,0
 Saturn {saturn_alt:0.1f} {saturn_up:s}
 ```
