@@ -23,7 +23,7 @@ The color of the text may be changed by adding a formatted comment `color:#,#,#`
 ```
 # default color is used if none specified
 {timestamp:%Y.%m.%d %H:%M:%S}
-# color:255,0.0  additional text is ignored
+# color:255,0,0  additional text is ignored
 Lat {latitude:0.1f} Long {longitude:0.1f}
 # comment does nothing
 # color:0,255,0
