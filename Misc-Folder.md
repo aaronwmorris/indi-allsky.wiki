@@ -4,6 +4,7 @@ Contents of the misc/ folder in indi-allsky
 
 | Script                   | Description |
 | ------------------------ | ----------- |
+| aurora_cron.py           | Updates aurora data for remote installs of indi-allsky |
 | build_indi.sh            | Downloads and compiles indi and indi-3rdparty |
 | convert_db.py            | Migrates data from SQLite to MySQL database |
 | example_ccd_temp.py      | Example script for external CCD temperature data |
