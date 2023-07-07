@@ -25,7 +25,11 @@ INDIALLSKY_INDI_GPS_DRIVER=
 
 INDIALLSKY_TIMEZONE=America/New_York
 
+# This folder needs to be shared to the capture, gunicorn, and nginx containers
 INDI_ALLSKY_IMAGE_FOLDER=/var/www/html/allsky/images
+
+# Folder for temporary files in capture process.  Uncomment to activate
+#CAPTURE_TMPDIR=/tmp
 
 INDIALLSKY_FLASK_AUTH_ALL_VIEWS=false
 INDIALLSKY_FLASK_SECRET_KEY=0000000000000000000000000000000000000000000000000000000000000000
