@@ -59,6 +59,16 @@ Exposure {exposure:0.6f}
 
 https://pillow.readthedocs.io/en/stable/handbook/text-anchors.html#text-anchors
 
+## Text size (Pillow-only)
+
+```
+{timestamp:%Y.%m.%d %H:%M:%S}
+# size:40  this does not update the spacing for the rows
+Lat {latitude:0.1f} Long {longitude:0.1f}
+# size:30
+Exposure {exposure:0.6f}
+```
+
 ## OpenCV vs Pillow
 OpenCV only supports ASCII characters and limited internal fonts.  Pillow is much more capable with TrueType font support.
 
