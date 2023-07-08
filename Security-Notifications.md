@@ -8,7 +8,7 @@ The following distributions are recommmended if you want to be fully security ha
 * Ubuntu 22.04
 * Ubuntu 20.04
 
-The following distributions cannot have all Python vulnerabilities fully resolved and should not be made Internet facing.  Hosting on a home network or behind a firewall should be sufficient.
+The following distributions cannot have all Python vulnerabilities fully resolved and should not be made Internet facing.  Hosting on a home network or behind a firewall should be relatively safe, though.
 * Debian 10
     * Raspbian 10
     * Astroberry 2.0.4
