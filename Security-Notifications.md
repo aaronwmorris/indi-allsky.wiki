@@ -14,6 +14,18 @@ The following distributions cannot have all Python vulnerabilities fully resolve
     * Astroberry 2.0.4
 * Ubuntu 18.04
 
+## Recommended platforms
+* x86_64
+    * Intel & AMD
+* aarch64
+    * Raspberry Pi 3+
+    * Rockchip
+    * Orange Pi 3+
+
+
+## 32-bit platforms
+64-bit have become the de-facto standard today and the Python community appears to be losing interest in supporting 32-bit platforms, especially `armv6l` and `armv7l`.  Many Python module projects are not providing pre-compiled wheels or the modules refuse to compile on the platforms.  Sometimes, it is possible to compile the modules from source, but this can take many hours on older, slower SBCs.  In many cases, this forces using older module versions with known security vulnerabilities.  The modules still function as expected, however, it would not be recommended to run any of these systems exposed to the Internet.
+
 ## Python 3.7 (Debian/Raspbian 10)
 Python 3.7 will go end of life in June 2023.  Python modules necessary for indi-allsky have already stopped supporting this python release and the functional modules have known security vulnerabilities that cannot be fixed.
 
