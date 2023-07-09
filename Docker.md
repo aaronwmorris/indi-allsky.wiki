@@ -1,6 +1,8 @@
 # Indi Allsky Docker support
 
 ## docker compose v2
+Please ensure you have the latest docker packages installed from the Docker site.  The docker build for indi-allsky requires docker compose v2.
+
 
 ### Platforms
 * x86_64
@@ -11,6 +13,7 @@
     * Linux
     * Mac - Apple Silicon (Mac M1+)
 
+
 ### Setup
 Use the `setup_env.sh` script to setup your .env environment file and ssl certificates
 
@@ -19,6 +22,8 @@ Use the `setup_env.sh` script to setup your .env environment file and ssl certif
 ```
 
 ### Example .env
+* Note: in July 2023, I renamed several variables starting with `INDI_ALLSKY_` to `INDIALLSKY_` for consistency.
+
 ```
 INDIALLSKY_INDI_CCD_DRIVER=indi_simulator_ccd
 INDIALLSKY_INDI_GPS_DRIVER=
@@ -26,7 +31,7 @@ INDIALLSKY_INDI_GPS_DRIVER=
 INDIALLSKY_TIMEZONE=America/New_York
 
 # This folder needs to be shared to the capture, gunicorn, and nginx containers
-INDI_ALLSKY_IMAGE_FOLDER=/var/www/html/allsky/images
+INDIALLSKY_IMAGE_FOLDER=/var/www/html/allsky/images
 
 # Folder for temporary files in capture process.  Uncomment to activate
 #CAPTURE_TMPDIR=/tmp
@@ -45,9 +50,9 @@ INDIALLSKY_MOSQUITTO_PASS=password
 
 INDIALLSKY_WEB_GENERATE_APIKEY=false
 
-INDI_ALLSKY_MARIADB_HOST=mariadb.indi.allsky
-INDI_ALLSKY_MARIADB_PORT=3306
-INDI_ALLSKY_MARIADB_SSL=false
+INDIALLSKY_MARIADB_HOST=mariadb.indi.allsky
+INDIALLSKY_MARIADB_PORT=3306
+INDIALLSKY_MARIADB_SSL=false
 
 MARIADB_RANDOM_ROOT_PASSWORD=yes
 MARIADB_DATABASE=indi_allsky
@@ -83,6 +88,7 @@ docker compose down
 
 The docker compose setup sets up a single container per process.
 
+
 ### Containers
 
 * indiserver.indi.allsky
@@ -105,6 +111,7 @@ The docker compose setup sets up a single container per process.
     * intermediate image
     * does not run
 
+
 ### Exposed Ports
 
 * nginx
@@ -119,6 +126,7 @@ The docker compose setup sets up a single container per process.
 * mosqutto
     * 18883:8883
     * 18081:8081
+
 
 ### Volumes
 
@@ -144,7 +152,9 @@ The docker compose setup sets up a single container per process.
 
             docker compose build capture.indi.allsky gunicorn.indi.allsky nginx.indi.allsky
 
+
 ## Special scenarios
+
 
 ### Start only web interface
 
