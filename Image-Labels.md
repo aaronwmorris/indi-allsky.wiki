@@ -90,6 +90,8 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | detections     | str          | Line detections (True or False) |
 | owner          | str          | Camera owner |
 | location       | str          | Camera location |
+| kpindex        | float        | Global Kp-index value |
+| ovation_max    | int          | Percentage chance of aurora visibility |
 | sun_alt        | float        | Sun altitude |
 | moon_alt       | float        | Moon altitude |
 | moon_phase     | float        | Moon phase percentage |
