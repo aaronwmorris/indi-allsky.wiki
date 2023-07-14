@@ -38,7 +38,7 @@ Add the following parameters to `/boot/config.txt`
 Disable the PWR LED
 ```
 dtparam=pwr_led_trigger=none
-dtparam=pwr_led_activelow=off
+dtparam=pwr_led_activelow=on
 ```
 
 Disable the Activity LED
