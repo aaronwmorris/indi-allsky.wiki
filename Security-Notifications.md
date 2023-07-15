@@ -34,7 +34,7 @@ armv6l CPUs used in the original Raspberry Pi (v1) and Pi Zero (v1) require spec
 
 
 ## Python 3.7 (Debian/Raspbian 10)
-Python 3.7 will go end of life in June 2023.  Python modules necessary for indi-allsky have already stopped supporting this python release and the functional modules have known security vulnerabilities that cannot be fixed.
+Python 3.7 is end of life as of June 2023.  Python modules necessary for indi-allsky have already stopped supporting this python release and the functional modules have known security vulnerabilities that cannot be fixed.
 
 
 ### Astroberry 2.0.4
