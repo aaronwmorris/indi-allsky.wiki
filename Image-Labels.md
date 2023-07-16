@@ -7,15 +7,44 @@ https://docs.python.org/3/library/string.html#formatspec
 ## Defaults
 This is the default template
 ```
-# this is a comment
+# xy:-15,15 (Upper Right)
+# anchor:ra (Right Justified)
+# color:150,0,0
 {timestamp:%Y.%m.%d %H:%M:%S}
-Lat {latitude:0.1f} Long {longitude:0.1f}
+# color:100,100,0
+Lat {latitude:0.0f} Long {longitude:0.0f}
+# xy:-15,-240 (Lower Right)
+# color:175,175,0
+Sun {sun_alt:0.1f}°
+# color:125,0,0
+Mercury {mercury_alt:0.1f}°
+# color:100,150,150
+Venus {venus_alt:0.1f}°
+# color:150,0,0
+Mars: {mars_alt:0.1f}°
+# color:100,100,0
+Jupiter: {jupiter_alt:0.1f}°
+# color:100,100,150
+Saturn: {saturn_alt:0.1f}°
+# color:150,150,150
+Moon {moon_phase:0.1f}% {moon_alt:0.1f}°
+# xy:15,-90 (Lower Left)
+# anchor:la (Left Justified)
+# color:0,150,150
+Stars {stars:d}
+# color:150,50,50
+Kp-index {kpindex:0.2f}
+# xy:15,15 (Upper Left)
+# color:0,150,0
 Exposure {exposure:0.6f}
+# color:150,50,0
 Gain {gain:d}
+# color:50,50,150
 Temp {temp:0.1f}{temp_unit:s}
+# color:150,0,150
 Stretch {stretch:s}
 Stacking {stack_method:s}
-Stars {stars:d}
+# color:200,200,200 (default color)
 ```
 
 ## Label Colors
@@ -63,7 +92,7 @@ https://pillow.readthedocs.io/en/stable/handbook/text-anchors.html#text-anchors
 
 ```
 {timestamp:%Y.%m.%d %H:%M:%S}
-# size:40  this does not update the spacing for the rows
+# size:40
 Lat {latitude:0.1f} Long {longitude:0.1f}
 # size:30
 Exposure {exposure:0.6f}
