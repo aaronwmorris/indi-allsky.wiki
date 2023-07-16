@@ -7,6 +7,7 @@ https://docs.python.org/3/library/string.html#formatspec
 ## Defaults
 This is the default template
 ```
+# size:30 [Use 60 for higher resolution cameras]
 # xy:-15,15 (Upper Right)
 # anchor:ra (Right Justified)
 # color:150,0,0
