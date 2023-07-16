@@ -22,11 +22,11 @@ Mercury {mercury_alt:0.1f}°
 # color:100,150,150
 Venus {venus_alt:0.1f}°
 # color:150,0,0
-Mars: {mars_alt:0.1f}°
+Mars {mars_alt:0.1f}°
 # color:100,100,0
-Jupiter: {jupiter_alt:0.1f}°
+Jupiter {jupiter_alt:0.1f}°
 # color:100,100,150
-Saturn: {saturn_alt:0.1f}°
+Saturn {saturn_alt:0.1f}°
 # color:150,150,150
 Moon {moon_phase:0.1f}% {moon_alt:0.1f}°
 # xy:15,-90 (Lower Left)  [Use 15,-150 for size 60]
