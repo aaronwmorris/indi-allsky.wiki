@@ -13,7 +13,7 @@ This is the default template
 {timestamp:%Y.%m.%d %H:%M:%S}
 # color:100,100,0
 Lat {latitude:0.0f} Long {longitude:0.0f}
-# xy:-15,-225 (Lower Right) [Use -450 for size 60]
+# xy:-15,-240 (Lower Right) [Use -450 for size 60]
 # color:175,175,0
 Sun {sun_alt:0.1f}°
 # color:125,0,0
@@ -28,7 +28,7 @@ Jupiter: {jupiter_alt:0.1f}°
 Saturn: {saturn_alt:0.1f}°
 # color:150,150,150
 Moon {moon_phase:0.1f}% {moon_alt:0.1f}°
-# xy:15,-75 (Lower Left)  [Use -150 for size 60]
+# xy:15,-90 (Lower Left)  [Use -150 for size 60]
 # anchor:la (Left Justified)
 # color:0,150,150
 Stars {stars:d}
