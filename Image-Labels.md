@@ -45,6 +45,7 @@ Temp {temp:0.1f}{temp_unit:s}
 Stretch {stretch:s}
 Stacking {stack_method:s}
 # color:200,200,200 (default color)
+# additional labels will be added here
 ```
 
 _Note: Leave enough room for additional labels after your last entry.  indi-allsky will add additional labels such as moon mode and eclipse info at the end.  It is best to return to the upper left or right so that space is available._
