@@ -16,19 +16,19 @@ This is the default template
 Lat {latitude:0.0f} Long {longitude:0.0f}
 # xy:-15,-240 (Lower Right) [Use -15,-450 for size 60]
 # color:175,175,0
-Sun {sun_alt:0.1f}°
+Sun {sun_alt:0.0f}°
 # color:125,0,0
-Mercury {mercury_alt:0.1f}°
+Mercury {mercury_alt:0.0f}°
 # color:100,150,150
-Venus {venus_alt:0.1f}°
+Venus {venus_alt:0.0f}°
 # color:150,0,0
-Mars {mars_alt:0.1f}°
+Mars {mars_alt:0.0f}°
 # color:100,100,0
-Jupiter {jupiter_alt:0.1f}°
+Jupiter {jupiter_alt:0.0f}°
 # color:100,100,150
-Saturn {saturn_alt:0.1f}°
+Saturn {saturn_alt:0.0f}°
 # color:150,150,150
-Moon {moon_phase:0.1f}% {moon_alt:0.1f}°
+Moon {moon_phase:0.0f}% {moon_alt:0.0f}°
 # xy:15,-90 (Lower Left)  [Use 15,-150 for size 60]
 # anchor:la (Left Justified)
 # color:0,150,150
