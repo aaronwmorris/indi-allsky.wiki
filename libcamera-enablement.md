@@ -52,8 +52,14 @@ Bin4 mode
 ```
 
 ### Alternate tuning file
+July 2023 update.  The location of the tuning files has changed.
 ```
---tuning-file /usr/share/libcamera/ipa/raspberrypi/imx477_noir.json
+--tuning-file /usr/share/libcamera/ipa/rpi/vc4/camera.json
+```
+
+Old location
+```
+--tuning-file /usr/share/libcamera/ipa/raspberrypi/camera.json
 ```
 
 #### Jpeg mode
