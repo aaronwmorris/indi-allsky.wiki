@@ -125,6 +125,7 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | location       | str          | Camera location |
 | kpindex        | float        | Global Kp-index value |
 | ovation_max    | int          | Percentage chance of aurora visibility |
+| smoke_rating   | str          | Smoke rating for your location NOAA *(North America only)* |
 | sun_alt        | float        | Sun altitude |
 | moon_alt       | float        | Moon altitude |
 | moon_phase     | float        | Moon phase percentage |
