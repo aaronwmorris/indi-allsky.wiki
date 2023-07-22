@@ -62,7 +62,8 @@ Old location
 --tuning-file /usr/share/libcamera/ipa/raspberrypi/camera.json
 ```
 
-#### Jpeg mode
+#### Manual size adjustment
+--width and --height only change the output image size in software, but it does not change the sensor parameters.
 ```
 --width 2028 --height 1520
 ```
