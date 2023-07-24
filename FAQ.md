@@ -1,7 +1,6 @@
 <details>
   <summary>Does indi-allsky support my camera?</summary>
 
-
 ***
 indi-allsky supports more camera models than any other all sky software.  The answer is almost always "yes" but there are always caveats.
 
@@ -46,6 +45,14 @@ Even though these cameras are on the DO NOT USE list, it may still be possible t
 There is no hard requirement specifically for the cameras to function, however, indi-allsky makes use of the INDI virtual telescope driver to emulate the function of a camera on a mount.  The data from the virtual telescope is used to determine where the camera is pointing in the sky (zenith is assumed for now).
 
 You may also utilize the GPSd integration with INDI if you have a GPS adapter.
+***
+</details>
+
+<details>
+  <summary>Why is my image green?</summary>
+
+***
+
 ***
 </details>
 
