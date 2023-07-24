@@ -30,7 +30,7 @@ Most of the MIPI/CSI camera modules are supported with libcamera on Raspberry Pi
   <summary>What cameras are not supported?</summary>
 
 ***
-Even though these cameras are on the DO NOT USE list, it may still be possible to use them with the `indi_webcam_ccd` server.  However, the cameras will likely be limited to 1 second exposure times and there is little control over image quality from the cameras.
+Even though these cameras are on the DO NOT USE list, it may still be possible to use them with the `indi_webcam_ccd` server.  However, the cameras will likely be limited to 1 second exposure times and there is little control over image quality.
 
 * Avoid any MIPI/CSI camera module connected with a USB adapter.
 * Avoid USB web cameras
