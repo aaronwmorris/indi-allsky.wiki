@@ -48,3 +48,13 @@ There is no hard requirement specifically for the cameras to function, however, 
 You may also utilize the GPSd integration with INDI if you have a GPS adapter.
 ***
 </details>
+
+<details>
+  <summary>Why does it take indi-allsky 2+ minutes to complete a 60 second exposure?</summary>
+
+***
+This is a problem with libcamera and not indi-allsky.  If you attempt to utilize **Auto White Balance [AWB]** with the Raspberry Pi camera modules **at night**, libcamera may end up taking several exposures internally to compute the correct color balance for each image.  There is just not enough illumination at night for the libcamera algorithm to perform color balancing in a single exposure.
+
+This problem only occurs at night, during the day, there is enough light for libcamera to perform its calculation in a single shot.
+***
+</details
