@@ -101,7 +101,7 @@ You may also utilize the GPSd integration with INDI if you have a GPS adapter.
 ***
 By default, when you click Save on the config form, the settings are only saved to the config file, but not applied to the running program.  When you want a setting change to take effect, you must enable the `Reload on Save` switch before hitting Save.
 
-Once you do this, it may take 1-2 minute before you see the results of the settings.  All of the indi-allsky processes have to be restarted to take effect.
+Once you do this, it may take 1-2 minutes before you see the results of the settings.  All of the indi-allsky processes have to be restarted for the new settings to take effect.
 ***
 </details>
 
@@ -111,7 +111,7 @@ Once you do this, it may take 1-2 minute before you see the results of the setti
 ***
 By default indi-allsky operates on RAW data from cameras.  By nature, RAW data does not (and cannot) have white balancing included with the data.
 
-Almost all color cameras have a color bayer pattern which includes one red, one blue, and two green pixel in each grouping.  The two green pixels causes images to have a green bias.  indi-allsky includes some SCNR algorithms that were documented by the PixInsight team.  `Maximum Neutral` is the most commonly used algorithm to remove the green bias.
+Almost all color cameras have a 4 pixel color bayer pattern which includes one red, one blue, and two green pixel in each grouping.  The two green pixels causes images to have a green bias.  indi-allsky includes some SCNR algorithms that were documented by the PixInsight team.  `Maximum Neutral` is the most commonly used algorithm to remove the green bias.
 ***
 </details>
 
