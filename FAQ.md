@@ -1,4 +1,12 @@
 <details>
+  <summary>Is indi-allsky a fork of Thomas Jacquin's Allsky?</summary>
+
+***
+indi-allsky is not a fork of TJ's Allsky.
+***
+</details>
+
+<details>
   <summary>Does indi-allsky support my camera?</summary>
 
 ***
