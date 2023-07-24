@@ -133,6 +133,6 @@ Yes.  indi-allsky has been tested on many different ARM Single Board Computers [
 
 It is strongly encouraged to use an SBC with 64-bit ARM support and 2+ GB of RAM for the best experience.
 
-Unfortunately, **the Raspberry PI camera modules will only work with Raspberry Pi hardware**.  Astronomy planetary cameras all work fine with alternate hardware.
+Unfortunately, **the Raspberry PI camera modules will only work with Raspberry Pi hardware**.  Astronomy planetary cameras all work great with alternate hardware.
 ***
 </details>
