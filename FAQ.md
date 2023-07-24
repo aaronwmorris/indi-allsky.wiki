@@ -132,5 +132,7 @@ This problem only occurs at night, during the day, there is enough light for lib
 Yes.  indi-allsky has been tested on many different ARM Single Board Computers [SBC].  Orange Pi, Banana Pi, Rock Pi, etc all work very well.
 
 It is strongly encouraged to use an SBC with 64-bit ARM support and 2+ GB of RAM for the best experience.
+
+Unfortunately, **the Raspberry PI camera modules will only work with Raspberry Pi hardware**.  Astronomy planetary cameras all work fine with alternate hardware.
 ***
 </details>
