@@ -54,6 +54,16 @@ Most of the MIPI/CSI camera modules are supported with libcamera on Raspberry Pi
 </details>
 
 <details>
+  <summary>I have a camera that is supported by INDI but is not on your list.</summary>
+
+***
+Please open an issue and I will add the support.  If you can connect the camera and connect it to the indiserver with EKOS, then provide the output of `indi_getprop` on the CLI, it would be helpful.
+
+It usually only takes me about 15 minutes to add support for a new camera.  I primarily just need to know how to configure Gain for the camera which is specific to vendors.
+***
+</details>
+
+<details>
   <summary>What cameras are not supported?</summary>
 
 ***
