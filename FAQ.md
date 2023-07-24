@@ -1,6 +1,8 @@
 <details>
   <summary>Does indi-allsky support my camera?</summary>
 
+
+***
 indi-allsky supports more camera models than any other all sky software.  The answer is almost always "yes" but there are always caveats.
 
 Most astronomy/planetary cameras are well supported.  (In no specific order)
@@ -21,6 +23,7 @@ Most of the MIPI/CSI camera modules are supported with libcamera on Raspberry Pi
 * Hawkeye (64mp)
 * imx219 (Camera Module v1)
 * imx296 (Global shutter)
+***
 </details>
 
 <details>
