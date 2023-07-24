@@ -111,6 +111,6 @@ Almost all color cameras have a color bayer pattern which includes one red, one 
 ***
 This is a problem with libcamera and not indi-allsky.  If you attempt to utilize **Auto White Balance [AWB]** with the Raspberry Pi camera modules **at night**, libcamera may end up taking several exposures internally to compute the correct color balance for each image.  There is just not enough illumination at night for the libcamera algorithm to perform color balancing in a single exposure.
 
-This problem only occurs at night, during the day, there is enough light for libcamera to perform its calculation in a single shot.
+This problem only occurs at night, during the day, there is enough light for libcamera to perform its calculations in a single shot.
 ***
 </details
