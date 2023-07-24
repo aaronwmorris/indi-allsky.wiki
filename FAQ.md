@@ -93,7 +93,9 @@ Once you do this, it may take 1-2 minute before you see the results of the setti
   <summary>Why is my image green?</summary>
 
 ***
+By default indi-allsky operates on RAW data from cameras.  By nature, RAW data does not (and cannot) have white balancing included with the data.
 
+Almost all color cameras have a color bayer pattern which includes one red, one blue, and two green pixel in each grouping.  The two green pixels causes images to have a green bias.  indi-allsky includes some SCNR algorithms that were documented by the PixInsight team.  `Maximum Neutral` is the most commonly used algorithm to remove the green bias.
 ***
 </details>
 
