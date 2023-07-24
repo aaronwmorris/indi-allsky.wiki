@@ -5,6 +5,7 @@ Running the following commands is sufficient to stop the program from running, b
 ```
 systemctl --user disable indiserver.service
 systemctl --user disable indi-allsky.service
+systemctl --user disable indi-allsky.timer
 systemctl --user disable gunicorn-indi-allsky.socket
 systemctl --user disable gunicorn-indi-allsky.service
 ```
@@ -14,6 +15,7 @@ If you want to permanently delete the services
 ```
 rm -i "$HOME/.config/systemd/user/indiserver.service"
 rm -i "$HOME/.config/systemd/user/indi-allksy.service"
+rm -i "$HOME/.config/systemd/user/indi-allksy.timer"
 rm -i "$HOME/.config/systemd/user/gunicorn-indi-allsky.socket"
 rm -i "$HOME/.config/systemd/user/gunicorn-indi-allsky.service"
 systemctl --user daemon-reload
@@ -21,10 +23,10 @@ systemctl --user daemon-reload
 
 # Folders
 indi-allsky uses the following folders for operation
-* `/etc/indi-allsky/` <- configuration, insignificant space usage
+* `/etc/indi-allsky/` <- configuration (insignificant space usage)
 * `/var/log/indi-allsky/` <- logs
 * `/var/www/html/allsky/` <- images and videos
-* `/var/lib/indi-allsky/` <- database, insignificant space usage
+* `/var/lib/indi-allsky/` <- database
 
 # Web server
 The default install of indi-allsky installs Apache web server
