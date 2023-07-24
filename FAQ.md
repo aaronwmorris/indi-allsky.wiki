@@ -123,4 +123,14 @@ This is a problem with libcamera and not indi-allsky.  If you attempt to utilize
 
 This problem only occurs at night, during the day, there is enough light for libcamera to perform its calculations in a single shot.
 ***
-</details
+</details>
+
+<details>
+  <summary>Does indi-allsky support non-Raspberry Pi hardware?</summary>
+
+***
+Yes.  indi-allsky has been tested on many different ARM Single Board Computers [SBC].  Orange Pi, Banana Pi, Rock Pi, etc all work very well.
+
+It is strongly encouraged to use an SBC with 64-bit ARM support and 2+ GB of RAM for the best experience.
+***
+</details>
