@@ -77,7 +77,7 @@ Even though these cameras are on the DO NOT USE list, it may still be possible t
   <summary>Can I use a Network IP Web Camera with indi-allsky?</summary>
 
 ***
-Yes, it can work.  The `indi_webcam_ccd` driver supports downloading JPEG images from a remote web server, eg a Network IP camera.  indi-allsky cannot control the exposure or settings on the remote camera, the camera manages itself.
+Sometimes.  The `indi_webcam_ccd` driver supports downloading JPEG images from a remote web server, eg a Network IP camera.  indi-allsky cannot control the exposure or settings on the remote camera, the camera manages itself.
 
 You may need to discover how to download JPEG data directly from your camera module.  Below is a Reolink example.
 
