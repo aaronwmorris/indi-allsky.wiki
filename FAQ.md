@@ -47,6 +47,14 @@ Even though these cameras are on the DO NOT USE list, it may still be possible t
 </details>
 
 <details>
+  <summary>Can I use a Network IP Web Camera with indi-allsky?</summary>
+
+***
+
+***
+</details>
+
+<details>
   <summary>Why do I need to compile INDI for libcamera support?</summary>
 
 ***
