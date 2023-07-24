@@ -7,6 +7,21 @@ indi-allsky is not a fork of TJ's Allsky.
 </details>
 
 <details>
+  <summary>What programming language is used in indi-allsky?</summary>
+
+***
+indi-allsky is written in Python 3.  indi-allsky was started largely as an experiment to see if Python could even support running an all sky system.  Python has a reputation for being slow, which is a valid criticism.  In the case of indi-allsky, Python is really just the glue language.  Most of the heavy computations are performed by Python modules with C/C++ bindings which greatly enhance the performance of the system.
+
+Some of the modules with C bindings:
+* pyindi-client - INDI integration
+* OpenCV - Image processing
+* Numpy - Image/data processing
+* PIL - Image processing
+* PycURL - File transfers
+***
+</details>
+
+<details>
   <summary>Does indi-allsky support my camera?</summary>
 
 ***
@@ -61,6 +76,16 @@ Even though these cameras are on the DO NOT USE list, it may still be possible t
 There is no hard requirement specifically for the cameras to function, however, indi-allsky makes use of the INDI virtual telescope driver to emulate the function of a camera on a mount.  The data from the virtual telescope is used to determine where the camera is pointing in the sky (zenith is assumed for now).
 
 You may also utilize the GPSd integration with INDI if you have a GPS adapter.
+***
+</details>
+
+<details>
+  <summary>I made a setting change and it did not take effect?</summary>
+
+***
+By default, when you click Save on the config form, the settings are only saved to the config file, but not applied to the running program.  When you want a setting change to take effect, you must enable the `Reload on Save` switch before hitting Save.
+
+Once you do this, it may take 1-2 minute before you see the results of the settings.  All of the indi-allsky processes have to be restarted to take effect.
 ***
 </details>
 
