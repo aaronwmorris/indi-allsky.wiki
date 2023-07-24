@@ -2,7 +2,11 @@
   <summary>Is indi-allsky a fork of Thomas Jacquin's Allsky?</summary>
 
 ***
-indi-allsky is not a fork of TJ's Allsky.
+indi-allsky is **not** a fork of TJ's Allsky.  TJ's Allsky was the inspiration for some of the early settings and semantics, but indi-allsky is a completely unique all sky implementation.
+
+It is extremely challenging to add additional camera vendor support to TJ's Allsky.  A separate image capture program would have to be written for every camera vendor since TJ's Allsky directly manages the camera.  I bypassed this challenge entirely by using INDI for the camera interface.  indi-allsky is completely hardware agnostic and does not communicate directly with the hardware.  The indiserver manages the hardware and indi-allsky just communicates with the indiserver.
+
+I originally started indi-allsky in late 2020 to operate a the new Svbony sv305 color CMOS camera.  INDI had recently released the svbony support.
 ***
 </details>
 
