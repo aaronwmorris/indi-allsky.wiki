@@ -10,6 +10,7 @@ systemctl --user disable gunicorn-indi-allsky.socket
 systemctl --user disable gunicorn-indi-allsky.service
 ```
 
+
 ## Delete services
 If you want to permanently delete the services
 ```
@@ -21,6 +22,7 @@ rm -i "$HOME/.config/systemd/user/gunicorn-indi-allsky.service"
 systemctl --user daemon-reload
 ```
 
+
 # Folders
 indi-allsky uses the following folders for operation
 * `/etc/indi-allsky/` <- configuration (insignificant space usage)
@@ -28,8 +30,10 @@ indi-allsky uses the following folders for operation
 * `/var/www/html/allsky/` <- images and videos
 * `/var/lib/indi-allsky/` <- database
 
+
 # Web server
 The default install of indi-allsky installs Apache web server
+
 
 ## Disable indi-allsky site config
 ```
@@ -37,11 +41,19 @@ sudo a2dissite indi-allsky
 sudo systemctl restart apache2
 ```
 
+
+## Delete Apache site
+```
+sudo rm -i /etc/apache2/sites-available/indi-allsky.conf
+sudo rm -i /etc/apache2/sites-enabled/indi-allsky.conf
+```
+
+
 ## Disable Apache
 ```
-sudo a2dissite indi-allsky
 sudo systemctl disable apache2
 ```
+
 
 # Git checkout
 Finally, delete the git checkout folder
