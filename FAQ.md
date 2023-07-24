@@ -96,7 +96,7 @@ You may also utilize the GPSd integration with INDI if you have a GPS adapter.
 </details>
 
 <details>
-  <summary>I made a setting change and it did not take effect?</summary>
+  <summary>I made a setting change.  Why did not take effect?</summary>
 
 ***
 By default, when you click Save on the config form, the settings are only saved to the config file, but not applied to the running program.  When you want a setting change to take effect, you must enable the `Reload on Save` switch before hitting Save.
