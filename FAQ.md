@@ -106,7 +106,7 @@ Once you do this, it may take 1-2 minutes before you see the results of the sett
 </details>
 
 <details>
-  <summary>Why is my image green?</summary>
+  <summary>Why does my image have a green tint?</summary>
 
 ***
 By default indi-allsky operates on RAW data from cameras.  By nature, RAW data does not (and cannot) have white balancing included with the data.
