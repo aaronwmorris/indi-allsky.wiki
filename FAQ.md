@@ -84,6 +84,15 @@ You may need to discover how to download JPEG data directly from your camera mod
 https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#webcam---ip-camera---reolink
 ***
 </details>
+<details>
+  <summary>Can I setup indi-allsky with Astroberry?</summary>
+
+***
+While indi-allsky can work with Astroberry, Astroberry is no longer supported.  There has not been any Astroberry updates in over a year and the version of INDI is quite old now (v1.9.7).
+
+Raspbian 11 64-bit, Ubuntu Mate 22.04, or Armbian should be used instead.
+***
+</details>
 
 <details>
   <summary>Why did indi-allsky fail to generate a timelapse video?</summary>
