@@ -86,7 +86,7 @@ https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#webcam---ip-
 </details>
 
 <details>
-  <summary>Why did indi-allsky not generate a timelapse video?</summary>
+  <summary>Why did indi-allsky fail to generate a timelapse video?</summary>
 
 ***
 If you have a high resolution camera such as a Raspi HQ camera or ASI178, the ffmpeg process which compiles the video might run out of memory.  Check the system logs at `/var/log/syslog` or `/var/log/kern.log` for messages regarding out of memory conditions.
