@@ -11,6 +11,7 @@ Welcome to the indi-allsky wiki!
 * [Docker](Docker)
 
 # Hardware
+* [Lens Information](Lens-Information)
 * [Disable LEDs](Disable-LEDs)
 * [Supported SoC Hardware](Supported-SoC-Hardware)
 * [Raspberry Pi Watchdog](Raspberry-Pi-Watchdog)
