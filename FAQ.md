@@ -129,7 +129,7 @@ Almost all color cameras have a 4 pixel color bayer pattern which includes one r
   <summary>Why is my image gray?</summary>
 
 ***
-This can happen with certain camera models at very low exposures.  indi-allsky starts take exposures at the lowest possible exposure settings.  In some cases, the scaling algorithm which changes the resulting image to 8-bits can get confused and this will result in an image which is gray.
+This can happen with certain camera models at very low exposures.  indi-allsky starts taking exposures at the lowest possible exposure settings by default.  The data received by indi-allsky is normally RAW data and may be in 8, 10, 12, 14, or 16 bit format--the bit depth must be detected in real time.  Newer cameras with better noise control and hot pixel suppression can confuse the scaling algorithm into thinking higher bit depths are lower and over-scales the image.  This will result in a gray image.
 
 The fix is setting the `Default exposure` for your camera to 0.01 or 0.001
 ***
