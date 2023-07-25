@@ -62,10 +62,10 @@ It usually only takes me about 15 minutes to add support for a new camera.  I pr
 </details>
 
 <details>
-  <summary>HELP.  My camera is not detected?</summary>
+  <summary>Help!  My camera is not detected?</summary>
 
 ***
-Make sure you selected the correct camera server during the setup process.  You can always re-run setup.sh to verify or change camera servers.
+Make sure you selected the correct INDI/libcamera camera server during the setup process.  You can always re-run setup.sh to verify or change camera servers.
 
 If you have changed cameras or changed the camera selection, you may need to restart the indiserver process.
 
