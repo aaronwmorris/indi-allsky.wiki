@@ -8,4 +8,4 @@
 | 64mp Hawkeye AF         | 84°   | 5.1mm        | f/1.8       | 2.83mm                |              |              |
 
 
-*Note: The manufacturer's stated FoV depends on the camera it is mounted.
+*Note: The manufacturer's stated FoV depends on the camera it is mounted.*
