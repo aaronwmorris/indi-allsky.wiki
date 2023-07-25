@@ -1,6 +1,7 @@
 Welcome to the indi-allsky wiki!
 
 # Setup
+* [Frequently Asked Questions](https://github.com/aaronwmorris/indi-allsky/wiki/FAQ)
 * [Upgrading indi-allsky](Updating-indi-allsky)
 * [INDI Configuration](INDI-custom-config)
 * [libcamera setup](libcamera-enablement)
