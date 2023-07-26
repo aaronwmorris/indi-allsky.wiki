@@ -5,6 +5,16 @@ indi-allsky provides a new web service API to synchronize images and videos to a
 * `local` - The server connected to the camera
 * `remote` - The server receiving the uploaded files
 
+## Install remote server
+Install the indi-allsky web application on the remote server.  The server needs the ability to run a gunicorn service via systemd and a reverse proxy in Apache.  Nginx can be made to work, as well.
+
+Once installed, you can disable the indiserver and indi-allsky timers.
+
+```
+systemctl --user disable indiserver.service
+systemctl --user disable indi-allsky.timer
+```
+
 ## Generate API key
 On the remote indi-allsky server, after the web server is deployed, generate an API key for the remote user.  You may create a dedicated user account for the sync activity.
 
