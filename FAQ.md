@@ -125,6 +125,12 @@ The fix is to set the video scaling to 75% or 50% to reduce the memory requireme
 There is no hard requirement specifically for the cameras to function, however, indi-allsky makes use of the INDI virtual telescope driver to emulate the function of a camera on a mount.  The data from the virtual telescope is used to determine where the camera is pointing in the sky (zenith is assumed for now).
 
 You may also utilize the GPSd integration with INDI if you have a GPS adapter.
+
+If you know you will not be using an astronomy camera, you can skip building the INDI 3rd party drivers.
+
+```
+BUILD_INDI_3RDPARTY=false ./misc/build_indi.sh
+```
 ***
 </details>
 
