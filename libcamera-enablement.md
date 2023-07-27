@@ -30,10 +30,22 @@ gpu_mem=128
 # Customizations
 The command used to generate images with libcamera-still may be customized.
 
+https://www.raspberrypi.com/documentation/computers/camera_software.html
+
 ## Focusing
 Focusing will only work with camera modules with auto-focuser capability like the camera module 3
 ```
 --autofocus-mode manual --lens-position 7.1
+```
+
+```
+Moves the lens to a fixed focal distance, normally given in dioptres (units of 1 / distance in metres).
+
+    0.0 will move the lens to the "infinity" position
+
+    Any other number: move the lens to the 1 / number position, so the value 2 would focus at approximately 0.5m
+
+    default - move the lens to a default position which corresponds to the hyperfocal position of the lens.
 ```
 
 ## Binning
