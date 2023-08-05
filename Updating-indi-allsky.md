@@ -11,7 +11,7 @@
 1. Stop indi-allsky & gunicorn
 
         systemctl --user stop indi-allsky
-        systemctl --user stop gunicorn-indi-allsky.socket
+        systemctl --user stop gunicorn-indi-allsky
 
 1. Re-run setup.sh to configure system
 
@@ -37,7 +37,7 @@
 
 1. Stop gunicorn
 
-        systemctl --user stop gunicorn-indi-allsky.socket
+        systemctl --user stop gunicorn-indi-allsky
 
 1. Re-run setup.sh to configure system
 
