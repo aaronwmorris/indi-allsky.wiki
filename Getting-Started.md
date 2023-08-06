@@ -42,7 +42,7 @@ indi-allsky includes a script for compiling INDI from source.  The script is com
 
 `./misc/build_indi.sh`
 
-The compile will requires an Internet connection to download packages and the source from GitHub.
+The script requires an Internet connection to download packages and the source from GitHub.
 
 | System             | Time        | Notes |
 | ------------------ | ----------- | ----- |
