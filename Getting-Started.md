@@ -27,6 +27,7 @@ _The setup.sh script will tell you if you are required to build the INDI softwar
 systemctl --user start indiserver
 systemctl --user start indi-allsky
 ```
+_Make sure your camera is plugged in before starting the services_
 
 6. Login to the indi-allsky web application
 https://raspberrypi.local/
