@@ -25,14 +25,14 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 }
 ```
 # ZWO
-## ZWO 8-bit mode
+## ZWO 16-bit mode
 ```json
 {
     "PROPERTIES" : {},
     "SWITCHES" : {
         "CCD_VIDEO_FORMAT" : {
-            "on"  : ["ASI_IMG_RAW8"],
-            "off" : ["ASI_IMG_RAW16"]
+            "on"  : ["ASI_IMG_RAW16"],
+            "off" : ["ASI_IMG_RAW8"]
         }
     }
 }
@@ -62,28 +62,28 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 
 # Svbony
-## Svbony sv305 8-bit mode
+## Svbony sv305 16-bit mode
 ```json
 {
     "PROPERTIES" : {},
     "SWITCHES" : {
         "FRAME_FORMAT" : {
-            "on"  : ["FORMAT_RAW8"],
-            "off" : ["FORMAT_RAW12"]
+            "on"  : ["FORMAT_RAW12"],
+            "off" : ["FORMAT_RAW8"]
         }
     }
 }
 ```
 
 # PlayerOne Astronomy
-## PlayerOne 8-bit mode
+## PlayerOne 16-bit mode
 ```json
 {
     "PROPERTIES" : {},
     "SWITCHES" : {
         "CCD_VIDEO_FORMAT" : {
-            "on"  : ["POA_RAW8"],
-            "off" : ["POA_RAW16"]
+            "on"  : ["POA_RAW16"],
+            "off" : ["POA_RAW8"]
         }
     }
 }
