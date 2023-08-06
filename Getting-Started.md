@@ -42,7 +42,7 @@ indi-allsky includes a script for compiling INDI from source.  The script is com
 
 `./misc/build_indi.sh`
 
-The compile will requires an Internet connection to download the source from GitHub.
+The compile will requires an Internet connection to download packages and the source from GitHub.
 
 * Modern PC: 15 minutes
 * Raspberry Pi 4: 40 minutes _(longer if you do not have a fan/heatsink)_
