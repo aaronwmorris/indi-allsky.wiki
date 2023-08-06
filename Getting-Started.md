@@ -44,39 +44,13 @@ indi-allsky includes a script for compiling INDI from source.  The script is com
 
 The compile will requires an Internet connection to download the source from GitHub.
 
-* Modern PC: 10 minutes
-* Raspberry Pi 4: 40 minutes _(longer if you have no fan/heatsink)_
+* Modern PC: 15 minutes
+* Raspberry Pi 4: 40 minutes _(longer if you do not have a fan/heatsink)_
 * Raspberry Pi 3: 3-4 hours
 
 If you plan on using a libcamera supported camera module, you only need to compile the core INDI library (without the 3rd party libraries and drivers).  **This can cut your compile time by 50% **
 
     BUILD_INDI_CORE=true BUILD_INDI_3RDPARTY=false ./misc/build_indi.sh
-
-
-## System Requirements
-* ARM Single Board Computer or Generic PC
-* 1GB RAM minimum
-    * 2GB+ strongly recommended
-* 64GB+ storage
-* Camera
-    * INDI supported camera
-    * libcamera supported camera module
-
-
-## Operating Systems
-* Raspbian 11 64bit [preferred] or 32bit
-* Armbian
-* Debian 11
-* Ubuntu 22.04 or 20.04
-
-
-
-* Ubuntu 22.04
-    * x86_64
-    * arm64
-* Ubuntu 20.04
-    * x86_64
-    * arm64
 
 
 ## Services
