@@ -3,7 +3,7 @@ To run an instance of indi-allsky, you need to perform the following actions:
 
 1. Install git
 ```
-apt-get install git
+sudo apt-get install git
 ```
 
 2. Clone the indi-allsky git repository
@@ -16,21 +16,19 @@ git clone https://github.com/aaronwmorris/indi-allsky.git
 cd indi-allsky/
 ```
 
-4. Run setup.sh to install the relevant software
+4. Run setup.sh to install the indi-allsky system
 ```
 ./setup.sh
 ```
+_The setup.sh script will tell you if you are required to build the INDI software_
 
-5. Run `./setup.sh`
-    * The setup.sh script will tell you if you are required to build the INDI software
-
-6. Start the software
+5. Start the software
 ```
 systemctl --user start indiserver
 systemctl --user start indi-allsky
 ```
 
-7. Login to the indi-allsky web application
+6. Login to the indi-allsky web application
 https://raspberrypi.local/
  * *Note: The web server is configured with a self-signed certificate.*
 
