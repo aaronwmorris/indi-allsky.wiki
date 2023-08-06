@@ -46,6 +46,7 @@ source virtualenv/indi-allsky/bin/activate
 3. Start indi-allsky
 ```
 ./allsky.py run
+```
 
 
 ## INDI requirements
