@@ -34,6 +34,20 @@ https://raspberrypi.local/
  * *Note: The web server is configured with a self-signed certificate.*
 
 
+### Manual operation
+1. Stop indi-allsky service
+```
+systemctl --user stop indi-allsky
+```
+2. Activate the indi-allsky python virtual environment
+```
+source virtualenv/indi-allsky/bin/activate
+```
+3. Start indi-allsky
+```
+./allsky.py run
+
+
 ## INDI requirements
 indi-allsky requires a modern version of INDI (2.0.0+) to operate.  This will have to be installed from a custom repository or built from source.  Pre-compiled binaries are currently only available for the Ubuntu x86_64 and arm64 distribution.  The setup.sh script will automatically setup the INDI PPA repository for you under Ubuntu.
 
