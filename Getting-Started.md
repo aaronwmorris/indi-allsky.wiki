@@ -49,4 +49,4 @@ The compile will requires an Internet connection to download the source from Git
 
 If you plan on using a libcamera supported camera module, you only need to compile the core INDI library (without the 3rd parth drivers).  **This can cut your compile time by 50% **
 
-    BUILD_INDI_3RDPARTY=false ./misc/build_indi.sh
+    BUILD_INDI_CORE=true BUILD_INDI_3RDPARTY=false ./misc/build_indi.sh
