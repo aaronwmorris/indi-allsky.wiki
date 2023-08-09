@@ -13,12 +13,14 @@ Camera auto-detection may not detect the camera.  You may need to manual load th
 Add to `/boot/config.txt`
 ```
 dtoverlay=imx477
+gpu_mem=32
 ```
 
 ### IMX378
 Add to `/boot/config.txt`
 ```
 dtoverlay=imx378
+gpu_mem=32
 ```
 
 ### 64mp Hawk-eye
