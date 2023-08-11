@@ -28,7 +28,7 @@ dtoverlay=imx378
 ### IMX462
 Add to `/boot/config.txt`
 ```
-dtoverlay=imx462
+dtoverlay=imx462,clock-frequency=74250000
 # imx462 requires minimum 32MB of GPU memory
 #gpu_mem=32
 ```
