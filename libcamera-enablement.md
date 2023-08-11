@@ -25,6 +25,14 @@ dtoverlay=imx378
 #gpu_mem=32
 ```
 
+### IMX462
+Add to `/boot/config.txt`
+```
+dtoverlay=imx462
+# imx462 requires minimum 16MB of GPU memory
+#gpu_mem=16
+```
+
 ### 64mp Hawk-eye
 ```
 dtoverlay=arducam-64mp
