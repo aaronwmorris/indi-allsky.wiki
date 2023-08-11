@@ -29,8 +29,8 @@ dtoverlay=imx378
 Add to `/boot/config.txt`
 ```
 dtoverlay=imx462
-# imx462 requires minimum 16MB of GPU memory
-#gpu_mem=16
+# imx462 requires minimum 32MB of GPU memory
+#gpu_mem=32
 ```
 
 ### 64mp Hawk-eye
