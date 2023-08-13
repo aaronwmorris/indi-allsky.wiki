@@ -4,6 +4,8 @@
 | Camera Module v1   | ov5647   | Max exposure: 6s |
 | Camera Module v2   | imx219   | Max exposure: 11s |
 | HQ Camera          | imx477   |       |
+| imx378             | imx378   | Virtually identical to imx477 |
+| imx519             | imx519   |       |
 | Hawkeye 64MP       | ?        |       |
 | imx462             | imx462   | Long exposures broken with AWB disabled |
 | Camera Module v3   | imx708   |       |
