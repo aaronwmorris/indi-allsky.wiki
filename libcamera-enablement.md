@@ -1,15 +1,16 @@
 # Modules
-| Module             | Sensor   | Notes |
-| ------------------ | -------- | ----- |
-| Camera Module v1   | ov5647   | Max exposure: 6s |
-| Camera Module v2   | imx219   | Max exposure: 11s |
-| HQ Camera          | imx477   |       |
-| imx378             | imx378   | Virtually identical to imx477 |
-| imx519             | imx519   |       |
-| Hawkeye 64MP       | ?        |       |
-| imx462             | imx462   | Long exposures broken with AWB disabled |
-| Camera Module v3   | imx708   |       |
-| GS Camera Module   | imx296   | Global Shutter |
+| Module             | Sensor   | Rating | Notes |
+| ------------------ | -------- | ------ | ----- |
+| Camera Module v1   | ov5647   | B      | Max exposure: 6s |
+| Camera Module v2   | imx219   | B      | Max exposure: 11s |
+| HQ Camera          | imx477   | A      |
+| imx378             | imx378   | A      | Virtually identical to imx477 |
+| imx519             | imx519   |        | Untested |
+| Hawkeye 64MP       | ?        | A      |      |
+| imx290             | imx290   |        | Untested |
+| imx462             | imx462   | C      | Long exposures broken with AWB disabled |
+| Camera Module v3   | imx708   | A      |      |
+| GS Camera Module   | imx296   |        | Untested |
 
 
 ## Instructions
