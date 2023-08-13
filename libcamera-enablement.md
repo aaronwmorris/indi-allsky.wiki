@@ -1,4 +1,16 @@
-# General
+# Modules
+| Module             | Sensor   | Notes |
+| ------------------ | -------- | ----- |
+| Camera Module v1   | ov5647   | Max exposure: 6s |
+| Camera Module v2   | imx219   | Max exposure: 11s |
+| HQ Camera          | imx477   |       |
+| Hawkeye 64MP       | ?        |       |
+| imx462             | imx462   | Long exposures broken with AWB disabled |
+| Camera Module v3   | imx708   |       |
+| GS Camera Module   | imx296   | Global Shutter |
+
+
+## Instructions
 Please read the instructions on the Waveshare site
 * IMX477 - https://www.waveshare.com/wiki/IMX477_12.3MP_Camera
 * IMX378 - https://www.waveshare.com/wiki/IMX378-190_12.3MP_Camera
