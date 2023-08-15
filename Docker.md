@@ -58,6 +58,7 @@ MARIADB_RANDOM_ROOT_PASSWORD=yes
 MARIADB_DATABASE=indi_allsky
 MARIADB_USER=indi_allsky_own
 MARIADB_PASSWORD=randomlygeneratedpassword
+MARIADB_CHARSET=utf8mb4
 ```
 
 ### Build containers
