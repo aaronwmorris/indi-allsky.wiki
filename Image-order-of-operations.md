@@ -6,7 +6,7 @@
 1. Save RAW (non-stacked)
 1. Calculate ADU
 1. Stretch
-1. 16bit Contrast enhance (CLAHE)
+1. 16-bit Contrast enhance (CLAHE)
 1. Downsample to 8-bit
 1. Rotate
     1. 90 degree
