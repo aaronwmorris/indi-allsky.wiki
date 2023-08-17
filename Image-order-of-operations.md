@@ -6,6 +6,7 @@
 1. Save RAW (non-stacked)
 1. Calculate ADU
 1. Stretch
+1. 16bit Contrast enhance (CLAHE)
 1. Downsample to 8-bit
 1. Rotate
     1. 90 degree
@@ -20,7 +21,7 @@
     1. Manual WB
     1. Auto WB
 1. Saturation
-1. Contrast enhance
+1. Contrast enhance (CLAHE)
 1. Colorize (if grayscale)
 1. Image Circle Mask
 1. Logo overlay
