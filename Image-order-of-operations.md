@@ -4,9 +4,9 @@
 1. Stack
 1. Debayer
 1. Save RAW (non-stacked)
+1. Calculate ADU
 1. Stretch
 1. Downsample to 8-bit
-1. Calculate ADU
 1. Rotate
     1. 90 degree
     1. Angle
