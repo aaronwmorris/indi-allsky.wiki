@@ -38,6 +38,8 @@ File:  `/etc/indi-allsky/flask.json`
 "SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:password@hostname:3306/indi_allsky?charset=utf8mb4&collation=utf8mb4_unicode_ci&ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity",
 ```
 
+_August 2023: mysql-connector changed the default collation to utf8mb4_0900_ai_ci which is not available in MariaDB.  Update your DB URI to include the new charset and collation._
+
 ### PyMySQL
 ```
 # socket
