@@ -5,7 +5,7 @@
 1. Debayer
 1. Save RAW (non-stacked)
 1. Calculate ADU
-1. Stretch
+1. Stretch (16-bit)
 1. 16-bit Contrast enhance (CLAHE)
 1. Downsample to 8-bit
 1. Rotate
