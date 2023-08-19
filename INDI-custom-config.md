@@ -62,7 +62,21 @@ INDI provides a common interface for configuring astronomy equipment, but each d
 ```
 
 # Svbony
-## Svbony sv305 16-bit mode
+
+## Svbony sv305 16-bit mode (new)
+```json
+{
+    "PROPERTIES" : {},
+    "SWITCHES" : {
+        "CCD_CAPTURE_FORMAT" : {
+            "on"  : ["FORMAT_RAW16"],
+            "off" : ["FORMAT_RAW8"]
+        }
+    }
+}
+```
+
+## Svbony sv305 16-bit mode (old)
 ```json
 {
     "PROPERTIES" : {},
