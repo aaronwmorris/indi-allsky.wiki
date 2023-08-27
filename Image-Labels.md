@@ -29,12 +29,14 @@ Jupiter {jupiter_alt:0.0f}°
 Saturn {saturn_alt:0.0f}°
 # color:150,150,150
 Moon {moon_phase:0.0f}% {moon_alt:0.0f}°
-# xy:15,-90 (Lower Left)  [Use 15,-150 for size 60]
+# xy:15,-120 (Lower Left)  [Use 15,-210 for size 60]
 # anchor:la (Left Justified)
 # color:0,150,150
 Stars {stars:d}
 # color:150,50,50
 Kp-index {kpindex:0.2f}
+# color:150,150,150
+Smoke {smoke_rating:s}
 # xy:15,15 (Upper Left)
 # color:0,150,0
 Exposure {exposure:0.6f}
