@@ -7,7 +7,9 @@ A watchdog is usually a piece of hardware that has the ability to reset or power
 The watchdog hardware has an internal timer that will reset the system if it is allowed to reach the end.  The software continually sends a heartbeat signal to indicate the system is still working.  If the software ever stops sending the signal, or slows down enough, the watchdog will intervene.
 
 # Raspberry Pi 3 (and newer)
+Raspberry Pi (and almost all single board computers) have native watchdog capabilities.
 
+## Setup
 As root, create /etc/systemd/system.conf.d
 
 ```bash
