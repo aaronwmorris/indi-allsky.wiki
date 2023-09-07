@@ -26,6 +26,9 @@ If you run into problems with missing commands here, you may need to install add
 
         sudo apt-get install lsb-release libc-bin whiptail
 
+        # Ubuntu only
+        sudo apt-get install software-properties-common
+
 
 5. Start the software
 ```
