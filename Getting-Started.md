@@ -22,6 +22,11 @@ cd indi-allsky/
 ```
 _The setup.sh script will tell you if you are required to build the INDI software (documented below)_
 
+If you run into problems with missing commands here, you may need to install additional packages to get started.
+
+        sudo apt-get install lsb-release libc-bin whiptail
+
+
 5. Start the software
 ```
 systemctl --user start indiserver
