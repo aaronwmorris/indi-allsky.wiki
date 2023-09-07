@@ -1,0 +1,19 @@
+# Overview
+
+The orbs functionality in indi-allsky display the relative location of the Sun and Moon using one of three measurements:
+
+* Local Hour Angle
+* Azimuth
+* Altitude
+
+
+## Local Hour Angle
+The orbs on the image are rendered as if the straight lines on the image were a round clock.  Top center is 12:00.  When the sun reaches the meridian is the 12:00 position, local hour angle.
+
+
+## Azimuth
+The orbs will be rendered as if the top center point of the image is 0 degrees azimuth.  The azimuth is the the angular distance of an object from north/south from your local position on the surface of the Earth.
+
+
+## Altitude
+The orbs are rendered on the right or left side of the image depending on if the Sun/Moon is increasing or decreasing in altitude, respectively.  The altitude is relative to your position on Earth.  The sides of the image represents +90 to -90 degrees.  The orbs will rarely reach the very top or bottom
