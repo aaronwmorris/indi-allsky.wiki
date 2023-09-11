@@ -110,48 +110,52 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 
 ## Variables
 
-| Name           | Type         | Info |
-| -------------- | ------------ | ---- |
-| timestamp      | datetime     | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
-| ts             | datetime     | Shortcut for `timestamp` |
-| exposure       | float        | Image exposure |
-| day_date       | date         | Day reference for exposure.  Referencing the date when the timelapse set starts. |
-| rational_exp   | str          | Rational Exposure eg `1 1/4` (a work in progress) |
-| gain           | int          | Camera gain |
-| temp           | float        | Camera temperature |
-| temp_unit      | str          | Temperature unit |
-| sqm            | float        | SQM average |
-| stars          | int          | Star count |
-| detections     | str          | Line detections (True or False) |
-| owner          | str          | Camera owner |
-| location       | str          | Camera location |
-| kpindex        | float        | Global Kp-index value |
-| ovation_max    | int          | Percentage chance of aurora visibility |
-| smoke_rating   | str          | Smoke rating for your location NOAA *(North America only)* |
-| sun_alt        | float        | Sun altitude |
-| moon_alt       | float        | Moon altitude |
-| moon_phase     | float        | Moon phase percentage |
-| moon_up        | str          | Moon above horizon |
-| sun_moon_sep   | float        | Angular separation of sun and moon |
-| latitude       | float        | Latitude |
-| longitude      | float        | Longitude |
-| sidereal_time  | str          | Local apparent sidereal time |
-| stretch        | str          | Stretch enabled |
-| stretch_m1_gamma   | float    | Stretch Mode1 Gamma |
-| stretch_m1_stddevs | float    | Stretch Mode1 Standard Deviation cutoff |
-| stack_method   | str          | Stacking method |
-| stack_count    | int          | Stack count |
-| mercury_alt    | float        | Mercury altitude |
-| mercury_up     | str          | Mercury above horizon |
-| venus_alt      | float        | Venus altitude |
-| venus_phase    | float        | Venus phase percentage |
-| venus_up       | str          | Venus above horizon |
-| mars_alt       | float        | Mars altitude |
-| mars_up        | str          | Mars above horizon |
-| jupiter_alt    | float        | Jupiter altitude |
-| jupiter_up     | str          | Jupiter above horizon |
-| saturn_alt     | float        | Saturn altitude |
-| saturn_up      | str          | Saturn above horizon |
+| Name           | Type         | Add Date   | Info |
+| -------------- | ------------ | ---------- | ---- |
+| timestamp      | datetime     |            | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
+| ts             | datetime     |            | Shortcut for `timestamp` |
+| exposure       | float        |            | Image exposure |
+| day_date       | date         |            | Day reference for exposure.  Referencing the date when the timelapse set starts. |
+| rational_exp   | str          |            | Rational Exposure eg `1 1/4` (a work in progress) |
+| gain           | int          |            | Camera gain |
+| temp           | float        |            | Camera temperature |
+| temp_unit      | str          |            | Temperature unit |
+| sqm            | float        |            | SQM average |
+| stars          | int          |            | Star count |
+| detections     | str          |            | Line detections (True or False) |
+| owner          | str          |            | Camera owner |
+| location       | str          |            | Camera location |
+| kpindex        | float        |            | Global Kp-index value |
+| ovation_max    | int          |            | Percentage chance of aurora visibility |
+| smoke_rating   | str          |            | Smoke rating for your location NOAA *(North America only)* |
+| sun_alt        | float        |            | Sun altitude |
+| moon_alt       | float        |            | Moon altitude |
+| moon_phase     | float        |            | Moon phase percentage |
+| moon_up        | str          |            | Moon above horizon |
+| sun_moon_sep   | float        |            | Angular separation of sun and moon |
+| latitude       | float        |            | Latitude |
+| longitude      | float        |            | Longitude |
+| sidereal_time  | str          |            | Local apparent sidereal time |
+| stretch        | str          |            | Stretch enabled |
+| stretch_m1_gamma   | float    |            | Stretch Mode1 Gamma |
+| stretch_m1_stddevs | float    |            | Stretch Mode1 Standard Deviation cutoff |
+| stack_method   | str          |            | Stacking method |
+| stack_count    | int          |            | Stack count |
+| mercury_alt    | float        |            | Mercury altitude |
+| mercury_up     | str          |            | Mercury above horizon |
+| venus_alt      | float        |            | Venus altitude |
+| venus_phase    | float        |            | Venus phase percentage |
+| venus_up       | str          |            | Venus above horizon |
+| mars_alt       | float        |            | Mars altitude |
+| mars_up        | str          |            | Mars above horizon |
+| jupiter_alt    | float        |            | Jupiter altitude |
+| jupiter_up     | str          |            | Jupiter above horizon |
+| saturn_alt     | float        |            | Saturn altitude |
+| saturn_up      | str          |            | Saturn above horizon |
+| iss_alt        | float        | Sept 2023  | ISS altitude |
+| iss_up         | str          | Sept 2023  | ISS above horizon |
+| hst_alt        | float        | Sept 2023  | Hubble altitude |
+| hst_up         | str          | Sept 2023  | Hubble above horizon |
 
 ## Full example
 ```
