@@ -14,6 +14,9 @@ This is the default template
 {timestamp:%Y.%m.%d %H:%M:%S}
 # color:100,100,0
 Lat {latitude:0.0f} Long {longitude:0.0f}
+# color:150,150,150
+Hubble {hst_alt:0.0f}°
+ISS {iss_alt:0.0f}°
 # xy:-15,-240 (Lower Right) [Use -15,-450 for size 60]
 # color:175,175,0
 Sun {sun_alt:0.0f}°
