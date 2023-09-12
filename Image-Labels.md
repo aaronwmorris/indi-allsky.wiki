@@ -15,8 +15,8 @@ This is the default template
 # color:100,100,0
 Lat {latitude:0.0f} Long {longitude:0.0f}
 # color:150,150,150
-Hubble {hst_alt:0.0f}°
-ISS {iss_alt:0.0f}°
+Hubble {hst_up:s} [{hst_next_h:0.1f}h/{hst_next_alt:0.0f}°]
+ISS {iss_up:s} [{iss_next_h:0.1f}h/{iss_next_alt:0.0f}°]
 # xy:-15,-240 (Lower Right) [Use -15,-450 for size 60]
 # color:175,175,0
 Sun {sun_alt:0.0f}°
@@ -157,8 +157,12 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | saturn_up      | str          |            | Saturn above horizon |
 | iss_alt        | float        | Sept 2023  | ISS altitude |
 | iss_up         | str          | Sept 2023  | ISS above horizon |
+| iss_next_h     | float        | Sept 2023  | Next ISS pass in hours |
+| iss_next_alt   | float        | Sept 2023  | Next ISS max altitude |
 | hst_alt        | float        | Sept 2023  | Hubble altitude |
 | hst_up         | str          | Sept 2023  | Hubble above horizon |
+| hst_next_h     | float        | Sept 2023  | Next Hubble pass in hours |
+| hst_next_alt   | float        | Sept 2023  | Next Hubble max altitude |
 
 ## Full example
 ```
