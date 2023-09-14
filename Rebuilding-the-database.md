@@ -15,7 +15,8 @@ The import process will try to reimport all images, dark frames, timelapse video
 1. Stop services
 
         systemctl --user stop indi-allsky
-        systemctl --user stop gunicorn-indi-allsky
+        systemctl --user stop gunicorn-indi-allsky.socket
+        systemctl --user stop gunicorn-indi-allsky.service
 
 1. Delete the old sqlite DB
 
@@ -43,3 +44,7 @@ _If you are using a libcamera type camera, the name should be something like `li
 1. Import data
 
         ./allsky.py dbImportImages
+
+1. Restart web services
+
+        systemctl --user start gunicorn-indi-allsky.socket
