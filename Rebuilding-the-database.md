@@ -36,7 +36,6 @@ The import process will try to reimport all images, dark frames, timelapse video
 
 1. Find the camera driver name
 This needs to be the driver name returned by INDI.  You may see multiple drivers listed here, pick the name of the camera.
-
 _If you are using a libcamera type camera, the name should be something like `libcamera_imx477`_
 
         indi_getprop | grep DRIVER_NAME | awk -F= '{print $2}'
