@@ -39,7 +39,7 @@ This needs to be the driver name returned by INDI.  You may see multiple drivers
 
         indi_getprop | grep DRIVER_NAME | awk -F= '{print $2}'
 
-_If you are using a libcamera type camera, the name should be something like `libcamera_IMX477`_
+_If you are using a libcamera type camera, the name should be something like `libcamera_imx477`_
 1. Import data
 
         ./allsky.py dbImportImages
