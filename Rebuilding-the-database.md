@@ -34,9 +34,12 @@ The import process will try to reimport all images, dark frames, timelapse video
 
         ./config.py bootstrap
 
-1. Import data.  This can run concurrently with indi-allsky
+1. Find the camera driver name
+This needs to be the driver name returned by INDI.  You may see multiple drivers listed here, pick the name of the camera.
+
+        indi_getprop | grep DRIVER_NAME | awk -F= '{print $2}'
+
+_If you are using a libcamera type camera, the name should be something like `libcamera_IMX477`_
+1. Import data
 
         ./allsky.py dbImportImages
-
-With a full 30 days of files, it can take about one hour to fully rebuild the database on Raspberry Pi 3 hardware.
-
