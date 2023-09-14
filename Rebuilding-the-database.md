@@ -22,7 +22,10 @@ The import process will try to reimport all images, dark frames, timelapse video
         flask db revision --autogenerate
         flask db upgrade head
 
-1. Restart indi-allsky.  This will recreate the camera ID in the database.
+1. Bootstrap the config in the DB
+
+        ./config.py bootstrap
+
 1. Import data.  This can run concurrently with indi-allsky
 
         ./allsky.py dbImportImages
