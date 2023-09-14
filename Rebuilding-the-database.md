@@ -7,7 +7,7 @@ The import process will try to reimport all images, dark frames, timelapse video
 1. Delete the old sqlite DB at /var/lib/indi-allsky/indi-allsky.sqlite
 1. Remove the previous alembic migrations
 
-        rm alembic/versions/*.py
+        rm -i /var/lib/indi-allsky/alembic/versions/*.py
 
 1. Recreate the DB with alembic
 
@@ -19,7 +19,7 @@ The import process will try to reimport all images, dark frames, timelapse video
 
         ./allsky.py dbImportImages
 
-With a full 30 days of files, it can take about one hour to fully rebulid the database on Raspberry Pi 3 hardware.
+With a full 30 days of files, it can take about one hour to fully rebuild the database on Raspberry Pi 3 hardware.
 
 # Integrity Check
 If the database has become corrupted, try to run an integrity check.  A common error for a corrupted database is `sqlite3.DatabaseError: database disk image is malformed`
