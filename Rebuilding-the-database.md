@@ -7,7 +7,7 @@ The import process will try to reimport all images, dark frames, timelapse video
 1. Delete the old sqlite DB at /var/lib/indi-allsky/indi-allsky.sqlite
 1. Remove the previous alembic migrations
 
-        rm -i /var/lib/indi-allsky/alembic/versions/*.py
+        rm -f /var/lib/indi-allsky/migrations/versions/*.py
 
 1. Recreate the DB with alembic
 
