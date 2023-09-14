@@ -19,8 +19,8 @@ The import process will try to reimport all images, dark frames, timelapse video
 
 1. Recreate the DB with alembic
 
-        alembic revision --autogenerate
-        alembic upgrade head
+        flask db revision --autogenerate
+        flask db upgrade head
 
 1. Restart indi-allsky.  This will recreate the camera ID in the database.
 1. Import data.  This can run concurrently with indi-allsky
