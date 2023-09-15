@@ -12,6 +12,10 @@ If the sqlite database becomes corrupted or you move the files to a new device, 
 
 The import process will try to reimport all images, dark frames, timelapse videos, and keograms.
 
+1. Activate virtualenv
+
+        source virtualenv/indi-allsky/bin/activate
+
 1. Stop services
 
         systemctl --user stop indi-allsky
