@@ -17,10 +17,14 @@ The import process will try to reimport all images, dark frames, timelapse video
         systemctl --user stop indi-allsky
         systemctl --user stop gunicorn-indi-allsky.socket
         systemctl --user stop gunicorn-indi-allsky.service
+        
 
 1. Delete the old sqlite DB
 
-        rm -f /var/lib/indi-allsky/indi-allsky.sqlite*
+        rm -f /var/lib/indi-allsky/indi-allsky.sqlite \
+          /var/lib/indi-allsky/indi-allsky.sqlite-shm \
+          /var/lib/indi-allsky/indi-allsky.sqlite-wal
+        
 
 1. Remove the previous alembic migrations
 
