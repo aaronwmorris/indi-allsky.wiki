@@ -24,9 +24,9 @@ The import process will try to reimport all images, dark frames, timelapse video
 
 1. Delete the old sqlite DB
 
-        rm -f /var/lib/indi-allsky/indi-allsky.sqlite \
-          /var/lib/indi-allsky/indi-allsky.sqlite-shm \
-          /var/lib/indi-allsky/indi-allsky.sqlite-wal
+        rm -f /var/lib/indi-allsky/indi-allsky.sqlite
+        rm -f /var/lib/indi-allsky/indi-allsky.sqlite-shm
+        rm -f /var/lib/indi-allsky/indi-allsky.sqlite-wal
 
 1. Remove the previous alembic migrations
 
