@@ -48,9 +48,13 @@ _If you are using a libcamera type camera, the name should be something like `li
 
              indi_getprop | grep DRIVER_NAME | awk -F= '{print $2}'
 
-1. Import data
+1. Import images and videos
 
         ./allsky.py dbImportImages
+
+1. Import dark frames
+
+        ./misc/import_darks_frames.py
 
 1. Restart web services
 
