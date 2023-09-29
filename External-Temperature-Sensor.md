@@ -16,3 +16,15 @@ Included are two example scripts to show what is possible.
 
 * https://github.com/aaronwmorris/indi-allsky/blob/master/misc/example_ccd_temp.py
 * https://github.com/aaronwmorris/indi-allsky/blob/master/misc/example_ccd_temp.sh
+
+# Testing
+You may test the script by manually passing a tempfile location via environment variable
+
+```bash
+$ TEMP_JSON=/tmp/foobar.json ./example_ccd_temp.py
+
+$ cat /tmp/foobar.json
+{
+    "temp": -5.111
+}
+```
