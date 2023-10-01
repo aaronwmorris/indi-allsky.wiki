@@ -113,6 +113,17 @@ INDI provides a common interface for configuring astronomy equipment, but each d
     "SWITCHES" : {}
 }
 ```
+## PlayerOne USB Bandwidth
+```json
+{
+    "PROPERTIES" : {
+        "CCD_CONTROLS" : {
+            "USBBandWidthLimit" : 35
+        }
+    },
+    "SWITCHES" : {}
+}
+```
 
 # Touptek
 
