@@ -73,6 +73,7 @@ INDI provides a common interface for configuring astronomy equipment, but each d
         }
     }
 }
+```
 
 ## Svbony sv305 16-bit mode (INDI 2.0.3)
 ```json
