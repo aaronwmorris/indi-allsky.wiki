@@ -13,7 +13,7 @@
         systemctl --user stop indi-allsky
         systemctl --user stop gunicorn-indi-allsky
 
-1. Re-run setup.sh to configure system
+1. Re-run setup.sh to configure system.  _This step is not always required, the indi-allsky service will usually indicate when it is necessary._
 
         ./setup.sh
 
