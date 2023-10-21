@@ -32,4 +32,4 @@
 1. Save image
 
 # History
-Oct 2023 - Moved star and line detection before flip/rotation
+Oct 2023 - Moved star and line detection before rotation/flip/crop
