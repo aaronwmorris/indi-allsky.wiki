@@ -1,3 +1,4 @@
+= Order of Operations
 1. Dark frame calibration
 1. Save FITS
 1. Calculate jSQM
@@ -8,13 +9,14 @@
 1. Stretch (16-bit)
 1. 16-bit Contrast enhance (CLAHE)
 1. Downsample to 8-bit
+1. Detect stars
+1. Line detection
+1. Draw detections
 1. Rotate
     1. 90 degree
     1. Angle
 1. Flip verticle
 1. Flip hoizontal
-1. Detect stars
-1. Line detection
 1. Crop
 1. White balance
     1. SCNR
@@ -28,3 +30,6 @@
 1. Scale image
 1. Write text
 1. Save image
+
+== History ==
+Oct 2023 - Moved star and line detection before flip/rotation
