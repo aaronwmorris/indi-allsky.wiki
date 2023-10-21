@@ -1,4 +1,4 @@
-= Order of Operations
+# Order of Operations
 1. Dark frame calibration
 1. Save FITS
 1. Calculate jSQM
@@ -31,5 +31,5 @@
 1. Write text
 1. Save image
 
-== History ==
+# History
 Oct 2023 - Moved star and line detection before flip/rotation
