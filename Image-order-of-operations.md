@@ -28,7 +28,10 @@
 1. Image Circle Mask
 1. Logo overlay
 1. Scale image
-1. Write text
+1. Fish-eye to Panorama
+1. Label image
+    1. Orbs
+    1. Text Overlay
 1. Save image
 
 # History
