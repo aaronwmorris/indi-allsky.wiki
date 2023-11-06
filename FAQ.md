@@ -152,7 +152,7 @@ Once you do this, it may take 1-2 minutes before you see the results of the sett
 ***
 By default indi-allsky operates on RAW data from cameras.  By nature, RAW data does not (and cannot) have white balancing included with the data.
 
-Almost all color cameras have a 4 pixel color bayer pattern which includes one red, one blue, and two green pixels in each grouping.  The two green pixels causes images to have a heavy green bias.  indi-allsky includes some SCNR algorithms that were documented by the PixInsight team.  `Maximum Neutral` is the most commonly used algorithm to remove the green bias.
+Almost all color cameras have a 4 pixel color bayer pattern which includes one red, one blue, and two green pixels in each grouping.  The two green pixels causes images to have a heavy green bias.  indi-allsky includes some SCNR algorithms that were documented by the PixInsight team.
 ***
 </details>
 
