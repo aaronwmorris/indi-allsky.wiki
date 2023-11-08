@@ -2,7 +2,7 @@ There is a typo in one of the INDI headers which causes the build for pyindi-cli
 
 https://github.com/indilib/indi/pull/1948
 
-You will need to edit `/usr/include/libindi/indibase.h` (or /usr/local/include/libindi/indibase.h) and remove the space between % and "include" on line 10.
+You will need to edit `/usr/include/libindi/indibase.h` (or `/usr/local/include/libindi/indibase.h`) and remove the space between % and "include" on line 10.
 
 ```diff
 10c10
