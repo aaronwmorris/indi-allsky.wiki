@@ -36,8 +36,8 @@
 1. Save image
 
 # History
-## Oct 2023
-Moved star and line detection before rotation/flip/crop
-
 ## Nov 2023
 Add cardinal directions
+
+## Oct 2023
+Moved star and line detection before rotation/flip/crop
