@@ -31,6 +31,7 @@
 1. Fish-eye to Panorama
 1. Label image
     1. Orbs
+    1. Cardinal Directions
     1. Text Overlay
 1. Save image
 
