@@ -5,7 +5,7 @@
 | Camera Module v2   | imx219   | B      | Max exposure: 11s |
 | HQ Camera          | imx477   | A      |
 | imx378             | imx378   | A      | Virtually identical to imx477 |
-| imx519             | imx519   |        | Untested |
+| imx519             | imx519   | A      |      |
 | Hawkeye 64MP       | ?        | A      |      |
 | imx290             | imx290   |        | Untested |
 | imx462             | imx462   | C      | Long exposures broken with AWB disabled ([fix proposed](https://github.com/raspberrypi/libcamera-apps/issues/559)) |
@@ -45,6 +45,14 @@ Add to `/boot/config.txt`
 ```
 dtoverlay=imx462,clock-frequency=74250000
 # imx462 requires minimum 32MB of GPU memory
+#gpu_mem=32
+```
+
+### IMX519
+Add to `/boot/config.txt`
+```
+dtoverlay=imx519
+# imx519 requires minimum 32MB of GPU memory
 #gpu_mem=32
 ```
 
