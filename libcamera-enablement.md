@@ -6,7 +6,7 @@
 | HQ Camera          | imx477   | A      |
 | imx378             | imx378   | A      | Virtually identical to imx477 |
 | imx519             | imx519   | A      |      |
-| Hawkeye 64MP       | ?        | A      |      |
+| Hawkeye 64MP       | ?        | A      | Processing RAW/DNG bin1 data is slow on SBCs.  RAW frames are 122MB. |
 | imx290             | imx290   |        | Untested |
 | imx462             | imx462   | C      | Long exposures broken with AWB disabled ([fix proposed](https://github.com/raspberrypi/libcamera-apps/issues/559)) |
 | Camera Module v3   | imx708   | A      |      |
