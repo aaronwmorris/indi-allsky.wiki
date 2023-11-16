@@ -1,4 +1,10 @@
 # Overview
+indi-allsky has a significant set of library requirements.  Not every package that is installed is needed in all cases, however, they are installed as a precaution.  In some cases where pre-compiled Python wheels are not available for a platform, the Python pip tool may attempt to compile python modules from source.
+
+## Warning
+Due to the large number of packages installed, it is **NOT** recommended to install indi-allsky on a production system that has other purposes.  indi-allsky will not damage your system, but if you uninstall indi-allsky it can be difficult to remove all of the dependencies and you may be left with 3-5GB of additional packages that you do not need.  All of the packages are regular system packages, so they will still be managed and patched through the system package manager (apt).
+
+## Install
 To run an instance of indi-allsky, you need to perform the following actions:
 
 1. Install git
