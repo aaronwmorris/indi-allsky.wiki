@@ -48,7 +48,11 @@ INDIALLSKY_WEB_EMAIL=foobar@example.com
 INDIALLSKY_MOSQUITTO_USER=username
 INDIALLSKY_MOSQUITTO_PASS=password
 
+# remember to set back to false after first run
 INDIALLSKY_WEB_GENERATE_APIKEY=false
+
+# Only used on the debian build
+INDIALLSKY_INDI_VERSION=v2.0.3
 
 INDIALLSKY_MARIADB_HOST=mariadb.indi.allsky
 INDIALLSKY_MARIADB_PORT=3306
