@@ -30,7 +30,7 @@ INDIALLSKY_INDI_GPS_DRIVER=
 
 INDIALLSKY_TIMEZONE=America/New_York
 
-# This folder needs to be shared to the capture, gunicorn, and nginx containers
+# This folder needs to be shared to the capture, gunicorn, and webserver containers
 INDIALLSKY_IMAGE_FOLDER=/var/www/html/allsky/images
 
 # Folder for temporary files in capture process.  Uncomment to activate
@@ -104,7 +104,7 @@ The docker compose setup sets up a single container per process.
 * gunicorn.indi.allsky
     * python application server
     * Flask database migrations managed here
-* nginx.indi.allsky
+* webserver.indi.allsky
     * reverse proxy
 * mariadb.indi.allsky
     * MariaDB database
@@ -120,7 +120,7 @@ The docker compose setup sets up a single container per process.
 
 ### Exposed Ports
 
-* nginx
+* webserver
     * 8080:80
     * 8443:443
 * indiserver
@@ -154,9 +154,9 @@ The docker compose setup sets up a single container per process.
 1. Rebuild containers
    * capture.indi.allsky
    * gunicorn.indi.allsky
-   * nginx.indi.allsky
+   * webserver.indi.allsky
 
-            docker compose build capture.indi.allsky gunicorn.indi.allsky nginx.indi.allsky
+            docker compose build capture.indi.allsky gunicorn.indi.allsky webserver.indi.allsky
 
 
 ## Special scenarios
@@ -164,4 +164,4 @@ The docker compose setup sets up a single container per process.
 
 ### Start only web interface
 
-        docker compose up mariadb.indi.allsky gunicorn.indi.allsky nginx.indi.allsky
+        docker compose up mariadb.indi.allsky gunicorn.indi.allsky webserver.indi.allsky
