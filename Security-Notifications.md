@@ -4,14 +4,16 @@ This page is dedicated to providing notice for security issues that affect indi-
 
 ## Recommended Distributions
 The following distributions are recommmended if you want to be fully security hardened:
+* Debian 12
+    * Raspberry Pi OS (bookworm)
 * Debian 11
-    * Raspbian 11
+    * Raspberry Pi OS (bullseye)
 * Ubuntu 22.04
 * Ubuntu 20.04
 
 The following distributions cannot have all Python vulnerabilities fully resolved and should **NOT** be made Internet facing.  Hosting on a home network or behind a firewall should be relatively safe, though.
 * Debian 10
-    * Raspbian 10
+    * Raspberry Pi OS (buster)
     * Astroberry 2.0.4
 * Ubuntu 18.04
 
