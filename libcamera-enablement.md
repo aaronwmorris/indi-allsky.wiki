@@ -10,7 +10,7 @@
 | imx290             | imx290   |        | Untested |
 | imx462             | imx462   | C      | Long exposures broken with AWB disabled ([fix proposed](https://github.com/raspberrypi/libcamera-apps/issues/559)) |
 | Camera Module v3   | imx708   | A      |      |
-| GS Camera Module   | imx296   |        | Untested |
+| GS Camera Module   | imx296   | A      |      |
 
 
 ## Instructions
