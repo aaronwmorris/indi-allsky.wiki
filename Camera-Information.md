@@ -3,8 +3,8 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | Camera     | Vendor     | Resolution  | Dimensions   | Diagonal | Max Analog Gain  | Bits    | Pixels | CFA  |
 | ---------- | ---------- | ----------- | ------------ | -------- | ---------------- | ------- | ------ | ---- |
 | IMX708 (CM3) | RPi      | 4608 x 2592 | 6.45 x 3.63  | 7.40     | 16               |         | 1.4    | BGGR |
-| IMX477     | RPi        | 4056 x 3040 | 6.29 x 4.71  | 7.86     | 16 ?             | 12      | 1.55   | BGGR |
-| IMX378     | Waveshare  | 4056 x 3040 |            |          | 16 ?             | 12      | 1.55   | BGGR |
+| IMX477     | RPi        | 4056 x 3040 | 6.29 x 4.71  | 7.86     | 22               | 12      | 1.55   | BGGR |
+| IMX378     | Waveshare  | 4056 x 3040 |            |          | 22               | 12      | 1.55   | BGGR |
 | IMX462     |            | 1920 x 1080 |            |          |                  |         | 2.9    | RGGB |
 | 64mp Hawkeye |          | 9152 x 6944 |            |          |                  |         | 0.8    | RGGB |
 | IMX519     |            | 4656 x 3496 |            |          |                  |         | 1.22   | RGGB |
