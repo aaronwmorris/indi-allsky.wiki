@@ -1,9 +1,9 @@
 indi-allsky works on a wide variety of cameras across several vendors.  Picking the correct gain values is critical to getting the maximum performance of your camera.
 
-| Camera     | Vendor     | Resolution  | Dimensions | Diagonal | Max Analog Gain  | Bits    | Pixels | CFA  |
-| ---------- | ---------- | ----------- | ---------- | -------- | ---------------- | ------- | ------ | ---- |
-| IMX708 (CM3) | RPi      | 4608 x 2592 | 6.5 x 3.6  | 7.4      | 16               |         | 1.4    | BGGR |
-| IMX477     | RPi        | 4056 x 3040 | 6.3 x 4.6  | 7.9      | 16 ?             | 12      | 1.55   | BGGR |
+| Camera     | Vendor     | Resolution  | Dimensions   | Diagonal | Max Analog Gain  | Bits    | Pixels | CFA  |
+| ---------- | ---------- | ----------- | ------------ | -------- | ---------------- | ------- | ------ | ---- |
+| IMX708 (CM3) | RPi      | 4608 x 2592 | 6.45 x 3.63  | 7.40     | 16               |         | 1.4    | BGGR |
+| IMX477     | RPi        | 4056 x 3040 | 6.29 x 4.71  | 7.86     | 16 ?             | 12      | 1.55   | BGGR |
 | IMX378     | Waveshare  | 4056 x 3040 |            |          | 16 ?             | 12      | 1.55   | BGGR |
 | IMX462     |            | 1920 x 1080 |            |          |                  |         | 2.9    | RGGB |
 | 64mp Hawkeye |          | 9152 x 6944 |            |          |                  |         | 0.8    | RGGB |
