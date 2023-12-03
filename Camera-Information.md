@@ -8,9 +8,9 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | IMX462     |            | 1920 x 1080 | 5.57 x 3.13  | 6.39     |                  |         | 2.9    | RGGB |
 | 64mp Hawkeye |          | 9152 x 6944 | 7.32 x 5.56  | 9.19     |                  |         | 0.8    | RGGB |
 | IMX519     |            | 4656 x 3496 | 5.68 x 4.27  | 7.11     |                  |         | 1.22   | RGGB |
-| ov5647 (CM1) |          | 2592 x 1944 |            |          |                  |         | 1.4    | BGGR |
-| IMX219 (CM2) |          | 3280 x 2464 |            |          |                  |         | 1.12   | BGGR |
-| IMX296 (gs)  | RPi      | 1456 x 1088 |            |          |                  |         | 3.45   | mono |
+| ov5647 (CM1) |          | 2592 x 1944 | 3.63 x 2.72  | 4.54     |                  |         | 1.4    | BGGR |
+| IMX219 (CM2) |          | 3280 x 2464 | 3.67 x 2.76  | 4.59     |                  |         | 1.12   | BGGR |
+| IMX296 (gs)  | RPi      | 1456 x 1088 | 5.02 x 3.75  | 6.27     |                  |         | 3.45   | mono |
 | IMX290     |            | 1920 x 1080 |            |          |                  |         | 2.9    | GRBG |
 | ASI120MC-S | ZWO        | 1280 x 960  |            |          | No info          | 12 (16) | 3.75   | GRBG |
 | ASI290MM   | ZWO        | 1936 x 1096 |            |          | 300              | 12 (16) | 2.9    |      |
