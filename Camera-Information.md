@@ -14,6 +14,7 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | IMX678     |            | 3840 x 2160 |               |          |                  | 12      | 2.0    | RGGB |
 | IMX715     |            | 3864 x 2192 |               |          |                  | 12      | 1.45   |      |
 | IMX662     |            | 1920 x 1080 |               |          |                  |         | 2.9    |      |
+| IMX432     |            | 1608 x 1104 |               |          |                  |         | 9.0    | mono |
 | IMX462     |            | 1920 x 1080 | 5.57 x 3.13   | 6.39     |                  |         | 2.9    | RGGB |
 | IMX290     |            | 1920 x 1080 | 5.57 x 3.13   | 6.39     |                  |         | 2.9    | GRBG |
 | IMX482     |            | 1920 x 1080 |               |          |                  |         | 5.8    | RGGB |
