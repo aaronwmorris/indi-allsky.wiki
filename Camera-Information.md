@@ -10,9 +10,12 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | ov5647 (CM1) |          | 2592 x 1944 | 3.63 x 2.72   | 4.54     |                  |         | 1.4    | BGGR |
 | IMX219 (CM2) |          | 3280 x 2464 | 3.67 x 2.76   | 4.59     |                  |         | 1.12   | BGGR |
 | IMX296 (gs)  | RPi      | 1456 x 1088 | 5.02 x 3.75   | 6.27     |                  |         | 3.45   | mono |
+| IMX178     |            | 3096 x 2080 |               |          |                  | 14      | 2.4    |      |
+| IMX678     |            | 3840 x 2160 |               |          |                  | 12      | 2.0    | RGGB |
 | IMX715     |            | 3864 x 2192 |               |          |                  | 12      | 1.45   |      |
 | IMX462     |            | 1920 x 1080 | 5.57 x 3.13   | 6.39     |                  |         | 2.9    | RGGB |
 | IMX290     |            | 1920 x 1080 | 5.57 x 3.13   | 6.39     |                  |         | 2.9    | GRBG |
+| IMX482     |            | 1920 x 1080 |               |          |                  |         | 5.8    | RGGB |
 | IMX485     |            | 3840 x 2160 |               |          |                  | 12      | 2.9    |      |
 | IMX585     |            | 3840 x 2160 |               |          |                  | 12      | 2.9    |      |
 | ASI120MC-S | ZWO        | 1280 x 960  | 4.80 x 3.60   | 6.00     | No info          | 12      | 3.75   | GRBG |
@@ -21,6 +24,7 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | IMX385     |            | 1936 x 1096 | 7.26 x 4.11   | 8.34     | 300              | 12      | 3.75   | RGGB |
 | IMX183     |            | 5472 x 3648 | 13.13 x 8.76  | 15.78    | 270 ?            | 12      | 2.4    | RGGB |
 | IMX533     |            | 3008 x 3008 |               |          |                  | 14      | 3.76   |      |
+| IMX174     |            | 1936 x 1216 |               |          |                  |         | 5.86   | mono |
 | SV305 (imx290) | Svbony     | 1920 x 1080 |            |          | No info          | 12     | 2.9    | GRBG |
 | QHY5LII    | QHY        | 1280 x 960  |            |          | No info          | 12      | 3.75   |      |
 | Mars C (imx462) | Player One | 1944 x 1096 |            |          | No info          | 12    | 2.9    | RGGB |
