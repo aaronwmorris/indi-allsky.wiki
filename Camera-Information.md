@@ -16,6 +16,7 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | IMX485     |            | 3840 x 2160 |               |          |                  | 12      | 2.9    |      |
 | IMX585     |            | 3840 x 2160 |               |          |                  | 12      | 2.9    |      |
 | ASI120MC-S | ZWO        | 1280 x 960  | 4.80 x 3.60   | 6.00     | No info          | 12      | 3.75   | GRBG |
+| ASI220MM   |            | 1920 x 1080 |               |          |                  | 12      | 4.0    | mono |
 | IMX224     |            | 1304 x 976  |               |          |                  | 12      | 3.75   |      |
 | IMX385     |            | 1936 x 1096 | 7.26 x 4.11   | 8.34     | 300              | 12      | 3.75   | RGGB |
 | IMX183     |            | 5472 x 3648 | 13.13 x 8.76  | 15.78    | 270 ?            | 12      | 2.4    | RGGB |
