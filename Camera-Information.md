@@ -15,10 +15,11 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | IMX290     |            | 1920 x 1080 | 5.57 x 3.13   | 6.39     |                  |         | 2.9    | GRBG |
 | IMX485     |            | 3840 x 2160 |               |          |                  | 12      | 2.9    |      |
 | IMX585     |            | 3840 x 2160 |               |          |                  | 12      | 2.9    |      |
-| ASI120MC-S | ZWO        | 1280 x 960  | 4.80 x 3.60   | 6.00     | No info          | 12 (16) | 3.75   | GRBG |
-| IMX385     |            | 1936 x 1096 | 7.26 x 4.11   | 8.34     | 300              | 12 (16) | 3.75   | RGGB |
-| IMX183     |            | 5472 x 3648 | 13.13 x 8.76  | 15.78    | 270 ?            | 12 (16) | 2.4    | RGGB |
-| SV305 (imx290) | Svbony     | 1920 x 1080 |            |          | No info          | 12 (12) | 2.9    | GRBG |
+| ASI120MC-S | ZWO        | 1280 x 960  | 4.80 x 3.60   | 6.00     | No info          | 12      | 3.75   | GRBG |
+| IMX224     |            | 1304 x 976  |               |          |                  | 12      | 3.75   |      |
+| IMX385     |            | 1936 x 1096 | 7.26 x 4.11   | 8.34     | 300              | 12      | 3.75   | RGGB |
+| IMX183     |            | 5472 x 3648 | 13.13 x 8.76  | 15.78    | 270 ?            | 12      | 2.4    | RGGB |
+| SV305 (imx290) | Svbony     | 1920 x 1080 |            |          | No info          | 12     | 2.9    | GRBG |
 | QHY5LII    | QHY        | 1280 x 960  |            |          | No info          | 12      | 3.75   |      |
-| Mars C (imx462) | Player One | 1944 x 1096 |            |          | No info          | 12 (16) | 2.9    | RGGB |
+| Mars C (imx462) | Player One | 1944 x 1096 |            |          | No info          | 12    | 2.9    | RGGB |
 | T7C        | Daytson    | 1280 x 960  |            |          | No info          | 12      | 3.75   | GRBG |
