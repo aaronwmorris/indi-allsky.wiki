@@ -173,3 +173,13 @@ The docker compose setup sets up a single container per process.
 ### Start only web interface
 
         docker compose up mariadb.indi.allsky gunicorn.indi.allsky webserver.indi.allsky
+
+## Docker maintenance
+Periodically, you may want to clean up artifacts left over by the docker build process.  These commands should not result in any data loss.
+
+* Prune images
+    * `docker image prune`
+* Prune volumes
+    * `docker volume prune`
+* Prune full system
+    * `docker system prune`
