@@ -184,3 +184,4 @@ Periodically, you may want to clean up artifacts left over by the docker build p
     * `docker volume prune`
 * Prune full system
     * `docker system prune`
+    * WARNING:  This will delete the intermediate build layers which may require a full rebuild if you need to trigger a new build.
