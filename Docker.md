@@ -33,6 +33,12 @@ INDIALLSKY_TIMEZONE=America/New_York
 # This folder needs to be shared to the capture, gunicorn, and webserver containers
 INDIALLSKY_IMAGE_FOLDER=/var/www/html/allsky/images
 
+# Set to "true" (without quotes) to take dark frames instead of normal image capture
+INDIALLSKY_DARK_CAPTURE_ENABLE=false
+INDIALLSKY_DARK_CAPTURE_MODE=sigmaclip
+INDIALLSKY_DARK_CAPTURE_BITMAX=16
+INDIALLSKY_DARK_CAPTURE_DAYTIME=--daytime
+
 # Folder for temporary files in capture process.  Uncomment to activate
 #CAPTURE_TMPDIR=/tmp
 
@@ -48,7 +54,7 @@ INDIALLSKY_WEB_EMAIL=foobar@example.com
 INDIALLSKY_MOSQUITTO_USER=username
 INDIALLSKY_MOSQUITTO_PASS=password
 
-# remember to set back to false after first run
+# remember to set back to "false" (without quotes) after first run
 INDIALLSKY_WEB_GENERATE_APIKEY=false
 
 # Only used on the debian build
