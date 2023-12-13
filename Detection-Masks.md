@@ -6,6 +6,9 @@ The detection area for stars and meteors should be unobstructed.  Gaps in tree l
 
 Masks allow you to more specifically crop areas of an image.
 
+## Generating the Mask base image
+indi-allsky generates a new base mask image every time the program is started, once a stable exposure is found.  You can download the base image from the `Tools -> Mask Base` view.
+
 ## Default Region of Interest
 Using the following image as an example.
 ![unmasked_example](https://user-images.githubusercontent.com/17464290/179873935-0d82df86-48a7-4ded-ba15-0eb2709a52b3.jpg)
