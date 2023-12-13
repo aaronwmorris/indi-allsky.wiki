@@ -54,7 +54,8 @@ INDIALLSKY_WEB_EMAIL=foobar@example.com
 INDIALLSKY_MOSQUITTO_USER=username
 INDIALLSKY_MOSQUITTO_PASS=password
 
-# remember to set back to "false" (without quotes) after first run
+# Set to "true" (without quotes) to generate a users API key
+# remember to set back to "false" after first run
 INDIALLSKY_WEB_GENERATE_APIKEY=false
 
 # Only used on the debian build
