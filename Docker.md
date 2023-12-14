@@ -14,7 +14,16 @@ Please ensure you have the latest docker packages installed from the Docker site
     * Mac - Apple Silicon (Mac M1+)
 
 
-### Setup
+## Host setup
+
+### INDI
+In most cases, INDI (core and 3rd-party) will probably have to be installed on the host running the indiserver container.  The indiserver does **not** need to run on the host, but the host needs to create the device nodes and load the firmware so the indiserver container may connect to the devices.  With privileged containers, only the devices that exist when the container is started are created within the container.
+
+### libcamera
+The capture container needs to be `privileged` to permit access to the camera device.  A `udev` related folder needs to be mapped to the container, too.  These settings a commented out in the docker-compose.yml.
+
+
+## Setup
 Use the `setup_env.sh` script to setup your .env environment file and ssl certificates
 
 ```
