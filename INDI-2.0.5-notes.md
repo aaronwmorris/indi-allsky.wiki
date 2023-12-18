@@ -20,3 +20,4 @@ The following settings will correct the issue
 
 This bug affects the following cameras:
 * ASI224MC
+* ASI1600
