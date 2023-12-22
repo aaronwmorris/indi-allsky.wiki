@@ -53,10 +53,12 @@ https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#canon-resolu
 * `flush` - Delete all existing dark frames
 
 ## Overrides
-* `--count` - The number of exposures to stack for each exposure level (default: 10)
-* `--time_delta` - The time delta between each exposure level (default: 5 seconds)
+* `--Count` - The number of exposures to stack for each exposure level (default: 10)
+* `--Time_delta` - The time delta between each exposure level (default: 5 seconds)
 * `--temp_delta` - The temperature delta between each exposure set (default: 5 degrees)
 * `--no-daytime` - Disable generating daytime dark calibration frames
+* `--reverse` - Take images in reverse order
+* `--bitmax` - Maximum bit depth of camera (default: 16)
 
 ## Temperature calibrated darks
 
