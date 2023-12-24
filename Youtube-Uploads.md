@@ -12,7 +12,7 @@
         * Application Type: Web application
         * Set name
         * Add `Authorized redirect URIs` from your Config page
-            * This part is tricky.  The Redirect URI must be a valid TLD like .com / .net / etc.  It cannot be .local.  If you are hosting on your local network, just create a fake `/etc/hosts` entry to a fake .com.  Something like `allsky.com` should work fine.  Navigate to this fake entry to get the proper Redirect URI
+            * This part is tricky.  The Redirect URI must be a valid TLD like .com / .net / etc.  **It cannot be .local.**  If you are hosting on your local network, just create a fake `/etc/hosts` entry to a fake .com.  Something like `allsky.com` should work fine.  Navigate to this fake entry to get the proper Redirect URI
         * Create
         * Download JSON credentials
 * In the Config tab in indi-allsky, add the file location to the client-secrets.json file.
