@@ -12,9 +12,13 @@
         * Application Type: Web application
         * Set name
         * Add `Authorized redirect URIs` from your Config page
-            * This part is tricky.  The Redirect URI must be a valid TLD like .com / .net / etc.  **Your URL cannot end with .local.**  If you are hosting on your local network, just create a fake `/etc/hosts` entry to a fake .com.  Something like `allsky.com` should work fine.  Navigate to this fake entry to get the proper Redirect URI
+            * This part is tricky.  The Redirect URI must be a valid TLD like .com / .net / etc.  **Your URL cannot end with .local.**  If you are hosting on your local network, just create a fake `/etc/hosts` entry to a fake .com.  Something like `allsky.com` should work fine.  Navigate to this fake entry to get the proper Redirect URI.
+            * You only need to use the fake URL during the OAuth2 authorization process.  Once that is complete, you may use your normal URL.
         * Create
         * Download JSON credentials
 * In the Config tab in indi-allsky, add the file location to the client-secrets.json file.
 * Save config
 * Click `Authorize` button to start the OAuth2 process.  You will have to select your Youtube account and sign-in to authorize indi-allsky to upload to your Youtube account.  You may have to approve the Multi-factor requests on your mobile device as well.
+    * At this point, you are more likely to see problems.
+        * If your URL does not end in a real TLD, you will receive a vague error.
+        * If your Redirect URI does not match what was used in the credential setup, you will receive a `redirect_uri` error.
