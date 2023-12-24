@@ -1,6 +1,7 @@
 # Setup
 * Sign up for a Google Cloud Account
     * https://console.cloud.google.com/
+    * This will require a credit card, though there is no cost for uploading videos to Youtube.
 * Navigate to `APIs & Services` -> `Enabled APIs & services`
     * Enable `YouTube Data API v3`
 * Navigate to `APIs & Services` -> `Oauth consent screen`
@@ -22,3 +23,7 @@
     * At this point, you are more likely to see problems.
         * If your URL does not end in a real TLD, you will receive a vague error.
         * If your Redirect URI does not match what was used in the credential setup, you will receive a `redirect_uri` error.
+
+
+## Uploading
+Once you enable uploads, you may click the `Upload to YouTube` button in the video viewer view to upload individual videos.
