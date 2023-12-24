@@ -5,6 +5,7 @@
     * Enable `YouTube Data API v3`
 * Navigate to `APIs & Services` -> `Oauth consent screen`
     * Add your Youtube account to the Test users
+    * You do *NOT* have to set your application to Production status
 * Navigate to `APIs & Services` -> `Credentials`
     * Click `CREATE CREDENTIALS`
         * `OAuth client ID`
