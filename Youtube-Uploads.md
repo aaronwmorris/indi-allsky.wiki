@@ -20,6 +20,7 @@
 * In the Config tab in indi-allsky, add the file location to the client-secrets.json file.
 * Save config
 * Click `Authorize` button to start the OAuth2 process.  You will have to select your Youtube account and sign-in to authorize indi-allsky to upload to your Youtube account.  You may have to approve the Multi-factor requests on your mobile device as well.
+    * Assuming everything is setup correctly, you will see a very scary warning because your Google Cloud Platform application is not approved.  Click `Advanced` and proceed with the approval.
     * At this point, you are more likely to see problems.
         * If your URL does not end in a real TLD, you will receive a vague error.
         * If your Redirect URI does not match what was used in the credential setup, you will receive a `redirect_uri` error.
@@ -27,6 +28,9 @@
 
 ## Uploading
 Once you enable uploads, you may click the `Upload to YouTube` button in the video viewer view to upload individual videos.
+
+Uploads should start within 15-20 seconds of clicking the button.  The amount of time required depends on your Internet connection upload speed.
+
 
 ## Quotas
 Every API call incurs a quota cost (not a monetary cost).  Most accounts start with a quota allocation of 10,000 units.  Uploading a video incurs a 1600 quota point cost.  You should be able to upload 6 videos per day with the default quota.
