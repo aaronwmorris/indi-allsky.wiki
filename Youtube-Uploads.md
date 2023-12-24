@@ -1,0 +1,19 @@
+# Setup
+* Sign up for a Google Cloud Account
+    * https://console.cloud.google.com/
+* Navigate to `APIs & Services` -> `Enabled APIs & services`
+    * Enable `YouTube Data API v3`
+* Navigate to `APIs & Services` -> `Oauth consent screen`
+    * Add your Youtube account to the Test users
+* Navigate to `APIs & Services` -> `Credentials`
+    * Click `CREATE CREDENTIALS`
+        * `OAuth client ID`
+        * Application Type: Web application
+        * Set name
+        * Add `Authorized redirect URIs` from your Config page
+            * This part is tricky.  The Redirect URI must be a valid TLD like .com / .net / etc.  It cannot be .local.  If you are hosting on your local network, just create a fake `/etc/hosts` entry to a fake .com.  Something like `allsky.com` should work fine.  Navigate to this fake entry to get the proper Redirect URI
+        * Create
+        * Download JSON credentials
+* In the Config tab in indi-allsky, add the file location to the client-secrets.json file.
+* Save config
+* Click `Authorize` button to start the OAuth2 process.  You will have to select your Youtube account and sign-in to authorize indi-allsky to upload to your Youtube account.  You may have to approve the Multi-factor requests on your mobile device as well.
