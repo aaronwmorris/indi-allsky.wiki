@@ -27,3 +27,9 @@
 
 ## Uploading
 Once you enable uploads, you may click the `Upload to YouTube` button in the video viewer view to upload individual videos.
+
+## Quotas
+Every API call incurs a quota cost (not a monetary cost).  Most accounts start with a quota allocation of 10,000 units.  Uploading a video incurs a 1600 quota point cost.  You should be able to upload 6 videos per day with the default quota.
+
+* https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits
+* https://developers.google.com/youtube/v3/determine_quota_cost
