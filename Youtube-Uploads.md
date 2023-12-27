@@ -38,3 +38,6 @@ Every API call incurs a quota cost (not a monetary cost).  Most accounts start w
 
 * https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits
 * https://developers.google.com/youtube/v3/determine_quota_cost
+
+## Notes
+The initial implementation allows you to upload individual timelapses (and startrail timelapses) to Youtube.  All videos are not automatically uploaded.  I can add an option to upload all videos to Youtube automatically if there is enough interest.
