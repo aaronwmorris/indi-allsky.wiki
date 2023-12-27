@@ -74,11 +74,12 @@ indi-allsky includes a script for compiling INDI from source.  The script is com
 
 The script requires an Internet connection to download packages and the source from GitHub.
 
-| System             | Time        | Notes |
-| ------------------ | ----------- | ----- |
-| Modern PC          | 15 minutes  |       |
-| Raspberry Pi 4 4GB | 40 minutes  | Requires more time if you do not have a fan/heatsink |
-| Raspberry Pi 3 1GB | 3-4 hours   |       |
+| System             | Time           | Notes |
+| ------------------ | -------------- | ----- |
+| Modern PC          | 10-15 minutes  |       |
+| Raspberry Pi 5     | 10-15 minutes  | Active cooling |
+| Raspberry Pi 4 4GB | 40 minutes     | Requires more time if you do not have a fan/heatsink |
+| Raspberry Pi 3 1GB | 3-4 hours      |       |
 
 If you plan on using a libcamera supported camera module, you only need to compile the core INDI library (without the 3rd party libraries and drivers).  **This can reduce your compile time by 50%**
 
