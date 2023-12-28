@@ -2,6 +2,9 @@
 * Sign up for a Google Cloud Account
     * https://console.cloud.google.com/
     * This will require a credit card, though there is no cost for uploading videos to Youtube.
+* Navigate to `IAM & Admin` -> `Create Project`
+    * Give the project a name
+* Switch to new project in drop down
 * Navigate to `APIs & Services` -> `Enabled APIs & services`
     * Enable `YouTube Data API v3`
 * Navigate to `APIs & Services` -> `Oauth consent screen`
