@@ -14,11 +14,12 @@
 * Navigate to `APIs & Services` -> `Credentials`
     * Click `CREATE CREDENTIALS`
         * `OAuth client ID`
-        * Application Type: Web application
+        * Application Type: `Web application`
         * Set name
         * Add `Authorized redirect URIs` from your Config page
             * This part is tricky.  The Redirect URI must be a valid TLD like .com / .net / etc.  **Your URL cannot end with .local.**  If you are hosting on your local network, just create a fake `/etc/hosts` entry to a fake .com.  Something like `allsky.com` should work fine.  Navigate to this fake entry to get the proper Redirect URI.
             * The /etc/hosts entry should be created on the workstation running the browser based authorization process.
+                * Windows:  `C:\Windows\System32\drivers\etc\hosts`
             * You only need to use the fake URL during the OAuth2 authorization process.  Once that is complete, you may use your normal URL.
         * Create
         * Download JSON credentials
