@@ -5,8 +5,9 @@
 * Navigate to `IAM & Admin` -> `Create Project`
     * Give the project a name
 * Switch to new project in drop down
-* Navigate to `APIs & Services` -> `Enabled APIs & services`
-    * Enable `YouTube Data API v3`
+* Navigate to `APIs & Services` -> `Library`
+    * Find `YouTube Data API v3`
+    * Enable the API
 * Navigate to `APIs & Services` -> `Oauth consent screen`
     * Add your Youtube account to the Test users
     * You do *NOT* need to set your application to Production status
