@@ -25,3 +25,6 @@ This bug affects the following cameras:
 * ASI385
 * ASI1600
 * ?
+
+## Related
+* https://github.com/indilib/indi-3rdparty/issues/867
