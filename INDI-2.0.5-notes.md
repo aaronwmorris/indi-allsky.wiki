@@ -22,7 +22,7 @@ The following settings will correct the issue
 ```
 
 This bug affects the following cameras:
-* ASI224MC
+* ASI224
 * ASI178
 * ASI385
 * ASI1600
