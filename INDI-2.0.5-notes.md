@@ -11,7 +11,8 @@ The following settings will correct the issue
 {
     "PROPERTIES" : {
         "CCD_CONTROLS" : {
-            "GPSStartLine" : 0
+            "GPSStartLine" : 0,
+            "GPSEndLine"   : 0
         }
     },
     "SWITCHES" : {}
