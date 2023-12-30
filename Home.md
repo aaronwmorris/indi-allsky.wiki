@@ -11,6 +11,7 @@ Welcome to the indi-allsky wiki!
 * [Keogram Rotation](Keogram-Rotation)
 * [Detection Masks](Detection-Masks)
 * [Docker](Docker)
+* [YouTube Uploads](Youtube-Uploads)
 
 # Hardware
 * [Lens Information](Lens-Information)
