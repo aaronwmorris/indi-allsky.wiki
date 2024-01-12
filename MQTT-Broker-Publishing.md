@@ -58,6 +58,8 @@ https://play.google.com/store/apps/details?id=net.routix.mqttdash
 ## Home Assistant Auto-Discovery
 Included is a script to publish the auto-discovery topics for Home Assistant.  The script only requires a few seconds to run and only needs to be run once.  Images and other sensors related to your allsky camera will automatically populate on your dashboard.
 
+First, setup the MQTT integration in Home Assistant.  After the integration is enabled, run the script below.
+
 ```
 source virtualenv/indi-allsky/bin/activate
 
