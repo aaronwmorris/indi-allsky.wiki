@@ -194,3 +194,21 @@ Periodically, you may want to clean up artifacts left over by the docker build p
 * Prune full system
     * `docker system prune`
     * WARNING:  This will delete the intermediate build layers which may trigger a full rebuild if you need to update an image (for a code deploy).
+
+## Run commands in container
+You can run some of the command line scripts in the container using the following pattern.  Find the container ID by running `docker ps`
+
+### User management
+```
+docker exec -it 0ca203ff4ad3 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py adduser
+
+docker exec -it 0ca203ff4ad3 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py setadmin
+
+docker exec -it 0ca203ff4ad3 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py genapikey
+```
+
+
+### Home Assistant Auto-Discovery
+```
+docker exec -it 0ca203ff4ad3 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/home_assistant_auto_discovery.py
+```
