@@ -3,6 +3,17 @@ indi-allsky has the built-in capability to publish data from your all sky camera
 
 You can find the settings related to the MQTT service in the configuration form.
 
+## Home Assistant Auto-Discovery
+Included is a script to publish the auto-discovery topics for Home Assistant.  The script only requires a few seconds to run and only needs to be run once.  Images and other sensors related to your allsky camera will automatically populate on your dashboard.
+
+First, setup the MQTT integration in Home Assistant.  After the integration is enabled, run the script below.  **If you run the script before the integration is setup, no entities will be displayed.** Just re-run the script again.
+
+```
+source virtualenv/indi-allsky/bin/activate
+
+./misc/home_assistant_auto_discovery.py
+```
+
 ## Topics
 The default base topic is `indi-allsky/`.  This can be overridden in the config section.
 | Topic                  | Type      | Data |
@@ -55,14 +66,3 @@ You can use a mqtt client such as `MQTT Dash` on Android to subscribe to a local
 https://play.google.com/store/apps/details?id=net.routix.mqttdash
 
 [[https://github.com/aaronwmorris/indi-allsky/blob/master/content/screenshot_mqtt_dash.jpg | width=300px]]
-
-## Home Assistant Auto-Discovery
-Included is a script to publish the auto-discovery topics for Home Assistant.  The script only requires a few seconds to run and only needs to be run once.  Images and other sensors related to your allsky camera will automatically populate on your dashboard.
-
-First, setup the MQTT integration in Home Assistant.  After the integration is enabled, run the script below.  **If you run the script before the integration is setup, no entities will be displayed.** Just re-run the script again.
-
-```
-source virtualenv/indi-allsky/bin/activate
-
-./misc/home_assistant_auto_discovery.py
-```
