@@ -196,7 +196,7 @@ Periodically, you may want to clean up artifacts left over by the docker build p
     * WARNING:  This will delete the intermediate build layers which may trigger a full rebuild if you need to update an image (for a code deploy).
 
 ## Run commands in container
-You can run some of the command line scripts in the container using the following pattern.  Find the container ID by running `docker ps`
+You can run some of the command line scripts in the container using the following pattern.  Find the capture container ID by running `docker ps | grep capture.indi.allsky`
 
 ### User management
 ```
