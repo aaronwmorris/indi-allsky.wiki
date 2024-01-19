@@ -23,6 +23,7 @@ The default base topic is `indi-allsky/`.  This can be overridden in the config 
 | indi-allsky/sidereal_time | str    | Sidereal time |
 | indi-allsky/kpindex       | float  | Global Kp-index |
 | indi-allsky/ovation_max   | int    | Max Aurora Ovation score for location |
+| indi-allsky/smoke_rating  | str    | Smoke Rating |
 | indi-allsky/cpu/user      | float  | User CPU Usage (percent) |
 | indi-allsky/cpu/system    | float  | System CPU Usage |
 | indi-allsky/cpu/nice      | float  | Nice CPU Usage |
