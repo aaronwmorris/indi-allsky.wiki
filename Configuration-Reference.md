@@ -1,3 +1,6 @@
+# Legacy Page
+This page has not been updated in a while and is no longer maintained.  There are many more settings in the config, but the config is fully managed via the web interface.
+
 # General
 
 All configuration is read from the database.  Almost all of the configuration is managed via the web interface.
