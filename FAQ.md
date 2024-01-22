@@ -40,7 +40,7 @@ Most astronomy/planetary cameras are well supported.  (In no specific order)
 
 Canon DSLRs are also supported.
 
-Most of the MIPI/CSI camera modules are supported with libcamera on Raspberry Pi 3+ SBCs only.
+Most of the MIPI/CSI camera modules are supported with libcamera on Raspberry Pi 3/4/5 SBCs only.
 * imx477 (RaspPi HQ Camera)
 * imx378
 * imx708 (Camera Module v3)
