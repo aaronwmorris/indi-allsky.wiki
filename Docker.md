@@ -200,15 +200,15 @@ You can run some of the command line scripts in the container using the followin
 
 ### User management
 ```
-docker exec -it 0ca203ff4ad3 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py adduser
+docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py adduser
 
-docker exec -it 0ca203ff4ad3 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py setadmin
+docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py setadmin
 
-docker exec -it 0ca203ff4ad3 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py genapikey
+docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py genapikey
 ```
 
 
 ### Home Assistant Auto-Discovery
 ```
-docker exec -it 0ca203ff4ad3 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/home_assistant_auto_discovery.py
+docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/home_assistant_auto_discovery.py
 ```
