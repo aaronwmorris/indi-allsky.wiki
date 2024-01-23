@@ -2,7 +2,7 @@
 INDI provides a common interface for configuring astronomy equipment, but each device and vendor has custom options that can be configured via the custom INDI options.
 
 ## Format
-The configuration format is JSON data.  **The final item in any array or dictionary should NOT have a trailing comma**
+The configuration format is JSON data.  The final item in any array or dictionary should **NOT** have a trailing comma.
 
 ## INDI Debugging
 ```json
