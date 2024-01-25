@@ -23,32 +23,32 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 
 | Name           | Type         | Add Date   | Info |
 | -------------- | ------------ | ---------- | ---- |
-| status         |              |            |      |
-| latitude       |              |            |      |
-| longitude      |              |            |      |
-| elevation      |              |            |      |
-| sidereal_time  |              |            |      |
-| mode           |              |            |      |
-| sun_alt        |              |            |      |
-| sun_dir        |              |            |      |
-| moon_alt       |              |            |      |
-| moon_dir       |              |            |      |
-| moon_phase_str |              |            |      |
-| moon_phase_sign|              |            |      |
-| moon_phase     |              |            |      |
-| moon_cycle_percent |          |            |      |
-| smoke_rating   |              |            |      |
-| smoke_rating_status |         |            |      |
-| kpindex        |              |            |      |
-| kpindex_rating |              |            |      |
-| kpindex_trend  |              |            |      |
-| kpindex_status |              |            |      |
-| ovation_max    |              |            |      |
-| ovation_max_status |          |            |      |
-| owner          |              |            |      |
-| location       |              |            |      |
-| lens_name      |              |            |      |
-| alt            |              |            |      |
-| az             |              |            |      |
-| camera_name    |              |            |      |
-| camera_friendly_name |        |            |      |
+| status         | str          |            | Status of indi-allsky |
+| latitude       | float        |            | Latitude |
+| longitude      | float        |            | Longitude |
+| elevation      | int          |            |      |
+| sidereal_time  | str          |            |      |
+| mode           | str          |            |      |
+| sun_alt        | float        |            |      |
+| sun_dir        | str          |            |      |
+| moon_alt       | float        |            |      |
+| moon_dir       | str          |            |      |
+| moon_phase_str | str          |            |      |
+| moon_phase_sign| str          |            |      |
+| moon_phase     | float        |            |      |
+| moon_cycle_percent | float    |            |      |
+| smoke_rating   | str          |            |      |
+| smoke_rating_status | str     |            |      |
+| kpindex        | float        |            |      |
+| kpindex_rating | str          |            |      |
+| kpindex_trend  | str          |            |      |
+| kpindex_status | str          |            |      |
+| ovation_max    | int          |            |      |
+| ovation_max_status | str      |            |      |
+| owner          | str          |            |      |
+| location       | str          |            |      |
+| lens_name      | str          |            |      |
+| alt            | float        |            |      |
+| az             | float        |            |      |
+| camera_name    | str          |            |      |
+| camera_friendly_name | str    |            |      |
