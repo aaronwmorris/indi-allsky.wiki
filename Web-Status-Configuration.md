@@ -18,3 +18,37 @@ Smoke: {smoke_rating:s} {smoke_rating_status}
 Kp-index: {kpindex:0.2f} {kpindex_rating:s} {kpindex_trend:s} {kpindex_status:s}
 Aurora: {ovation_max:d}% {ovation_max_status}
 ```
+
+## Variables
+
+| Name           | Type         | Add Date   | Info |
+| -------------- | ------------ | ---------- | ---- |
+| status         |              |            |      |
+| latitude       |              |            |      |
+| longitude      |              |            |      |
+| elevation      |              |            |      |
+| sidereal_time  |              |            |      |
+| mode           |              |            |      |
+| sun_alt        |              |            |      |
+| sun_dir        |              |            |      |
+| moon_alt       |              |            |      |
+| moon_dir       |              |            |      |
+| moon_phase_str |              |            |      |
+| moon_phase_sign|              |            |      |
+| moon_phase     |              |            |      |
+| moon_cycle_percent |          |            |      |
+| smoke_rating   |              |            |      |
+| smoke_rating_status |         |            |      |
+| kpindex        |              |            |      |
+| kpindex_rating |              |            |      |
+| kpindex_trend  |              |            |      |
+| kpindex_status |              |            |      |
+| ovation_max    |              |            |      |
+| ovation_max_status |          |            |      |
+| owner          |              |            |      |
+| location       |              |            |      |
+| lens_name      |              |            |      |
+| alt            |              |            |      |
+| az             |              |            |      |
+| camera_name    |              |            |      |
+| camera_friendly_name |        |            |      |
