@@ -199,16 +199,19 @@ Periodically, you may want to clean up artifacts left over by the docker build p
 You can run some of the command line scripts in the container using the following pattern.  Find the capture container ID by running `docker ps | grep capture.indi.allsky`
 
 ### User management
-```
+```bash
 docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py adduser
 
 docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py setadmin
+```
 
+#### Generate API key
+```bash
 docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/usertool.py genapikey
 ```
 
 
 ### Home Assistant Auto-Discovery
-```
+```bash
 docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/home_assistant_auto_discovery.py
 ```
