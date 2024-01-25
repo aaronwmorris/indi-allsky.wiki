@@ -36,7 +36,7 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | moon_alt       | float        |            | Moon Altitude |
 | moon_dir       | str          |            | Moon direction (arrow) |
 | moon_phase_str | str          |            | Moon phase string (Waxing/Waning) |
-| moon_phase_sign| str          |            | Moon phase as unicode character (🌕) |
+| moon_glyph     | str          |            | Moon glyph HTML character |
 | moon_phase     | float        |            | Moon phase (percentage) |
 | moon_cycle_percent | float    |            | Current moon cycle percentage |
 | smoke_rating   | str          |            | Smoke rating |
