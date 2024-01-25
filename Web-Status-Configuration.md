@@ -15,7 +15,7 @@ Sidereal: {sidereal_time:s}
 Mode: {mode:s}
 Sun: {sun_alt:0.1f}&deg; {sun_dir:s}
 Moon: {moon_alt:0.1f}&deg; {moon_dir:s}
-Phase: {moon_phase_str:s} <span data-bs-toggle="tooltip" data-bs-placement="right" title="{moon_phase:0.0f}%">{moon_phase_sign:s}</span>
+Phase: {moon_phase_str:s} <span data-bs-toggle="tooltip" data-bs-placement="right" title="{moon_phase:0.0f}%">{moon_glyph:s}</span>
 Smoke: {smoke_rating:s} {smoke_rating_status}
 Kp-index: {kpindex:0.2f} {kpindex_rating:s} {kpindex_trend:s} {kpindex_status:s}
 Aurora: {ovation_max:d}% {ovation_max_status}
