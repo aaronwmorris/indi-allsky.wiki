@@ -4,6 +4,8 @@ The Web Status section can be customized using a template and python string form
 Information regarding python string formats may be found here:
 https://docs.python.org/3/library/string.html#formatspec
 
+Each line of the template is wrapped in `<div></div>` tags and will be rendered as HTML.  HTML tags are allowed in the template.
+
 ## Defaults
 This is the default template
 ```
