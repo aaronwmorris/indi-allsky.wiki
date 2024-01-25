@@ -28,29 +28,29 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | status         | str          |            | Status of indi-allsky |
 | latitude       | float        |            | Latitude |
 | longitude      | float        |            | Longitude |
-| elevation      | int          |            |      |
-| sidereal_time  | str          |            |      |
-| mode           | str          |            |      |
-| sun_alt        | float        |            |      |
-| sun_dir        | str          |            |      |
-| moon_alt       | float        |            |      |
-| moon_dir       | str          |            |      |
-| moon_phase_str | str          |            |      |
-| moon_phase_sign| str          |            |      |
-| moon_phase     | float        |            |      |
-| moon_cycle_percent | float    |            |      |
-| smoke_rating   | str          |            |      |
-| smoke_rating_status | str     |            |      |
-| kpindex        | float        |            |      |
-| kpindex_rating | str          |            |      |
-| kpindex_trend  | str          |            |      |
-| kpindex_status | str          |            |      |
-| ovation_max    | int          |            |      |
-| ovation_max_status | str      |            |      |
-| owner          | str          |            |      |
-| location       | str          |            |      |
-| lens_name      | str          |            |      |
-| alt            | float        |            |      |
-| az             | float        |            |      |
-| camera_name    | str          |            |      |
-| camera_friendly_name | str    |            |      |
+| elevation      | int          |            | Elevation |
+| sidereal_time  | str          |            | Local Sidereal time |
+| mode           | str          |            | Mode (Day/Night) |
+| sun_alt        | float        |            | Sun Altitude |
+| sun_dir        | str          |            | Sun direction (arrow) |
+| moon_alt       | float        |            | Moon Altitude |
+| moon_dir       | str          |            | Moon direction (arrow) |
+| moon_phase_str | str          |            | Moon phase string (Waxing/Waning) |
+| moon_phase_sign| str          |            | Moon phase as unicode character (🌕) |
+| moon_phase     | float        |            | Moon phase (percentage) |
+| moon_cycle_percent | float    |            | Current moon cycle percentage |
+| smoke_rating   | str          |            | Smoke rating |
+| smoke_rating_status | str     |            | Smoke rating data status (will indicate if data is old) |
+| kpindex        | float        |            | K-P Index |
+| kpindex_rating | str          |            | K-P Index text rating (LOW/HIGH) |
+| kpindex_trend  | str          |            | K-P Index trend (arrow) |
+| kpindex_status | str          |            | K-P Index data status (will indicate if data is old) |
+| ovation_max    | int          |            | Aurora Ovation score for current location |
+| ovation_max_status | str      |            | Aurora Ovation data status (will indicate if data is old) |
+| owner          | str          |            | Owner |
+| location       | str          |            | Location name |
+| lens_name      | str          |            | Lens description |
+| alt            | float        |            | Lens Altitude |
+| az             | float        |            | Lens Azimuth |
+| camera_name    | str          |            | Camera INDI name |
+| camera_friendly_name | str    |            | Camera friendly name (configured in DB) |
