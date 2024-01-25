@@ -6,6 +6,7 @@ Welcome to the indi-allsky wiki!
 * [Upgrading indi-allsky](Updating-indi-allsky)
 * [INDI Configuration](INDI-custom-config)
 * [libcamera setup](libcamera-enablement)
+* [Web Status Configuration](Web-Status-Configuration)
 * [Image Labels](Image-Labels)
 * [Dark Calibration Frames](Dark-Calibration-Frames)
 * [Keogram Rotation](Keogram-Rotation)
