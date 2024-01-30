@@ -62,3 +62,31 @@ WantedBy=default.target
 ```
 systemctl --user daemon-reload
 ```
+
+## Restart the indiserver
+```
+systemctl --user restart indiserver
+```
+
+## Validation
+```
+systemctl --user status indiserver
+```
+
+This should show something like the following.  If there are any exceptions, something is wrong.
+```
+● indiserver.service - Indi Server
+     Loaded: loaded (/home/pi/.config/systemd/user/indiserver.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2024-01-30 11:07:54 CST; 31min ago
+   Main PID: 856 (indiserver)
+      Tasks: 11 (limit: 817)
+        CPU: 6.919s
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/indiserver.service
+             ├─856 /usr/local/bin/indiserver -p 7624 indi_simulator_telescope indi_pylibcamera
+             ├─890 indi_simulator_telescope
+             └─891 /home/pi/indi-allsky/virtualenv/indi-allsky/bin/python3 /home/pi/indi-allsky/virtualenv/indi-allsky/bin/indi_pylibcamera
+
+Jan 30 11:07:54 allsky systemd[708]: Started indiserver.service - Indi Server.
+Jan 30 11:07:55 allsky indiserver[856]: 2024-01-30T17:07:55: startup: /usr/local/bin/indiserver -p 7624 indi_simulator_telescope indi_pylibcamera
+Jan 30 11:07:55 allsky indiserver[856]: 2024-01-30T17:07:55: Driver indi_simulator_telescope: HaAxis: TrackRate 1, trackingRateDegSec 15.041067 arcsec
+```
