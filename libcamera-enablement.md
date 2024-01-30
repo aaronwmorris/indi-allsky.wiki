@@ -56,6 +56,13 @@ dtoverlay=imx519
 #gpu_mem=32
 ```
 
+### IMX296 (Global Shutter)
+```
+dtoverlay=imx296
+# imx296 requires minimum 32MB of GPU memory
+#gpu_mem=32
+```
+
 ### 64mp Hawk-eye
 ```
 dtoverlay=arducam-64mp
