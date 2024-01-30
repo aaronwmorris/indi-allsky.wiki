@@ -4,7 +4,7 @@
 sudo apt-get install python3-picamera2 python3-libcamera
 ```
 
-Note:  It is possible to install `picamera2` in the indi-allsky virtualenv, but it is not possible to install the `libcamera` python modules.  The above requirement kind of takes care of the modules needed.
+Note:  It is possible to install `picamera2` in the indi-allsky virtualenv, but it is not possible to install the `libcamera` python modules [in the virtualenv].
 
 
 ## Virtualenv change
