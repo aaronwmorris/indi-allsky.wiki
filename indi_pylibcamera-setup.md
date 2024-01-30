@@ -15,7 +15,7 @@ home = /usr/bin
 include-system-site-packages = true
 version = 3.11.2
 executable = /usr/bin/python3.11
-command = /usr/bin/python3 -m venv /home/aaron/git/indi-allsky/virtualenv/indi-allsky
+command = /usr/bin/python3 -m venv /home/pi/indi-allsky/virtualenv/indi-allsky
 ```
 
 ## Reactivate the virtualenv
