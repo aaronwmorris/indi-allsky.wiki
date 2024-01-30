@@ -32,3 +32,31 @@ source virtualenv/indi-allsky/bin/activate
 
 pip3 install indi-pylibcamera
 ```
+
+## systemd indiserver unit changes
+The indiserver systemd unit must be updated to allow the indi_pylibcamera module to function correctly.  Uncomment the two `Environment` settings and add `indi_pylibcamera`
+
+File: `$HOME/.config/systemd/user/indiserver.service`
+```
+[Unit]
+Description=Indi Server
+After=network.target
+
+[Service]
+#User=%INDISERVER_USER%
+Environment="PATH=/home/pi/indi-allsky/virtualenv/indi-allsky/bin:/usr/local/bin:/usr/bin:/bin"
+Environment="PYTHONPATH=/home/pi/indi-allsky/virtualenv/indi-allsky/lib/python3.11/site-packages:/usr/local/lib/aarch64-linux-gnu/python3.11/site-packages"
+ExecStart=%INDI_DRIVER_PATH%/indiserver -p 7624 indi_simulator_telescope indi_pylibcamera
+ExecStop=/bin/kill -TERM $MAINPID
+RestartSec=5
+PrivateTmp=true
+UMask=0022
+
+[Install]
+WantedBy=default.target
+```
+
+## Reload the systemd config
+```
+systemctl --user daemon-reload
+```
