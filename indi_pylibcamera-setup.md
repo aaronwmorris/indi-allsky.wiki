@@ -36,6 +36,8 @@ pip3 install indi-pylibcamera
 ## systemd indiserver unit changes
 The indiserver systemd unit must be updated to allow the indi_pylibcamera module to function correctly.  Uncomment the two `Environment` settings and add `indi_pylibcamera`
 
+Note:  **Some of the paths are architecture and python version dependent**
+
 File: `$HOME/.config/systemd/user/indiserver.service`
 ```
 [Unit]
