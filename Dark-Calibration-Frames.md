@@ -37,7 +37,7 @@ https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#canon-resolu
     ```
 
 * Darks will be generated in 5 second increments for the configured gain for night, moonmode, and day frames.
-    * 10 exposures at each gain level are used to create the master darks.  The number of frames is configurable with `--count`.
+    * 10 exposures at each gain level are used to create the master darks.  The number of frames is configurable with `--Count`.
 * This operation can take a while depending on your maximum exposure.
     * 15s maximum exposure requires about 20 minutes to generate master darks
     * 30s maximum exposure requires about 45 minutes
