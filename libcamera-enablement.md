@@ -107,6 +107,13 @@ Bin4 mode
 
 ### Alternate tuning file
 July 2023 update.  The location of the tuning files has changed.
+
+#### Raspberry Pi 5
+```
+--tuning-file /usr/share/libcamera/ipa/rpi/pisp/camera.json
+```
+
+#### Raspberry Pi 3-4, Zero
 ```
 --tuning-file /usr/share/libcamera/ipa/rpi/vc4/camera.json
 ```
