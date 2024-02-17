@@ -20,4 +20,4 @@ The key to producing good star trails is excluding images which have too much br
 | Star Trails Timelapse Minimum Frames | 250  | A video will only be generated when this number of frames are available for the timelapse |
 
 ## Mask Threshold ADU and Pixel Threshold
-These settings are used in combination.  When the percentage of `Pixel Threshold` pixels exceed the Mask Threshold ADU, the frame will be excluded from the star trails.
+These settings are used in combination.  When the percentage of `Pixel Threshold` pixels exceed the `Mask Threshold ADU`, the frame will be excluded from the star trails.
