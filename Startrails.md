@@ -7,7 +7,7 @@ indi-allsky also uses some additional measurements to exclude frames with too mu
 
 | Setting                           | Default | Explanation |
 | --------------------------------- | ------- | ----------- |
-| Star Trails Max Sun Altitude      | -15     | Images are excluded when the sun is above this altitude |
+| Star Trails Max Sun Altitude      | -15     | Images are excluded when the sun is above this altitude.  This prevents the bright sky glow from overtaking the trails during dusk and dawn. |
 | Star Trails Exclude Moon Mode     | True    | Exclude images when moon mode is active |
 | Custom Max Moon Altitude          | -91     | Custom moon mode altitude (91 is disabled) |
 | Custom Max Moon Phase             | 101     | Custom moon mode phase (101 is disabled) |
