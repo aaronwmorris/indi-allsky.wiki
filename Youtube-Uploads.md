@@ -48,3 +48,8 @@ Every API call incurs a quota cost (not a monetary cost).  Most accounts start w
 
 ## Notes
 The initial implementation allows you to upload individual timelapses (and startrail timelapses) to Youtube.  All videos are not automatically uploaded.  I can add an option to upload all videos to Youtube automatically if there is enough interest.
+
+## Common problems
+Some users will have their videos marked as `locked as private` preventing the videos from ever being set as Public.  There is no workaround for this.
+
+https://github.com/tokland/youtube-upload/issues/306
