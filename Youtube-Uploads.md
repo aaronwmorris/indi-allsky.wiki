@@ -18,7 +18,8 @@
         * Set name
         * Add `Authorized redirect URIs` from your Config page
             * This part is tricky.  The Redirect URI must use a valid TLD like .com / .net / etc.  **Your URL cannot end with .local.**  If you are hosting on your local network, just create a fake `/etc/hosts` entry to a fake .com.  Something like `fakeallsky.com` should work fine.  Navigate to this fake entry to get the proper Redirect URI.
-            * The Redirect URI needs to be the full URL:  `https://fakeallsky.com/indi-allsky/youtube/oauth2callback`
+            * The Redirect URI needs to be the full URL:
+                * `https://fakeallsky.com/indi-allsky/youtube/oauth2callback`
             * The /etc/hosts entry should be created on the workstation running the browser based authorization process.
                 * Windows:  `C:\Windows\System32\drivers\etc\hosts`
             * You only need to use the fake URL during the OAuth2 authorization process.  Once that is complete, you may use your normal URL.
