@@ -20,7 +20,7 @@ The JSON file should automatically download.  This is the file you place on the 
 * Navigate to `Permissions` for the bucket
 * Set `allUsers` principal to `Storage Object Viewer`
 
-All objects in the bucket are public and you do not need to specify the ACL.
+All objects in the bucket are now public and you do not need to specify the ACL.
 
 
 ## Oracle OCI
