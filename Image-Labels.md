@@ -15,6 +15,7 @@ This is the default template
 # color:100,100,0
 Lat {latitude:0.0f} Long {longitude:0.0f}
 # color:150,150,150
+Tiangong {tiangong_up:s} [{tiangong_next_h:0.1f}h/{tiangong_next_alt:0.0f}°]
 Hubble {hst_up:s} [{hst_next_h:0.1f}h/{hst_next_alt:0.0f}°]
 ISS {iss_up:s} [{iss_next_h:0.1f}h/{iss_next_alt:0.0f}°]
 # xy:-15,-240 (Lower Right) [Use -15,-450 for size 60]
@@ -163,6 +164,11 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | hst_up         | str          | Sept 2023  | Hubble above horizon |
 | hst_next_h     | float        | Sept 2023  | Next Hubble pass in hours |
 | hst_next_alt   | float        | Sept 2023  | Next Hubble max altitude |
+| tiangong_alt        | float   | Feb 2024   | Tiangong altitude |
+| tiangong_up         | str     | Feb 2024   | Tiangong above horizon |
+| tiangong_next_h     | float   | Feb 2024   | Next Tiangong pass in hours |
+| tiangong_next_alt   | float   | Feb 2024   | Next Tiangong max altitude |
+
 
 ## Full example
 ```
