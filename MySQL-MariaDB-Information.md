@@ -20,6 +20,8 @@ GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'localhost' IDENTIFIE
 
 # ssl
 GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'%' IDENTIFIED BY 'password' REQUIRE SSL;
+
+FLUSH PRIVILEGES;
 ```
 
 ## Connection strings
