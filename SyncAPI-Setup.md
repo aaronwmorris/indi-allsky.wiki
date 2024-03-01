@@ -69,6 +69,9 @@ Normally, in a REST service, data is added using a JSON request, however in orde
 | KEOGRAM          | sync/v1/keogram         |      |
 | STARTRAIL        | sync/v1/startrail       |      |
 | STARTRAIL_VIDEO  | sync/v1/startrailvideo  |      |
+| PANORAMA_IMAGE   | sync/v1/panoramaimage   |      |
+| PANORAMA_VIDEO   | sync/v1/panoramavideo   |      |
+| THUMBNAIL        | sync/v1/thumbnail       |      |
 | RAW_IMAGE        | sync/v1/rawimage        | not currently used |
 | FITS_IMAGE       | sync/v1/fitsimage       | not currently used |
 
