@@ -59,3 +59,5 @@ _If you are using a libcamera type camera, the name should be something like `li
 1. Restart web services
 
         systemctl --user start gunicorn-indi-allsky.socket
+
+1. If you need to create users, use this wiki guide:  https://github.com/aaronwmorris/indi-allsky/wiki/Web-Interface-Password
