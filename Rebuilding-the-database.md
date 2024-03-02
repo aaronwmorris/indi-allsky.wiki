@@ -78,3 +78,29 @@ If you need to pull a config file from an old backup, you can use the following 
 
         sqlite3 /tmp/restore_indi-allsky.sqlite "SELECT data FROM config WHERE id=#####;" | json_pp > /tmp/extracted_config.json
         cat /tmp/extracted_config.json
+
+1. The config is available at `/tmp/extracted_config.json`
+
+
+## Restoring an extracted config into the current indi-allsky database
+You may even restore a config into your current database.  WARNING: This will overwrite all of your existing settings.  The current config is still in the database and you have the option to revert the config.
+
+* Restore a config
+
+        source virtualenv/indi-allsky/bin/activate
+        
+        ./config.py load --config /tmp/extracted_config.json --force
+
+
+### Revert a configuration
+If you want to revert to an older configuration in the existing database, follow these steps
+
+1. Identify the config version you wish to restore
+
+        source virtualenv/indi-allsky/bin/activate
+        
+        ./config.py list
+
+1. Revert the config (replace ##### with the id)
+
+        ./config.py --id ##### revert
