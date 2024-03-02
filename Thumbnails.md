@@ -17,3 +17,5 @@ source virtualenv/indi-allsky/bin/activate
 
 ./misc/create_thumbnails.py
 ```
+
+NOTE: If you use the SyncAPI, the script will have to be run on the remote system, as well.
