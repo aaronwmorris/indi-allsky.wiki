@@ -4,7 +4,7 @@ Thumbnails are now supported for the following object types:
 
 * Timelapse Images
 * Keograms
-* Startrails
+* Startrails Images
 
 Thumbnails are generated in realtime when the asset is created.
 
