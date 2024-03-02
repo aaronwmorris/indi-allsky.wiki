@@ -61,3 +61,20 @@ _If you are using a libcamera type camera, the name should be something like `li
         systemctl --user start gunicorn-indi-allsky.socket
 
 1. If you need to create users, use this wiki guide:  https://github.com/aaronwmorris/indi-allsky/wiki/Web-Interface-Password
+
+## Extracting an old configuration from a backup
+If you need to pull a config file from an old backup, you can use the following steps.
+
+1. Find the backup you want to restore in `/var/lib/indi-allsky/backup/`
+1. Restore the database to a temporary file
+
+        gunzip -c backup_00000000_0000000.sql.gz | sqlite3 /tmp/restore_indi-allsky.sqlite
+
+1. Identify a version (by id) you wish to extract
+
+        sqlite3 /tmp/restore_indi-allsky.sqlite -header -table "SELECT id,level,note FROM config ORDER BY createDate DESC;"
+
+1. Extract the config (replace ##### with id number)
+
+        sqlite3 /tmp/restore_indi-allsky.sqlite "SELECT data FROM config WHERE id=#####;" | json_pp > /tmp/extracted_config.json
+        cat /tmp/extracted_config.json
