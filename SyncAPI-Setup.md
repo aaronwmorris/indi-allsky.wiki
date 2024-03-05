@@ -50,6 +50,15 @@ Save and restart
 ### Enable multiple upload workers (optional)
 You may also enable multiple upload workers so that a single transfer does not halt all upload activities.  More workers requires more memory to support the additional processes.  2GB of memory is recommended for additional workers.
 
+
+## Timestamps and Timezones
+Dates in the indi-allsky database are set to the local time of the local server running capture and are **NOT** UTC and **NOT** timezone aware.  
+
+As of March 2023, for SyncAPI, the timestamps of assets are remapped to the local time of the remote server.  Meaning if a video has a createDate timestamp of 3:05am Pacific Standard Time [PST] and the remote server is set to Eastern Standard Time [EST], the file on the remote server will be 3:05am.
+
+All time calculations for the web interface are offset based on the camera timezone.  If it is currently 6:00am EST, "now" for a camera in located in PST will be 3:00am.
+
+
 # API Overview
 
 The SyncAPI is roughly idiomatic with a standard REST API, however there are some deviations.
