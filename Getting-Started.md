@@ -44,7 +44,6 @@ If you run into problems with missing commands here, you may need to install add
 
 5. Start the software
 ```
-systemctl --user start indiserver
 systemctl --user start indi-allsky
 ```
 _Make sure your camera is plugged in before starting the services_
