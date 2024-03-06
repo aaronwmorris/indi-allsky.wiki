@@ -81,8 +81,8 @@ The script requires an Internet connection to download packages and the source f
 
 | System             | Time           | Notes |
 | ------------------ | -------------- | ----- |
-| Modern PC          | 10-15 minutes  |       |
-| Raspberry Pi 5     | 10-15 minutes  | Active cooling |
+| Modern PC          | 10-20 minutes  |       |
+| Raspberry Pi 5     | 10-20 minutes  | Active cooling |
 | Raspberry Pi 4 4GB | 40 minutes     | Requires more time if you do not have a fan/heatsink |
 | Raspberry Pi 3 1GB | 3-4 hours      |       |
 
