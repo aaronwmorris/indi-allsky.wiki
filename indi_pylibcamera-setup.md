@@ -97,3 +97,20 @@ Jan 30 11:07:54 allsky systemd[708]: Started indiserver.service - Indi Server.
 Jan 30 11:07:55 allsky indiserver[856]: 2024-01-30T17:07:55: startup: /usr/local/bin/indiserver -p 7624 indi_simulator_telescope indi_pylibcamera
 Jan 30 11:07:55 allsky indiserver[856]: 2024-01-30T17:07:55: Driver indi_simulator_telescope: HaAxis: TrackRate 1, trackingRateDegSec 15.041067 arcsec
 ```
+
+## INDI config
+Enable AWB
+```json
+{
+    "SWITCHES": {
+        "CAMCTRL_AWBENABLE": {
+            "on": [
+                "INDI_ENABLED"
+            ],
+            "off": []
+        }
+    },
+    "PROPERTIES": {},
+    "TEXT": {}
+}
+```
