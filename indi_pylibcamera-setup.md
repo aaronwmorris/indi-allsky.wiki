@@ -5,6 +5,9 @@
 #### Bullseye note
 It may be possible to install on Raspberry Pi OS 11 (bullseye), but libcamera is an older version.
 
+## Memory
+indi_pylibcamera is writtin in Python, therefore, it has higher memory requirements versus other camera drivers.  It is recommended to have at least 2GB of RAM.
+
 ## Install system packages
 
 ```
