@@ -1,4 +1,4 @@
-## OS
+## OS Distribution
 
 * Recommend `Raspberry Pi OS 12 64-bit (bookworm)` minimum
 
@@ -8,7 +8,9 @@ It may be possible to install on Raspberry Pi OS 11 (bullseye), but libcamera is
 ## Install system packages
 
 ```
-sudo apt-get install python3-picamera2 python3-libcamera
+sudo apt-get install \
+    python3-picamera2 \
+    python3-libcamera
 ```
 
 Note:  It is possible to install `picamera2` in the indi-allsky virtualenv, but it is not possible to install the `libcamera` python modules [in the virtualenv].
