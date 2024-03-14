@@ -2,7 +2,7 @@
 
 * Recommend `Raspberry Pi OS 12 64-bit (bookworm)` minimum
 
-### Bullseye
+#### Bullseye note
 It may be possible to install on Raspberry Pi OS 11 (bullseye), but libcamera is an older version.
 
 ## Install system packages
