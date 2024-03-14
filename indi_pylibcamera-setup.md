@@ -1,3 +1,7 @@
+## OS
+
+Recommend Raspberry Pi OS 12 64-bit (bookworm) minimum
+
 ## Install system packages
 
 ```
