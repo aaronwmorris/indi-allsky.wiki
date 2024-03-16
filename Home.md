@@ -4,6 +4,7 @@ Welcome to the indi-allsky wiki!
 * [Getting Started](Getting-Started)
 * [Frequently Asked Questions](FAQ)
 * [Upgrading indi-allsky](Updating-indi-allsky)
+* [Password Management](Web-Interface-Password)
 * [INDI Configuration](INDI-custom-config)
 * [libcamera setup](libcamera-enablement)
 * [Web Status Configuration](Web-Status-Configuration)
