@@ -104,7 +104,9 @@ Jan 30 11:07:55 allsky indiserver[856]: 2024-01-30T17:07:55: Driver indi_simulat
 ```
 
 ## INDI config
-Enable AWB
+These are not recommendations, just examples.
+
+### Enable AWB
 ```json
 {
     "SWITCHES": {
