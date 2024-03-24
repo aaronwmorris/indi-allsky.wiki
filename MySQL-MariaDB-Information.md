@@ -28,7 +28,7 @@ FLUSH PRIVILEGES;
 
 File:  `/etc/indi-allsky/flask.json`
 
-### mysqlconnector
+### mysqlconnector (recommended)
 ```
 # socket
 "SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:password@/indi_allsky?charset=utf8mb4&collation=utf8mb4_unicode_ci&unix_socket=/var/run/mysqld/mysqld.sock",
