@@ -73,6 +73,9 @@ innodb_flush_log_at_trx_commit = 0
 
         rm -f /var/lib/indi-allsky/migrations/versions/*.py
         
+        # indi-allsky git folder
+        source virtualenv/indi-allsky/bin/activate
+
         flask db revision --autogenerate
         flask db upgrade head
         
