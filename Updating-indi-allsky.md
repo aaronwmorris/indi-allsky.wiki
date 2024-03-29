@@ -4,14 +4,14 @@
 
         cd indi-allsky
 
-1. Pull the latest changes via git
-
-        git pull origin main
-
 1. Stop indi-allsky & gunicorn
 
         systemctl --user stop indi-allsky
         systemctl --user stop gunicorn-indi-allsky
+
+1. Pull the latest changes via git
+
+        git pull origin main
 
 1. Re-run setup.sh to configure system.  _This step is not always required, the indi-allsky service will usually indicate when it is necessary._
 
@@ -25,6 +25,36 @@
 
         systemctl --user start indi-allsky
 
+
+## Manual upgrade
+Note:  This does not upgrade Python modules.  If you have problems with modules, recommend using the setup.sh script.
+
+1. Navigate to the current git clone
+
+        cd indi-allsky
+
+1. Stop indi-allsky & gunicorn
+
+        systemctl --user stop indi-allsky
+        systemctl --user stop gunicorn-indi-allsky
+
+1. Pull the latest changes via git
+
+        git pull origin main
+
+1. Upgrade the database schema
+
+        flask db revision --autogenerate
+        flask db upgrade head
+
+1. Increment the config version level
+
+        ./config.py edit
+        (save the config with no changes)
+
+1. Restart indi-allsky
+
+        systemctl --user start indi-allsky
 
 ## Web-only upgrade
 1. Navigate to the current git clone
