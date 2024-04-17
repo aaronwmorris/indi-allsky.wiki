@@ -30,7 +30,10 @@ SELECT
   strftime('%s', i.createDate) - LAG(strftime('%s', i.createDate))
     OVER (ORDER BY i.createDate) AS date_diff
 FROM image i
+JOIN camera c
+  ON i.camera_id = c.id
 WHERE
+  c.id = 1 AND
   i.createDate > datetime(datetime('now'), '-24 HOUR')
 ORDER BY
   i.createDate DESC;
@@ -45,7 +48,10 @@ SELECT
   CAST(i.sqm AS int),
   CAST((i.sqm - LAG(i.sqm) OVER (ORDER BY i.createDate)) AS int)
 FROM image i
+JOIN camera c
+  ON i.camera_id = c.id
 WHERE
+  c.id = 1 AND
   i.createDate > datetime(datetime('now'), '-1 HOUR')
 ORDER BY
   i.createDate DESC;
