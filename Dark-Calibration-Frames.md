@@ -67,3 +67,13 @@ Using the `tempaverage` or `tempsigmaclip` options will generate a series of mas
 I would recommend a 3-6 foot USB cable so the camera can be placed in a freezer or refrigerator appliance while the computer can be kept room temperature.  As soon as the camera is placed in the freezer, start the darks.py program with the `tempsigmaclip` option.  A series of master darks will be generated at the initial temperature.  The program will then wait for the camera to decrease 5c degrees from the initial temperature and take a new series.  This will happen until the camera reaches equilibrium with the freezer.  When the minimum temperature is reached, the program will have to be manually cancelled with `control-c`.
 
 If the camera's temperature drops too fast, consider wrapping the camera in a single layer plastic freezer bag to slow down the rate of cooling.  Flush the darks and re-warm the camera to room temperature before restarting the process.
+
+## Removing dark frames
+
+You may delete all of the existing dark frames by running the `flush` command
+
+```
+source virtualenv/indi-allsky/bin/activate
+
+./darks.py flush
+```
