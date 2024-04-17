@@ -19,6 +19,29 @@ sqlite> UPDATE camera SET hidden=1 WHERE id=1;
 ```
 
 ## Queries
+* Example of chart data
+   * Averaging stars by 5 entries
+   * Showing SQM deltas from previous entry
+```sql
+SELECT
+    i.exposure,
+    i.temp,
+    i.adu,
+    i.sqm,
+    i.stars,
+    i.detections,
+    i.sqm,
+    avg(i.stars) OVER (ORDER BY i.createDate ROWS BETWEEN 5 PRECEDING AND CURRENT ROW) AS stars_rolling,
+    i.sqm - lag(i.sqm) OVER (ORDER BY i.createDate) AS sqm_diff
+FROM image i
+JOIN camera c
+    ON c.id = i.camera_id
+WHERE
+    c.id = 1 AND
+    i.createDate > datetime(datetime('now'), '-15 MINUTE')
+ORDER BY
+    i.createDate DESC;
+```
 
 * Show number of seconds between each image and the last image for the last 24 hours.
 
