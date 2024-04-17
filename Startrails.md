@@ -13,6 +13,7 @@ The key to producing good star trails is excluding images which have too much br
 | Star Trails Exclude Moon Mode     | True    | Exclude images when moon mode is active |
 | Custom Max Moon Altitude          | -91     | Custom moon mode altitude (91 is disabled) |
 | Custom Max Moon Phase             | 101     | Custom moon mode phase (101 is disabled) |
+| Star Trails Min Stars             | 0       | The minimum number of stars need to include the image |
 | Star Trails Max ADU               | 65      | Images with an average ADU above this value are excluded.  This value should be less than the the night time target ADU for the exposure scaling algorithm |
 | Star Trails Mask Threshold ADU    | 190     | When the average ADU is below the Max ADU, but the percentage of pixels is above this ADU, the image is excluded |
 | Star Trails Pixel Threshold       | 1.0     | Percentage of pixels used for the Mask Threshold |
