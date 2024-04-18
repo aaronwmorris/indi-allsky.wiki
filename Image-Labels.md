@@ -47,7 +47,7 @@ Exposure {exposure:0.6f}
 # color:150,50,0
 Gain {gain:d}
 # color:50,50,150
-Temp {temp:0.1f}{temp_unit:s}
+Temp {temp:0.1f}°{temp_unit:s}
 # color:150,0,150
 Stretch {stretch:s}
 Stacking {stack_method:s}
