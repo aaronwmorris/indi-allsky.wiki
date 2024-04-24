@@ -91,6 +91,7 @@ If you plan on using a libcamera supported camera module, you only need to compi
 
     BUILD_INDI_CORE=true BUILD_INDI_3RDPARTY=false ./misc/build_indi.sh
 
+**WARNING**: If you do this, the 3rd party indiserver drivers for ZWO, Player One, Touptek, etc will **NOT** be built. 
 
 ## Services
 The indi-allsky system consists of three services:
