@@ -40,6 +40,14 @@ dtoverlay=imx378
 #gpu_mem=32
 ```
 
+### IMX708
+Add to `/boot/config.txt`
+```
+dtoverlay=imx708
+# imx708 requires minimum 32MB of GPU memory
+#gpu_mem=32
+```
+
 ### IMX462
 Add to `/boot/config.txt`
 ```
