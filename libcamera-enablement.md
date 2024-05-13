@@ -6,7 +6,8 @@
 | HQ Camera          | imx477   | A      |
 | imx378             | imx378   | A      | Virtually identical to imx477 |
 | imx519             | imx519   | A      |      |
-| Hawkeye 64MP       | ?        | A      | Processing RAW/DNG bin1 data is slow on SBCs.  RAW frames are 122MB. |
+| HawkEye 64MP       | imx682   | A      | Processing RAW/DNG bin1 data is slow on SBCs.  RAW frames are 122MB. |
+| OwlSight 64MP      | ov64a40  | ?      |      |
 | imx290             | imx290   |        | Untested |
 | imx462             | imx462   | A      | **Fixed in Raspberry Pi OS 12 bookworm** Long exposures broken with AWB disabled ([fix proposed](https://github.com/raspberrypi/libcamera-apps/issues/559)) |
 | Camera Module v3   | imx708   | A      |      |
@@ -19,6 +20,7 @@ Please read the instructions on the Waveshare site
 * IMX378 - https://www.waveshare.com/wiki/IMX378-190_12.3MP_Camera
 * IMX519 - https://www.waveshare.com/wiki/IMX519-78_16MP_AF_Camera
 * 64mp HawkEye - https://www.arducam.com/64mp-ultra-high-res-camera-raspberry-pi/
+* 64mp OwlSight - https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/64MP-OV64A40/
 * IMX462 - https://www.waveshare.com/wiki/IMX462_2MP_Starlight_Camera
 
 ## Manual instructions
@@ -71,9 +73,24 @@ dtoverlay=imx296
 #gpu_mem=32
 ```
 
-### 64mp Hawk-eye
+### 64mp HawkEye
 ```
 dtoverlay=arducam-64mp
+gpu_mem=128
+```
+
+### 64mp OwlSight
+Low Speed
+```
+dtoverlay=ov64a40,link-frequency=360000000
+camera_auto_detect=0
+gpu_mem=128
+```
+
+High Speed
+```
+dtoverlay=ov64a40,link-frequency=456000000
+camera_auto_detect=0
 gpu_mem=128
 ```
 
