@@ -1,4 +1,16 @@
-## Raspberry Pi 5
+# Overview
+The dew heater support in indi-allsky is intended to use the GPIO or PWM pins from a SBC such as a Raspberry PI to drive either a MOSFET or relay to manage the dew heater state.
+
+## Dew Heater - Standard
+This type of dew heater only supports two modes:  ON and OFF.  Any duty cycle applied to this dew heater will set it to FULL power.  This type may use either a relay or MOSFET driver.
+
+## Dew Heater - PWM
+The PWM dew heater may be set to different power levels by utilizing the hardware PWM support from the SBC pins.  This type requires the use of a MOSFET driver.  A relay will not work.
+
+## WARNING
+**The pins from a SBC cannot be used to directly drive a dew heater.  Trying to do so WILL damage your system.**
+
+### Raspberry Pi 5
 PWM support is not quite working yet.
 
 ```
@@ -10,7 +22,7 @@ pip install rpi.lgpio
 ```
 
 ### System virtualenv
-If your virtualenv uses system python modules, it may be necessary to remove system python packages.  This is not normally required.
+If your virtualenv uses system python modules (like with indi_pylibcamera), it may be necessary to remove certain system python packages.  This is not normally required.
 
 ```
 sudo apt-get remove python3-rpi.gpio python3-lgpio python3-gpiozero python3-pigpio
