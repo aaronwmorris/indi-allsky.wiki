@@ -13,6 +13,9 @@ Use `i2cdetect -y 1` to inspect the I2C bus to find the correct address for your
 sudo apt-get install i2c-tools
 ```
 
+## SPI Interface
+The SPI interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
+
 ## DHT11/21/22
 This sensor only requires a single pin and in some cases a pull up resistor.
 
