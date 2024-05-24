@@ -13,7 +13,7 @@ Returns 2 values: `temperature` and `humidity`
 ## BME280
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
-Returns 3 values: `temperature`, `humidity`, and `pressure`
+Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
 
 ### BME280 Variations
 Some versions of the BME280 do not support humidity measurements.  I have read references this affects chip ID `0x58`.
