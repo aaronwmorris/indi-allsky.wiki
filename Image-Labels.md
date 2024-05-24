@@ -169,6 +169,39 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | tiangong_next_h     | float   | Feb 2024   | Next Tiangong pass in hours |
 | tiangong_next_alt   | float   | Feb 2024   | Next Tiangong max altitude |
 
+## System Temperature Sensors
+| Name           | Type         | Add Date   | Info |
+| -------------- | ------------ | ---------- | ---- |
+| sensor_temp_0  | float        | May 2024   | Camera Temperature |
+| sensor_temp_1  | float        | May 2024   | Reserved |
+| sensor_temp_2  | float        | May 2024   | Reserved |
+| sensor_temp_3  | float        | May 2024   | Reserved |
+| sensor_temp_4  | float        | May 2024   | Reserved |
+| sensor_temp_5  | float        | May 2024   | Reserved |
+| sensor_temp_6  | float        | May 2024   | Reserved |
+| sensor_temp_7  | float        | May 2024   | Reserved |
+| sensor_temp_8  | float        | May 2024   | Reserved |
+| sensor_temp_9  | float        | May 2024   | Reserved |
+| sensor_temp_10<br>...<br>sensor_temp_29  | float        | May 2024   | System temperatures as reported by psutil |
+
+## User Sensors
+| Name           | Type         | Add Date   | Info |
+| -------------- | ------------ | ---------- | ---- |
+| sensor_user_0  | float        | May 2024   | Camera Temperature |
+| sensor_user_1  | float        | May 2024   | Dew Heater Duty Cycle |
+| dew_heater_status | str       | May 2024   | Dew Heater Status
+| sensor_user_2  | float        | May 2024   | Dew Point |
+| sensor_user_3  | float        | May 2024   | Frost Point |
+| sensor_user_4  | float        | May 2024   | Reserved |
+| sensor_user_5  | float        | May 2024   | Reserved |
+| sensor_user_6  | float        | May 2024   | Reserved |
+| sensor_user_7  | float        | May 2024   | Reserved |
+| sensor_user_8  | float        | May 2024   | Reserved |
+| sensor_user_9  | float        | May 2024   | Reserved |
+| sensor_user_10<br>...<br>sensor_user_29  | float        | May 2024   | Temperature, Humidity, etc data |
+
+
+
 
 ## Full example
 ```
