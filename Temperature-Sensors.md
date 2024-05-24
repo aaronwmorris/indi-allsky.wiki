@@ -9,3 +9,17 @@ Data is shared between the indi-allsky processes using a [multiprocessing Array]
 This sensor only requires a single pin and in some cases a pull up resistor.
 
 Supports `temperature` and `humidity`
+
+## BME280
+The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
+
+Supports `temperature`, `humidity`, and `pressure`
+
+### BME280 Variations
+Some versions of the BME280 do not support humidity measurements.  I have read references this affects chip ID `0x58`.
+
+If you receive the following Exception, you need to edit `virtualenv/indi-allsky/lib/python3.##/site-packages/adafruit_bme280/basic.py` and set `_BME280_CHIPID` to `0x58`
+
+```
+RuntimeError: Failed to find BME280! Chip ID 0x58
+```
