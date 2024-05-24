@@ -33,6 +33,6 @@ RuntimeError: Failed to find BME280! Chip ID 0x58
 ```
 
 ## BME680
-The BME680 can be used in either i2c or SPI modes.
+The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
