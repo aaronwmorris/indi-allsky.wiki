@@ -32,13 +32,13 @@ The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x
 Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
 
 ### BME280 Variations
-Some versions of the BME280 do not support humidity measurements.  I have read references this affects chip ID `0x58`.
-
-If you receive the following Exception, you need to edit `virtualenv/indi-allsky/lib/python3.##/site-packages/adafruit_bme280/basic.py` and set `_BME280_CHIPID` to `0x58`
+Some versions of the BME280 do not support humidity measurements.  There are references online that say this affects chip ID `0x58`.
 
 ```
 RuntimeError: Failed to find BME280! Chip ID 0x58
 ```
+
+If you receive this Exception, you need to edit `virtualenv/indi-allsky/lib/python3.##/site-packages/adafruit_bme280/basic.py` and set `_BME280_CHIPID` to `0x58`
 
 ## BME680
 The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
