@@ -21,6 +21,11 @@ This sensor only requires a single pin and in some cases a pull up resistor.
 
 Returns 2 values: `temperature` and `humidity`
 
+## BMP180
+The BMP180 has an i2c interface.  Common I2C addresses are `0x77` and `0x76`.
+
+Returns 2 values: `temperature` and `pressure` (hPa)
+
 ## BME280
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
