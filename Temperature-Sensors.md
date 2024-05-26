@@ -26,10 +26,27 @@ The BMP180 has an i2c interface.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 2 values: `temperature` and `pressure` (hPa)
 
+| Pin | I2C     | Note |
+| --- | ------- | ---- |
+| VCC | Power   | 5v on 5 pin sensors, 3.3v on 4 pin modules |
+| GND | Ground  |      |
+| SLC | I2C SLC | Raspi pin 2 |
+| SDA | I2C SDA | Raspi pin 3 |
+| 3.3 |         | Not available on 4 pin modules
+
 ## BME280
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
+
+| Pin | I2C     | SPI  | Note |
+| --- | ------- | ---- | ---- |
+| VCC | Power   |      | 5v on 5 pin sensors, 3.3v on 4 pin modules |
+| GND | Ground  |      |      |
+| SLC | I2C SLC |      | I2C - Raspi pin 2 |
+| SDA | I2C SDA |      | I2C - Raspi pin 3 |
+| CSB | NC      | CS   |      |
+| SDO | NC      |      |      |
 
 ### BME280 Variations
 Some versions of the BME280 do not support humidity measurements.  There are references online that say this affects chip ID `0x58`.
