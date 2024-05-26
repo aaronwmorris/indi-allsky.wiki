@@ -1,6 +1,12 @@
 # Overview
 The dew heater support in indi-allsky is intended to use the GPIO or PWM pins from a SBC such as a Raspberry PI to drive either a MOSFET or relay to manage the dew heater state.
 
+The default functionality is to activate the dew heater at night and deactivate during the day, although it is possible to enable day time operation.
+
+It is also possible to operate the dew heater using temperature thresholds if you have an appropriate temperature sensor.  The default target temperature is the dew point, which will be available if you have a sensor that detects both temperature and relative humidity [RH].  If you do not, you may set a manual temperature threshold.
+
+Note:  The manual threshold does not need to be a temperature.  You may select any of the user data slots, which could be a RH value.
+
 ## Dew Heater - Standard
 This type of dew heater only supports two modes:  ON and OFF.  Any duty cycle applied to this dew heater will set it to FULL power.  This type may use either a relay or MOSFET driver.
 
