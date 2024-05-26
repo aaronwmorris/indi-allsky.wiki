@@ -52,7 +52,7 @@ Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
 | SDO |         |      | Raspi pin |
 
 ### BME280 Variations
-Some versions of the BME280 do not support humidity measurements.  There are references online that say this affects chip ID `0x58`.
+Some versions of the BME280 do not support humidity measurements.  There are references online that say this affects chip ID `0x58`.  **Without the humidity measurement, dew point calculations will not be available.**
 
 ```
 RuntimeError: Failed to find BME280! Chip ID 0x58
