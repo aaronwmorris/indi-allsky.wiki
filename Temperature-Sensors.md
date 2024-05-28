@@ -67,3 +67,8 @@ Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
 
 ### BME680 notes
 * The initial humidity measurement may always be 100%.  Subsequent measurements should be correct.
+
+## Si7021
+The Si7021 has an i2c interface.  Common I2C address is `0x40`.
+
+Returns 2 values: `temperature` and `humidity`
