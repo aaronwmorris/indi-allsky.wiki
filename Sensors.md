@@ -65,6 +65,15 @@ The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x
 
 Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
 
+| Pin | I2C     | SPI  | Note |
+| --- | ------- | ---- | ---- |
+| VCC |         |      | Usually 3.3v |
+| GND |         |      |      |
+| SLC | I2C SLC | SCLK | I2C - Raspi pin 2<br>SPI - Raspi pin 23 |
+| SDA | I2C SDA | MISO | I2C - Raspi pin 3<br>SPI - Raspi pin 19 (MOSI) |
+| SDO |         | MOSI | SPI - Raspi pin 21 (MISO) |
+| CSB |         | CS   | SPI - Any GPIO pin |
+
 ### BME680 notes
 * The initial humidity measurement may always be 100%.  Subsequent measurements should be correct.
 
