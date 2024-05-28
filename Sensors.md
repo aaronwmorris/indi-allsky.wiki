@@ -79,7 +79,7 @@ The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 Returns 2 values: `temperature` and `humidity`
 
 ## MLX90614 Sky Temperature
-This MLX90614 has an i2c interface.
+This MLX90614 has an i2c interface.  Default i2c address is `0x5a`
 
 Returns 2 values: `temperature` and `sky temperature`
   
