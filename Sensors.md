@@ -29,27 +29,27 @@ The BMP180 has an i2c interface.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 2 values: `temperature` and `pressure` (hPa)
 
-| Pin | I2C     | Note |
-| --- | ------- | ---- |
-| VCC |         | 5v on 5 pin sensors, 3.3v on 4 pin modules |
-| GND |         |      |
-| SLC | I2C SLC | Raspi pin 2 |
-| SDA | I2C SDA | Raspi pin 3 |
-| 3.3 |         | Not available on 4 pin modules |
+| Pin | I2C  | Note |
+| --- | ---- | ---- |
+| VCC |      | 5v on 5 pin sensors, 3.3v on 4 pin modules |
+| GND |      |      |
+| SLC | SLC  | Raspi pin 2 |
+| SDA | SDA  | Raspi pin 3 |
+| 3.3 |      | Not available on 4 pin modules |
 
 ## BME280
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
 
-| Pin | I2C     | SPI  | Note |
-| --- | ------- | ---- | ---- |
-| VCC |         |      | Usually 3.3v |
-| GND |         |      |      |
-| SLC | I2C SLC | SCLK | I2C - Raspi pin 2<br>SPI - Raspi pin 23 |
-| SDA | I2C SDA | MISO | I2C - Raspi pin 3<br>SPI - Raspi pin 19 (MOSI) |
-| CSB |         | CS   | SPI - Any GPIO pin |
-| SDO |         | MOSI | SPI - Raspi pin 21 (MISO) |
+| Pin | I2C  | SPI  | Note |
+| --- | ---- | ---- | ---- |
+| VCC |      |      | Usually 3.3v |
+| GND |      |      |      |
+| SLC | SLC  | SCLK | I2C - Raspi pin 2<br>SPI - Raspi pin 23 (SCLK) |
+| SDA | SDA  | MISO | I2C - Raspi pin 3<br>SPI - Raspi pin 19 (MOSI) |
+| CSB |      | CS   | SPI - Any GPIO pin |
+| SDO |      | MOSI | SPI - Raspi pin 21 (MISO) |
 
 ### BME280 Variations
 Some versions of the BME280 do not support humidity measurements.  There are references online that say this affects chip ID `0x58`.  **Without the humidity measurement, dew point calculations will not be available.**
@@ -65,14 +65,14 @@ The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x
 
 Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
 
-| Pin | I2C     | SPI  | Note |
-| --- | ------- | ---- | ---- |
-| VCC |         |      | Usually 3.3v |
-| GND |         |      |      |
-| SLC | I2C SLC | SCLK | I2C - Raspi pin 2<br>SPI - Raspi pin 23 |
-| SDA | I2C SDA | MISO | I2C - Raspi pin 3<br>SPI - Raspi pin 19 (MOSI) |
-| SDO |         | MOSI | SPI - Raspi pin 21 (MISO) |
-| CSB |         | CS   | SPI - Any GPIO pin |
+| Pin | I2C  | SPI  | Note |
+| --- | ---- | ---- | ---- |
+| VCC |      |      | Usually 3.3v |
+| GND |      |      |      |
+| SLC | SLC  | SCLK | I2C - Raspi pin 2<br>SPI - Raspi pin 23 (SCLK) |
+| SDA | SDA  | MISO | I2C - Raspi pin 3<br>SPI - Raspi pin 19 (MOSI) |
+| SDO |      | MOSI | SPI - Raspi pin 21 (MISO) |
+| CSB |      | CS   | SPI - Any GPIO pin |
 
 ### BME680 notes
 * The initial humidity measurement may always be 100%.  Subsequent measurements should be correct.
