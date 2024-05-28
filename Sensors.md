@@ -19,12 +19,12 @@ sudo apt-get install i2c-tools
 ## SPI
 The SPI interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
 
-## DHT11/21/22
+## DHT11/21/22 Temperature Sensor
 This sensor only requires a single pin and in some cases a pull up resistor.
 
 Returns 2 values: `temperature` and `humidity`
 
-## BMP180
+## BMP180 Temperature Sensor
 The BMP180 has an i2c interface.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 2 values: `temperature` and `pressure` (hPa)
@@ -37,7 +37,7 @@ Returns 2 values: `temperature` and `pressure` (hPa)
 | SDA | SDA  | Raspi pin 3 |
 | 3.3 |      | Not available on 4 pin modules |
 
-## BME280
+## BME280 Temperature Sensor
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
@@ -60,7 +60,7 @@ RuntimeError: Failed to find BME280! Chip ID 0x58
 
 If you receive this Exception, you need to edit `virtualenv/indi-allsky/lib/python3.##/site-packages/adafruit_bme280/basic.py` and set `_BME280_CHIPID` to `0x58`
 
-## BME680
+## BME680 Temperature Sensor
 The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
@@ -77,12 +77,12 @@ Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
 ### BME680 notes
 * The initial humidity measurement may always be 100%.  Subsequent measurements should be correct.
 
-## Si7021
+## Si7021 Temperature Sensor
 The Si7021 has an i2c interface.  Default I2C address is `0x40`.
 
 Returns 2 values: `temperature` and `humidity`
 
-## SHT40/41/45
+## SHT40/41/45 Temperature Sensor
 The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 
 Returns 2 values: `temperature` and `humidity`
