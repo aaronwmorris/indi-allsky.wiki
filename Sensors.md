@@ -46,10 +46,10 @@ Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
 | --- | ------- | ---- | ---- |
 | VCC |         |      | Usually 3.3v |
 | GND |         |      |      |
-| SLC | I2C SLC |      | I2C - Raspi pin 2<br>SPI - Raspi pin |
-| SDA | I2C SDA |      | I2C - Raspi pin 3<br>SPI - Raspi pin |
-| CSB |         | CS   | Any GPIO pin |
-| SDO |         |      | Raspi pin |
+| SLC | I2C SLC | SCLK | I2C - Raspi pin 2<br>SPI - Raspi pin 23 |
+| SDA | I2C SDA | MISO | I2C - Raspi pin 3<br>SPI - Raspi pin 19 (MOSI) |
+| CSB |         | CS   | SPI - Any GPIO pin |
+| SDO |         | MOSI | SPI - Raspi pin 21 (MISO) |
 
 ### BME280 Variations
 Some versions of the BME280 do not support humidity measurements.  There are references online that say this affects chip ID `0x58`.  **Without the humidity measurement, dew point calculations will not be available.**
