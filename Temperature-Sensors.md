@@ -72,3 +72,8 @@ Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
 The Si7021 has an i2c interface.  Common I2C address is `0x40`.
 
 Returns 2 values: `temperature` and `humidity`
+
+## SHT40/41/45
+The SHT4x has an i2c interface.  Common I2C address is `0x44`.
+
+Returns 2 values: `temperature` and `humidity`
