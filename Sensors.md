@@ -1,11 +1,11 @@
 # Overview
-indi-allsky supports reading temperature sensors with SBCs like Raspberry Pi.
+indi-allsky supports reading external sensors (eg temperature) with SBCs like Raspberry Pi.
 
 ## Unsupported Hardware
-If you have an unsupported temperature sensor, please open an Enhancement Issue and I will investigate adding support.  It may take a week or two if I have to order the part.
+If you have an unsupported sensor, please open an Enhancement Issue and I will investigate adding support.  It may take a week or two if I have to order the part.
 
 ## Slots
-Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  Each temperature sensor module supports a different number of sensors.  Some sensors only support temperature, others support temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on the sensor type.
+Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  Each sensor module supports a different number of sensors.  Some sensors only support a single type, others support multiple eg temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on the sensor type.
 
 ## I2C
 The I2C interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
