@@ -77,3 +77,13 @@ Returns 2 values: `temperature` and `humidity`
 The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 
 Returns 2 values: `temperature` and `humidity`
+
+## TSL2561 Light Sensor
+The TSL2561 has an i2c interface.  Default i2c address is `0x39`
+
+Returns 3 values: `lux`, `broadband`, and `infrared`
+
+## TSL2591 Light Sensor
+The TSL2561 has an i2c interface.  Default i2c address is `0x29`
+
+Returns 4 values: `lux`, `visible`, `infrared`, and `full_spectrum`
