@@ -7,7 +7,7 @@ If you have an unsupported temperature sensor, please open an Enhancement Issue 
 ## Slots
 Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  Each temperature sensor module supports a different number of sensors.  Some sensors only support temperature, others support temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on the sensor type.
 
-## I2C Interface
+## I2C
 The I2C interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
 
 Use `i2cdetect -y 1` to inspect the I2C bus to find the correct address for your device.
@@ -16,7 +16,7 @@ Use `i2cdetect -y 1` to inspect the I2C bus to find the correct address for your
 sudo apt-get install i2c-tools
 ```
 
-## SPI Interface
+## SPI
 The SPI interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
 
 ## DHT11/21/22
