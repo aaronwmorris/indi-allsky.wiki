@@ -40,6 +40,20 @@ sudo apt-get install i2c-tools
 ## SPI
 The SPI interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
 
+
+## 1-Wire
+The 1-Wire interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
+
+The default 1-Wire pin on Raspberry Pi devices is GPIO4.  This can be overridden in `/boot/firmware/config.txt`
+
+```
+dtoverlay=w1-gpio,gpiopin=5
+```
+
+## DS18x20 Dallas Temperature Sensor
+This sensor is a 1-Wire interface type device.  On Raspberry Pi, the default 1-Wire pin is GPIO4.  The Pin in the indi-allsky config is not used.
+
+
 ## DHT11/21/22 Temperature Sensor
 This sensor only requires a single pin and in some cases a pull up resistor.
 
