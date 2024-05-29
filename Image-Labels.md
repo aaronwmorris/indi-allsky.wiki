@@ -182,7 +182,8 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sensor_temp_7  | float        | May 2024   | Reserved |
 | sensor_temp_8  | float        | May 2024   | Reserved |
 | sensor_temp_9  | float        | May 2024   | Reserved |
-| sensor_temp_10<br>...<br>sensor_temp_29  | float        | May 2024   | System temperatures as reported by psutil |
+| sensor_temp_10<br>sensor_temp_11<br>...<br>sensor_temp_29  | float        | May 2024   | System temperatures as reported by psutil |
+
 
 ## User Sensors
 | Name           | Type         | Add Date   | Info |
@@ -199,8 +200,6 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sensor_user_8  | float        | May 2024   | Reserved |
 | sensor_user_9  | float        | May 2024   | Reserved |
 | sensor_user_10<br>sensor_user_11<br>...<br>sensor_user_29  | float        | May 2024   | Temperature, Humidity, etc data |
-
-
 
 
 ## Full example
