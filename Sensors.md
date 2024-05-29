@@ -5,7 +5,30 @@ indi-allsky supports reading external sensors (eg temperature) with SBCs like Ra
 If you have an unsupported sensor, please open an Enhancement Issue and I will investigate adding support.  It may take a week or two if I have to order the part.
 
 ## Slots
-Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  Each sensor module supports a different number of sensors.  Some sensors only support a single type, others support multiple eg temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on the sensor type.
+Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  **Each sensor module supports a different number of sensors.**  Some sensors only support a single type, others support multiple eg temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on the sensor type.
+
+**All slots are floating point values.**
+
+### System Temperature Slots
+There are 30 (0-29) slots for system temperatures.  
+
+0 is the camera temperature
+1-9 are reserved for future use  
+
+Slots 10-29 are for all sensor values returned by `psutil.sensors_temperatures()`.  Raspberry Pi 1-4 will have a single sensor value, Pi5 has 2 temperatures.  Generic PCs can have many temperatures returned.  The order of the temperature values is not controllable, **the first is NOT always the CPU temperature**.  The order and label for the temperatures can be seen on the System page.   
+
+
+### User Slots
+There are 30 (0-29) sensor slots for user data.
+
+0 is the camera temperature
+1 is the dew heater state (duty cycle)
+2 is the dew point temperature
+3 is the frost point temperature
+4-9 are reserved for future use
+
+Slots 10-29 are available to be assigned for sensors.
+
 
 ## I2C
 The I2C interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
