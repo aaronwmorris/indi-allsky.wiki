@@ -17,6 +17,7 @@ Welcome to the indi-allsky wiki!
 
 # Hardware
 * [Lens Information](Lens-Information)
+* [Sensors](Sensors)
 * [Disable LEDs](Disable-LEDs)
 * [Supported SoC Hardware](Supported-SoC-Hardware)
 * [Raspberry Pi Watchdog](Raspberry-Pi-Watchdog)
