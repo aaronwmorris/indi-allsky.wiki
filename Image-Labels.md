@@ -187,9 +187,9 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 ## User Sensors
 | Name           | Type         | Add Date   | Info |
 | -------------- | ------------ | ---------- | ---- |
+| dew_heater_status | str       | May 2024   | Dew Heater Status |
 | sensor_user_0  | float        | May 2024   | Camera Temperature |
 | sensor_user_1  | float        | May 2024   | Dew Heater Duty Cycle |
-| dew_heater_status | str       | May 2024   | Dew Heater Status
 | sensor_user_2  | float        | May 2024   | Dew Point |
 | sensor_user_3  | float        | May 2024   | Frost Point |
 | sensor_user_4  | float        | May 2024   | Reserved |
