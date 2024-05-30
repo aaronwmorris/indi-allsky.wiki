@@ -184,6 +184,8 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sensor_temp_9  | float        | May 2024   | Reserved |
 | sensor_temp_10<br>sensor_temp_11<br>...<br>sensor_temp_29  | float        | May 2024   | System temperatures as reported by psutil |
 
+* Raspberry Pi 3/4 - `sensor_temp_10` should be the CPU temperature
+* Raspberry Pi 5 - `sensor_temp_10` should be CPU, `sensor_temp_11` the GPU
 
 ## User Sensors
 | Name           | Type         | Add Date   | Info |
