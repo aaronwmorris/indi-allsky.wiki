@@ -46,6 +46,8 @@ The default base topic is `indi-allsky/`.  This can be overridden in the config 
 | indi-allsky/disk/root     | float  | Root Filesystem Usage (percent) |
 | indi-allsky/disk/MOUNTPOINT | float  | Filesystem Usage (for each mountpoint) |
 | indi-allsky/temp/SYS/LABEL  | float  | Temperature<br/>Example for RPi 3: `indi-allsky/temp/cpu_thermal/0`<br />The System page will show the same names used in MQTT |
+| indi-allsky/sensor_temp_0<br>indi-allsky/sensor_temp_1<br>...<br>indi-allsky/sensor_temp_29 | float  | System Temperature Data |
+| indi-allsky/sensor_user_0<br>indi-allsky/sensor_user_1<br>...<br>indi-allsky/sensor_user_29 | float  | User sensor data |
 
 
 ## Local broker
