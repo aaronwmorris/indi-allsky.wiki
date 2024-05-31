@@ -51,6 +51,21 @@ dtoverlay=w1-gpio,gpiopin=5
 ```
 
 ## Sensors
+| Sensor   | Status |
+| -------- | ------ |
+| DS18x20  | Working |
+| DHT11    | Working |
+| DHT21    | My sample did not work |
+| DHT22    | Untested |
+| SHT4x    | Working |
+| BMP180   | Working |
+| BME280   | Working - Some modules do not report humidity |
+| BME680   | Working |
+| Si7021   | Working |
+| MLX90614 | Untested |
+| TSL2561  | Untested |
+| TSL2591  | Working |
+
 
 ### DS18x20 Dallas Temperature Sensor
 This sensor is a 1-Wire interface type device.  On Raspberry Pi, the default 1-Wire pin is GPIO4 (pin 7).  The Pin in the indi-allsky config is not used.
@@ -114,7 +129,7 @@ Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
 #### BME680 notes
 * The initial humidity measurement may always be 100%.  Subsequent measurements should be correct.
 
-## Si7021 Temperature Sensor
+### Si7021 Temperature Sensor
 The Si7021 has an i2c interface.  Default I2C address is `0x40`.
 
 Returns 2 values: `temperature` and `humidity`
