@@ -51,20 +51,20 @@ dtoverlay=w1-gpio,gpiopin=5
 ```
 
 ## Sensors
-| Sensor   | Status |
-| -------- | ------ |
-| DS18x20  | Working |
-| DHT11    | Working |
-| DHT21    | My sample did not work |
-| DHT22    | Untested |
-| SHT4x    | Working |
-| BMP180   | Working |
-| BME280   | Working - Some modules do not report humidity |
-| BME680   | Working |
-| Si7021   | Working |
-| MLX90614 | Untested |
-| TSL2561  | Untested |
-| TSL2591  | Working |
+| Sensor   | Type  | Status |
+| -------- | ----- | ------ |
+| DS18x20  | Temp  | Working |
+| DHT11    | Temp  | Working |
+| DHT21    | Temp  | My sample did not work |
+| DHT22    | Temp  | Untested |
+| SHT4x    | Temp  | Working |
+| BMP180   | Temp  | Working |
+| BME280   | Temp  | Working - Some modules do not report humidity |
+| BME680   | Temp  | Working |
+| Si7021   | Temp  | Working |
+| MLX90614 | Sky Temp | Untested |
+| TSL2561  | Light | Untested |
+| TSL2591  | Light | Working |
 
 
 ### DS18x20 Dallas Temperature Sensor
