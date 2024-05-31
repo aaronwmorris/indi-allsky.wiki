@@ -27,8 +27,8 @@ There are 30 (0-29) sensor slots for user data.
 * 4-9 are reserved for future use
 * Slots 10-29 are available to be assigned for sensors.
 
-
-## I2C
+## Interfaces
+### I2C
 The I2C interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
 
 Use `i2cdetect -y 1` to inspect the I2C bus to find the correct address for your device.
@@ -37,11 +37,11 @@ Use `i2cdetect -y 1` to inspect the I2C bus to find the correct address for your
 sudo apt-get install i2c-tools
 ```
 
-## SPI
+### SPI
 The SPI interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
 
 
-## 1-Wire
+### 1-Wire
 The 1-Wire interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
 
 The default 1-Wire pin on Raspberry Pi devices is GPIO4 (pin 7).  This can be overridden in `/boot/firmware/config.txt`
@@ -50,16 +50,18 @@ The default 1-Wire pin on Raspberry Pi devices is GPIO4 (pin 7).  This can be ov
 dtoverlay=w1-gpio,gpiopin=5
 ```
 
-## DS18x20 Dallas Temperature Sensor
+## Sensors
+
+### DS18x20 Dallas Temperature Sensor
 This sensor is a 1-Wire interface type device.  On Raspberry Pi, the default 1-Wire pin is GPIO4 (pin 7).  The Pin in the indi-allsky config is not used.
 
 
-## DHT11/21/22 Temperature Sensor
+### DHT11/21/22 Temperature Sensor
 This sensor only requires a single pin and in some cases a pull up resistor.
 
 Returns 2 values: `temperature` and `humidity`
 
-## BMP180 Temperature Sensor
+### BMP180 Temperature Sensor
 The BMP180 has an i2c interface.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 2 values: `temperature` and `pressure` (hPa)
@@ -72,7 +74,7 @@ Returns 2 values: `temperature` and `pressure` (hPa)
 | SDA | SDA  | Raspi pin 3 |
 | 3.3 |      | Not available on 4 pin modules |
 
-## BME280 Temperature Sensor
+### BME280 Temperature Sensor
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
@@ -86,7 +88,7 @@ Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
 | CSB |      | CS   | SPI - Any GPIO pin |
 | SDO |      | MOSI | SPI - Raspi pin 21 (MISO) |
 
-### BME280 Variations
+#### BME280 Variations
 Some versions of the BME280 do not support humidity measurements.  There are references online that say this affects chip ID `0x58`.  **Without the humidity measurement, dew point calculations will not be available.**
 
 ```
@@ -95,7 +97,7 @@ RuntimeError: Failed to find BME280! Chip ID 0x58
 
 If you receive this Exception, you need to edit `virtualenv/indi-allsky/lib/python3.##/site-packages/adafruit_bme280/basic.py` and set `_BME280_CHIPID` to `0x58`
 
-## BME680 Temperature Sensor
+### BME680 Temperature Sensor
 The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
@@ -109,7 +111,7 @@ Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
 | SDO |      | MOSI | SPI - Raspi pin 21 (MISO) |
 | CSB |      | CS   | SPI - Any GPIO pin |
 
-### BME680 notes
+#### BME680 notes
 * The initial humidity measurement may always be 100%.  Subsequent measurements should be correct.
 
 ## Si7021 Temperature Sensor
@@ -117,22 +119,22 @@ The Si7021 has an i2c interface.  Default I2C address is `0x40`.
 
 Returns 2 values: `temperature` and `humidity`
 
-## SHT40/41/45 Temperature Sensor
+### SHT40/41/45 Temperature Sensor
 The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 
 Returns 2 values: `temperature` and `humidity`
 
-## MLX90614 Sky Temperature
+### MLX90614 Sky Temperature
 This MLX90614 has an i2c interface.  Default i2c address is `0x5a`
 
 Returns 2 values: `temperature` and `sky_temperature`
   
-## TSL2561 Light Sensor
+### TSL2561 Light Sensor
 The TSL2561 has an i2c interface.  Default i2c address is `0x39`
 
 Returns 3 values: `lux`, `broadband`, and `infrared`
 
-## TSL2591 Light Sensor
+### TSL2591 Light Sensor
 The TSL2561 has an i2c interface.  Default i2c address is `0x29`
 
 Returns 4 values: `lux`, `visible`, `infrared`, and `full_spectrum`
