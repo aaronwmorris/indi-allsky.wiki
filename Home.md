@@ -24,6 +24,8 @@ Welcome to the indi-allsky wiki!
 * [ASI120MC-S Camera Issues](ASI120MC-S-Camera-Issues)
 * [External Temperature Sensor](External-Temperature-Sensor)
 * [GPSd NTP Time-Sync](GPSd-NTP-Time-Sync)
+* [Dew Heater Support](Dew-Heater-Support)
+* [Focuser](Focuser-Device)
 
 # Tuning
 * [Disk Optimizations](Disk-Optimizations)
