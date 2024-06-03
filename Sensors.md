@@ -4,6 +4,11 @@ indi-allsky supports reading external sensors (eg temperature) with SBCs like Ra
 ## Unsupported Hardware
 If you have an unsupported sensor, please open an Enhancement Issue and I will investigate adding support.  It may take a week or two if I have to order the part.
 
+## GPIO Permissions
+If you receive a `PermissionDenied` exception when accessing GPIO pins
+
+https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
+
 ## Slots
 Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  **Each sensor module supports a different number of sensors.**  Some sensors only support a single type, others support multiple eg temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on the sensor type.
 
