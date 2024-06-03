@@ -1,6 +1,11 @@
 # Overview
 indi-allsky has the ability to control an electronic focuser mechanism to adjust the focus of all sky cameras.
 
+## GPIO Permissions
+If you receive a `PermissionDenied` exception when accessing GPIO pins
+
+https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
+
 ## 28BYJ-48 Stepper Motor
 This is a common and cheap stepper motor that is commonly distributed with a ULN2003 driver.  This configuration only requires 4 GPIO pins (+GND and Power).
 
