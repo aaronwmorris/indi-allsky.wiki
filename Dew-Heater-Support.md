@@ -7,6 +7,9 @@ It is also possible to operate the dew heater using temperature thresholds if yo
 
 Note:  The manual threshold does not need to be a temperature.  You may select any of the user data slots, which could be a RH value.
 
+## GPIO Permissions
+https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
+
 ## Dew Heater - Standard
 This type of dew heater only supports two modes:  ON and OFF.  Any duty cycle applied to this dew heater will set it to FULL power.  This type may use either a relay or MOSFET driver.
 
