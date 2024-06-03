@@ -8,6 +8,8 @@ It is also possible to operate the dew heater using temperature thresholds if yo
 Note:  The manual threshold does not need to be a temperature.  You may select any of the user data slots, which could be a RH value.
 
 ## GPIO Permissions
+If you receive a `PermissionDenied` exception when accessing GPIO pins
+
 https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
 ## Dew Heater - Standard
