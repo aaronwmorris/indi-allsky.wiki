@@ -2,7 +2,7 @@
 
 Some single board computers do not permit non-root access to GPIO pins.  Allowing non-root access requires a udev rule.
 
-## udev
+## udev rule
 
 ```bash
 sudo tee /etc/udev/rules.d/99-gpio.rules <<EOF
