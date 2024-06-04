@@ -29,7 +29,8 @@ There are 30 (0-29) sensor slots for user data.
 * 1 is the dew heater state (duty cycle)
 * 2 is the dew point temperature
 * 3 is the frost point temperature
-* 4-9 are reserved for future use
+* 4 is the fan state (duty cycle)
+* 5-9 are reserved for future use
 * Slots 10-29 are available to be assigned for sensors.
 
 ## Interfaces
