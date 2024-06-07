@@ -25,7 +25,7 @@ Welcome to the indi-allsky wiki!
 * [External Temperature Sensor](External-Temperature-Sensor)
 * [GPSd NTP Time-Sync](GPSd-NTP-Time-Sync)
 * [Dew Heater Support](Dew-Heater-Support)
-* [Fan-Control](Fan-Control)
+* [Fan Control](Fan-Control)
 * [Focuser](Focuser-Device)
 
 # Tuning
