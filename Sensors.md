@@ -72,6 +72,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | MLX90614 | Sky Temp | Untested |
 | TSL2561  | Light | Untested |
 | TSL2591  | Light | Working |
+| BH1750   | Light | Working |
 
 
 ### OpenWeather Map ###
@@ -200,3 +201,10 @@ Returns 4 values:
 * `visible`
 * `infrared`
 * `full_spectrum`
+
+
+### BH1750 (GY-30) Light Sensor
+The BH1750 has an i2c interface.  Default i2c address is `0x23`
+
+Returns 1 value:
+* `lux`
