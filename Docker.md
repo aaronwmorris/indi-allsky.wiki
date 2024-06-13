@@ -215,3 +215,14 @@ docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-all
 ```bash
 docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/home_assistant_auto_discovery.py
 ```
+
+## Frequently Asked Questions
+<details>
+  <summary>Why compile INDI from source and not use the PPA?</summary>
+
+***
+The Ubuntu [INDI PPA](https://launchpad.net/~mutlaqja/+archive/ubuntu/ppa) is a convenient place to install INDI, however, there have been many instances of package dependency errors or broken functionality.  There is no way to install older packages from the PPA, therefore the only way to have enough control to ensure the system works is to compile from source.
+
+Compiling from source also gives you the opportunity to install older versions or install from HEAD if something needs to be tested.  The git tag for the source code may be changed in your `.env`
+***
+</details>
