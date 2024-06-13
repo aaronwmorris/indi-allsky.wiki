@@ -19,7 +19,7 @@ There are 30 (0-29) slots for system temperatures.
 
 * 0 is the camera temperature
 * 1-9 are reserved for future use  
-* Slots 10-29 are for all sensor values returned by `psutil.sensors_temperatures()`.  Raspberry Pi 1-4 will have a single sensor value, Pi5 has 2 temperatures.  Generic PCs can have many temperatures returned.  The order of the temperature values is not controllable, **the first is NOT always the CPU temperature**.  The order and label for the temperatures can be seen on the System page.   
+* Slots 10-29 are for all sensor values returned by `psutil.sensors_temperatures()`.  Raspberry Pi 1-4 will have a single sensor value (CPU temp), Pi5 has 2 temperatures (CPU Temp, GPU Temp).  Generic PCs can have many temperatures returned.  The order of the temperature values is not controllable, **the first is NOT always the CPU temperature**.  The order and label for the temperatures can be seen on the System page.   
 
 
 ### User Slots
