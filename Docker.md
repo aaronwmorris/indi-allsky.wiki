@@ -233,7 +233,7 @@ Compiling from source also gives you the opportunity to install older versions o
 ***
 This is somewhat a personal choice, but I feel Debian is a better choice for the foundation of Open Source Projects.  If Debian has problems for any reason in the future, I will gladly switch to a different base image for the containers.
 
-https://www.debian.org/intro/about
-https://www.debian.org/social_contract
+* https://www.debian.org/intro/about
+* https://www.debian.org/social_contract
 ***
 </details>
