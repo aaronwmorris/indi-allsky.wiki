@@ -79,7 +79,7 @@ The OpenWeather Map API may be used to query local weather conditions for your l
 
 Returns 9 values:
 * `temperature`
-* `Feels Like Temperature`
+* `"Feels Like" temperature`
 * `humidity`
 * `pressure`
 * `clouds percent`
