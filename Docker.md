@@ -225,6 +225,7 @@ The Ubuntu [INDI PPA](https://launchpad.net/~mutlaqja/+archive/ubuntu/ppa) is a 
 
 Compiling from source also gives you the opportunity to install older versions or install from HEAD if something needs to be tested.  The git tag for the source code may be changed in your `.env`
 ***
+</details>
 
 <details>
   <summary>Why use Debian instead of Ubuntu?</summary>
