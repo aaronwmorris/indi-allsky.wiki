@@ -78,6 +78,8 @@ dtoverlay=w1-gpio,gpiopin=5
 ### OpenWeather Map ###
 The OpenWeather Map API may be used to query local weather conditions for your location.  This is not a physical sensor, but data is returned for your local weather conditions based on longitude and latitude.
 
+The API is queried every 5 minutes, therefore there should be no more than 288 (automated) queries per day.
+
 Returns 9 values:
 * `temperature`
 * `"Feels Like" temperature`
