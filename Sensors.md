@@ -59,6 +59,7 @@ dtoverlay=w1-gpio,gpiopin=5
 ## Sensors
 | Sensor   | Type  | Status |
 | -------- | ----- | ------ |
+| OpenWeather Map API | Temp | Working |
 | DS18x20  | Temp  | Working |
 | DHT11    | Temp  | Working |
 | DHT21    | Temp  | My sample did not work |
@@ -73,14 +74,34 @@ dtoverlay=w1-gpio,gpiopin=5
 | TSL2591  | Light | Working |
 
 
+### OpenWeather Map ###
+The OpenWeather Map API may be used to query local weather conditions for your location.  This is not a physical sensor, but data is returned for your local weather conditions based on longitude and latitude.
+
+Returns 9 values:
+* `temperature`
+* `Feels Like Temperature`
+* `humidity`
+* `pressure`
+* `clouds percent`
+* `wind speed`
+* `wind gusts`
+* `1h rain`
+* `1h snow`
+
+
 ### DS18x20 Dallas Temperature Sensor
 This sensor is a 1-Wire interface type device.  On Raspberry Pi, the default 1-Wire pin is GPIO4 (pin 7).  The Pin in the indi-allsky config is not used.
+
+Returns 1 value:
+* `temperature`
 
 
 ### DHT11/21/22 Temperature Sensor
 This sensor only requires a single pin and in some cases a pull up resistor.
 
-Returns 2 values: `temperature` and `humidity`
+Returns 2 values:
+* `temperature`
+* `humidity`
 
 ### BMP180 Temperature Sensor
 The BMP180 has an i2c interface.  Common I2C addresses are `0x77` and `0x76`.
@@ -98,7 +119,10 @@ Returns 2 values: `temperature` and `pressure` (hPa)
 ### BME280 Temperature Sensor
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
-Returns 3 values: `temperature`, `humidity`, and `pressure` (hPa)
+Returns 3 values:
+* `temperature`
+* `humidity`
+* `pressure`
 
 | Pin | I2C  | SPI  | Note |
 | --- | ---- | ---- | ---- |
@@ -121,7 +145,11 @@ If you receive this Exception, you need to edit `virtualenv/indi-allsky/lib/pyth
 ### BME680 Temperature Sensor
 The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
-Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
+Returns 4 values:
+* `temperature`
+* `humidity`
+* `pressure`
+* `gas` (ohm)
 
 | Pin | I2C  | SPI  | Note |
 | --- | ---- | ---- | ---- |
@@ -138,24 +166,37 @@ Returns 4 values: `temperature`, `humidity`, `pressure` (hPa), and `gas` (ohm)
 ### Si7021 Temperature Sensor
 The Si7021 has an i2c interface.  Default I2C address is `0x40`.
 
-Returns 2 values: `temperature` and `humidity`
+Returns 2 values
+* `temperature`
+* `humidity`
 
 ### SHT40/41/45 Temperature Sensor
 The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 
-Returns 2 values: `temperature` and `humidity`
+Returns 2 values
+* `temperature`
+* `humidity`
 
 ### MLX90614 Sky Temperature
 This MLX90614 has an i2c interface.  Default i2c address is `0x5a`
 
-Returns 2 values: `temperature` and `sky_temperature`
+Returns 2 values:
+* `temperature`
+* `sky_temperature`
   
 ### TSL2561 Light Sensor
 The TSL2561 has an i2c interface.  Default i2c address is `0x39`
 
-Returns 3 values: `lux`, `broadband`, and `infrared`
+Returns 3 values:
+* `lux`
+* `broadband`
+* `infrared`
 
 ### TSL2591 Light Sensor
 The TSL2561 has an i2c interface.  Default i2c address is `0x29`
 
-Returns 4 values: `lux`, `visible`, `infrared`, and `full_spectrum`
+Returns 4 values:
+* `lux`
+* `visible`
+* `infrared`
+* `full_spectrum`
