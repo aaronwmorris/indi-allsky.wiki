@@ -72,7 +72,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | BME280   | Temp  | Working - Some modules do not report humidity |
 | BME680   | Temp  | Working |
 | Si7021   | Temp  | Working |
-| MLX90614 | Sky Temp | Untested |
+| MLX90614 | Sky Temp | Working |
 | TSL2561  | Light | Untested |
 | TSL2591  | Light | Working |
 | BH1750   | Light | Working |
