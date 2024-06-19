@@ -46,9 +46,25 @@ The default base topic is `indi-allsky/`.  This can be overridden in the config 
 | indi-allsky/disk/root     | float  | Root Filesystem Usage (percent) |
 | indi-allsky/disk/MOUNTPOINT | float  | Filesystem Usage (for each mountpoint) |
 | indi-allsky/temp/SYS/LABEL  | float  | Temperature<br/>Example for RPi 3: `indi-allsky/temp/cpu_thermal/0`<br />The System page will show the same names used in MQTT |
-| indi-allsky/sensor_temp_0<br>indi-allsky/sensor_temp_1<br>...<br>indi-allsky/sensor_temp_29 | float  | System Temperature Data |
-| indi-allsky/sensor_user_0<br>indi-allsky/sensor_user_1<br>...<br>indi-allsky/sensor_user_29 | float  | User sensor data |
 
+| Topic                  | Type      | Data |
+| ---------------------- | --------- | ---- |
+| indi-allsky/sensor_temp_0 | float  | Camera temperature |
+| indi-allsky/sensor_temp_1<br>indi-allsky/sensor_temp_2<br>...<br>indi-allsky/sensor_temp_9 | float  | Reserved |
+| indi-allsky/sensor_temp_10<br>indi-allsky/sensor_temp_11<br>...<br>indi-allsky/sensor_temp_29 | float  | System Temperature Data |
+
+| Topic                  | Type      | Data |
+| ---------------------- | --------- | ---- |
+| indi-allsky/sensor_user_0 | float  | Camera temperature |
+| indi-allsky/sensor_user_1 | float  | Dew Heater Duty Cycle |
+| indi-allsky/sensor_user_2 | float  | Dew Point |
+| indi-allsky/sensor_user_3 | float  | Frost Point |
+| indi-allsky/sensor_user_4 | float  | Fan Duty Cycle |
+| indi-allsky/sensor_user_5 | float  | Heat Index |
+| indi-allsky/sensor_user_6 | float  | Wind direction (degrees) |
+| indi-allsky/sensor_user_7 | float  | SQM Magnitude |
+| indi-allsky/sensor_user_8<br>indi-allsky/sensor_user_9<br> | float  | Reserved |
+| indi-allsky/sensor_user_10<br>indi-allsky/sensor_user_11<br>...<br>indi-allsky/sensor_user_29 | float  | User sensor data |
 
 ## Local broker
 Included in the repository is a script that an quickly deploy a Mosquitto MQTT broker to your system.
