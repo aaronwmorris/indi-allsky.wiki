@@ -36,6 +36,16 @@ There are 30 (0-29) sensor slots for user data.
 * 8-9 are reserved for future use
 * Slots 10-29 are available to be assigned for sensors.
 
+
+## Testing sensors
+There is a test script will will execute the same code that indi-allsky utilizes so you do not have to start the program to validate their behavior.
+
+```
+source virtualenv/indi-allsky/bin/activate
+
+./misc/sensor_test.py
+```
+
 ## Interfaces
 ### I2C
 The I2C interface needs to be activated on your SBC.  This can be done with `raspi-config` on Raspberry Pi systems.
