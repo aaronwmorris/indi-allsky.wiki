@@ -203,9 +203,6 @@ The ADC reads the analog voltage from the TMP36 sensor which is converted to the
 Returns 1 value
 * `temperature`
 
-Returns 2 values
-* `temperature`
-
 ### MLX90614 Sky Temperature
 This MLX90614 has an i2c interface.  Default i2c address is `0x5a`
 
