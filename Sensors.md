@@ -82,6 +82,8 @@ dtoverlay=w1-gpio,gpiopin=5
 | BME280   | Temp  | Working - Some modules do not report humidity |
 | BME680   | Temp  | Working |
 | Si7021   | Temp  | Working |
+| TMP36 via ADS1015 | Temp | Untested |
+| TMP36 via ADS1115 | Temp | Untested |
 | MLX90614 | Sky Temp | Working |
 | TSL2561  | Light | Untested |
 | TSL2591  | Light | Working |
@@ -192,6 +194,17 @@ The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 Returns 2 values
 * `temperature`
 * `humidity`
+
+### TMP36 Temperature Sensor via ADS1x15 ADC
+The ADS1x15 ADC has an i2c interface.  Common I2C addresses are `0x48`, `0x49`, `0x4a`, and `0x4b`
+
+The ADC reads the analog voltage from the TMP36 sensor which is converted to the temperature value.
+
+Returns 1 value
+* `temperature`
+
+Returns 2 values
+* `temperature`
 
 ### MLX90614 Sky Temperature
 This MLX90614 has an i2c interface.  Default i2c address is `0x5a`
