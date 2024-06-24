@@ -76,7 +76,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | DS18x20  | Temp  | Working |
 | DHT11    | Temp  | Working |
 | DHT21    | Temp  | My sample did not work |
-| DHT22    | Temp  | Untested |
+| DHT22    | Temp  | Working |
 | SHT4x    | Temp  | Working |
 | BMP180   | Temp  | Working |
 | BME280   | Temp  | Working - Some modules do not report humidity |
