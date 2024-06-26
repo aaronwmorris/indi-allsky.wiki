@@ -243,3 +243,9 @@ The BH1750 has an i2c interface.  Default i2c address is `0x23`
 
 Returns 1 value:
 * `lux`
+
+
+### Test Data Generator
+This simulates a sensor with 4 data points.  For development systems.
+
+Returns 4 values
