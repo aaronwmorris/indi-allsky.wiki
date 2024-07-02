@@ -73,6 +73,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | Sensor   | Type  | Status |
 | -------- | ----- | ------ |
 | OpenWeather Map API | Temp | Working |
+| MQTT Broker |    | Working |
 | DS18x20  | Temp  | Working |
 | DHT11    | Temp  | Working |
 | DHT21    | Temp  | My sample did not work |
@@ -108,6 +109,14 @@ Returns 9 values:
 * `1h rain`
 * `1h snow`
 
+
+### MQTT Broker Sensor ###
+A sensor value from an MQTT Broker may be queried.  The `Pin` field is used for the topic subscription.
+
+The payload for the topic must be a value that can be converted to a float.
+
+Returns 1 value:
+* `value`
 
 ### DS18x20 Dallas Temperature Sensor
 This sensor is a 1-Wire interface type device.  On Raspberry Pi, the default 1-Wire pin is GPIO4 (pin 7).  The Pin in the indi-allsky config is not used.
