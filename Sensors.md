@@ -111,12 +111,11 @@ Returns 9 values:
 
 
 ### MQTT Broker Sensor ###
-A sensor value from an MQTT Broker may be queried.  The `Pin` field is used for the topic subscription.
+A sensor value from an MQTT Broker may be queried.  The `Pin` field is used for the topic subscription.  Up to 5 topics may be subscribed by providing a comma separated list.  eg `topic1,base/topic2`
 
-The payload for the topic must be a value that can be converted to a float.
+The payload for the topics must be a value that can be converted to a float.
 
-Returns 1 value:
-* `value`
+Returns 5 float values
 
 ### DS18x20 Dallas Temperature Sensor
 This sensor is a 1-Wire interface type device.  On Raspberry Pi, the default 1-Wire pin is GPIO4 (pin 7).  The Pin in the indi-allsky config is not used.
