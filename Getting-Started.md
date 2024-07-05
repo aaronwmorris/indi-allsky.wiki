@@ -37,13 +37,14 @@ cd indi-allsky/
 ```
 _The setup.sh script will tell you if you are required to build the INDI software (documented below)_
 
-If you run into problems with missing commands here, you may need to install additional packages to get started.
+Note 1: If you run into problems with missing commands here, you may need to install additional packages to get started.
 
         sudo apt-get install lsb-release libc-bin whiptail
 
         # Ubuntu only
         sudo apt-get install software-properties-common
 
+Note 2:  If you run into a problem where the DBUS user session is not found even after rebooting, make sure you are running setup.sh *WITHOUT* the use of a virtual terminal such as `screen`, `tmux`, or `byobu`.  Some condition, which is not fully understood, may cause problems with the DBUS user session.
 
 5. Start the software
 ```
