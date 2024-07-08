@@ -73,6 +73,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | Sensor   | Type  | Status |
 | -------- | ----- | ------ |
 | OpenWeather Map API | Temp | Working |
+| Weather Underground API | Temp | Untested |
 | MQTT Broker |    | Working |
 | DS18x20  | Temp  | Working |
 | DHT11    | Temp  | Working |
@@ -108,6 +109,23 @@ Returns 9 values:
 * `wind gusts`
 * `1h rain`
 * `1h snow`
+
+### Weather Underground ###
+The Weather Underground API may be used to query weather conditions.  This is not a physical sensor, but data is returned for your local weather conditions based on a given Station ID.
+
+The API is queried every 5 minutes, therefore there should be no more than 288 (automated) queries per day.
+
+Note: **The `Pin/Port` field is used for the `Station ID`**
+
+Returns 8 values:
+* `temperature`
+* `humidity`
+* `pressure`
+* `wind speed`
+* `wind gusts`
+* `total rain`
+* `solar radiation`
+* `uv`
 
 
 ### MQTT Broker Sensor ###
