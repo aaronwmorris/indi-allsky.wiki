@@ -92,6 +92,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | TSL2561  | Light | Working |
 | TSL2591  | Light | Working |
 | BH1750   | Light | Working |
+| SI1145   | Light | Untested |
 
 
 ### OpenWeather Map ###
@@ -270,6 +271,12 @@ The BH1750 has an i2c interface.  Default i2c address is `0x23`
 Returns 1 value:
 * `lux`
 
+### SI1145 Light Sensor
+The SI1145 has an i2c interface.  Default i2c address is `0x60`
+
+Returns 2 value:
+* `visible`
+* `ir`
 
 ### Test Data Generator
 This simulates a sensor with 4 data points.  For development systems.
