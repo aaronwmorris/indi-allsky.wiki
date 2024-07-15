@@ -73,7 +73,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | Sensor   | Type  | Status |
 | -------- | ----- | ------ |
 | OpenWeather Map API | Temp | Working |
-| Weather Underground API | Temp | Untested |
+| Weather Underground API | Temp | Working |
 | MQTT Broker |    | Working |
 | DS18x20  | Temp  | Working |
 | DHT11    | Temp  | Working |
@@ -89,7 +89,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | LM35 via ADS1015   | Temp | Untested |
 | LM35 via ADS1115   | Temp | Untested |
 | MLX90614 | Sky Temp | Working |
-| TSL2561  | Light | Untested |
+| TSL2561  | Light | Working |
 | TSL2591  | Light | Working |
 | BH1750   | Light | Working |
 
