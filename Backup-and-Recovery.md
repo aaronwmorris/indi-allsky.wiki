@@ -1,5 +1,5 @@
 # Overview
-Backup and recovery of indi-allsky involves backing up 4 areas
+Backup and recovery of indi-allsky involves backing up several areas
 1. Database
 1. Database migrations
 1. Flask config
