@@ -92,7 +92,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | TSL2561  | Light | Working |
 | TSL2591  | Light | Working |
 | BH1750   | Light | Working |
-| SI1145   | Light | Untested |
+| SI1145   | Light | Working |
 
 
 ### OpenWeather Map ###
