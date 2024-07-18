@@ -277,9 +277,10 @@ Returns 1 value:
 ### SI1145 Light Sensor
 The SI1145 has an i2c interface.  Default i2c address is `0x60`
 
-Returns 2 value:
+Returns 3 value:
 * `visible`
 * `ir`
+* `uv index`
 
 ### Test Data Generator
 This simulates a sensor with 4 data points.  For development systems.
