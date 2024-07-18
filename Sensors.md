@@ -9,6 +9,9 @@ If you receive a `PermissionDenied` exception when accessing GPIO pins
 
 https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
+## Sensor Units
+Sensor values may be reported in either Celcius or Fahrenheit depending on the setting for `Temperature Display` on the Camera tab under configuration.
+
 ## Slots
 Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  **Each sensor module supports a different number of sensors.**  Some sensors only support a single type, others support multiple eg temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on the sensor type.
 
