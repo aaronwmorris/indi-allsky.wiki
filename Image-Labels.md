@@ -170,7 +170,7 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | tiangong_next_alt   | float   | Feb 2024   | Next Tiangong max altitude |
 
 ## System Temperature Sensors
-**Note:  Each system temperature is available with a `_f` `_c` and `_k` suffix for a fixed unit **
+**Note:  Each system temperature is available with a `_f` `_c` and `_k` suffix for a fixed unit**
 
 | Name           | Type         | Add Date   | Info |
 | -------------- | ------------ | ---------- | ---- |
