@@ -246,6 +246,8 @@ Returns 1 value
 ### MLX90614 Sky Temperature
 This MLX90614 has an i2c interface.  Default i2c address is `0x5a`
 
+Note:  My module was not detected with i2cdetect, but it still worked.
+
 Returns 2 values:
 * `temperature`
 * `sky_temperature`
