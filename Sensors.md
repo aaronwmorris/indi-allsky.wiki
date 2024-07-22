@@ -268,7 +268,7 @@ Returns 4 values:
 * `full_spectrum`
 
 
-### BH1750 (GY-30) Light Sensor
+### BH1750 Light Sensor
 The BH1750 has an i2c interface.  Default i2c address is `0x23`
 
 Returns 1 value:
