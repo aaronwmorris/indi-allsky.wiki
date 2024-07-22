@@ -96,6 +96,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | MLX90614 | Sky Temp | Working |
 | TSL2561  | Light | Working |
 | TSL2591  | Light | Working |
+| VEML7700 | Light | Working |
 | BH1750   | Light | Working |
 | SI1145   | Light | Working |
 
@@ -284,6 +285,15 @@ Returns 4 values:
 * `visible`
 * `infrared`
 * `full_spectrum`
+
+
+### VEML7700 Light Sensor
+The VEML7700 has an i2c interface.  Default i2c address is `0x10`
+
+Returns 4 values:
+* `lux`
+* `light`
+* `white light`
 
 
 ### BH1750 Light Sensor
