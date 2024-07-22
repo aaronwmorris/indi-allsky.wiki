@@ -82,6 +82,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | DHT11    | Temp  | Working |
 | DHT21    | Temp  | My sample did not work |
 | DHT22    | Temp  | Working |
+| SHT3x    | Temp  | Working |
 | SHT4x    | Temp  | Working |
 | BMP180   | Temp  | Working |
 | BMP/BME280 | Temp  | Working - BMP modules do not report humidity |
@@ -215,6 +216,13 @@ Returns 4 values:
 
 ### Si7021 Temperature Sensor
 The Si7021 has an i2c interface.  Default I2C address is `0x40`.
+
+Returns 2 values
+* `temperature`
+* `humidity`
+
+### SHT3x Temperature Sensor
+The SHT3x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 
 Returns 2 values
 * `temperature`
