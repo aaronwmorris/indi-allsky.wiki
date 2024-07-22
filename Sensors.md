@@ -84,7 +84,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | DHT22    | Temp  | Working |
 | SHT4x    | Temp  | Working |
 | BMP180   | Temp  | Working |
-| BME280   | Temp  | Working - Some modules do not report humidity |
+| BMP/BME280 | Temp  | Working - BMP modules do not report humidity |
 | BME680   | Temp  | Working |
 | Si7021   | Temp  | Working |
 | TMP36 via ADS1015  | Temp | Working |
@@ -166,7 +166,7 @@ Returns 2 values: `temperature` and `pressure` (hPa)
 | SDA | SDA  | Raspi pin 3 |
 | 3.3 |      | Not available on 4 pin modules |
 
-### BME280 Temperature Sensor
+### BMP/BME280 Temperature Sensor
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 3 values:
@@ -183,8 +183,8 @@ Returns 3 values:
 | CSB |      | CS   | SPI - Any GPIO pin |
 | SDO |      | MOSI | SPI - Raspi pin 21 (MISO) |
 
-#### BME280 Variations
-Some versions of the BME280 do not support humidity measurements.  There are references online that say this affects chip ID `0x58`.  **Without the humidity measurement, dew point calculations will not be available.**
+#### BMP280
+BMP280 does not support humidity measurements.  Chip ID `0x58`.  **Without the humidity measurement, dew point calculations will not be available.**
 
 ```
 RuntimeError: Failed to find BME280! Chip ID 0x58
