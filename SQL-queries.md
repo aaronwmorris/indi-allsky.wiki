@@ -7,13 +7,13 @@ sqlite3 -table -header /var/lib/indi-allsky/indi-allsky.sqlite
 ## Hide cameras
 Use this to hide cameras from web interface.
 ```
-sqlite> SELECT id,name,hidden FROM camera;
-+----+------------------+--------+
-| id |       name       | hidden |
-+----+------------------+--------+
-| 1  | CCD Simulator    | 0      |
-| 2  | ZWO CCD ASI290MM | 0      |
-+----+------------------+--------+
+sqlite> SELECT id, name, friendlyName, hidden FROM camera;
++----+------------------+--------------+--------+
+| id |       name       | friendlyName | hidden |
++----+------------------+--------------+--------+
+| 1  | CCD Simulator    |              | 0      |
+| 2  | ZWO CCD ASI290MM |              | 0      |
++----+------------------+--------------+--------+
 
 sqlite> UPDATE camera SET hidden=1 WHERE id=1;
 ```
