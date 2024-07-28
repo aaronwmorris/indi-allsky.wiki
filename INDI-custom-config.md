@@ -316,7 +316,7 @@ indi-allsky has native support for controlling temperature, however, you can sti
 ```
 
 # Webcam
-## Webcam resolution
+## indi_webcam_ccd resolution
 ```json
 {
     "PROPERTIES" : {},
@@ -327,6 +327,8 @@ indi-allsky has native support for controlling temperature, however, you can sti
     }
 }
 ```
+
+## indi_v4l2_ccd resolution
 ```json
 {
     "PROPERTIES": {},
