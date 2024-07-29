@@ -147,6 +147,18 @@ Once you do this, it may take 1-2 minutes before you see the results of the sett
 </details>
 
 <details>
+  <summary>How do I remove a camera from the dropdown?</summary>
+
+***
+The camera entry cannot be removed from the database due to the Foreign Key references in the database.  However, you may hide the camera by setting flag in the database.
+
+https://github.com/aaronwmorris/indi-allsky/wiki/SQL-queries
+
+If you activate a camera in the future after hiding it, the camera will automatically be un-hidden.
+***
+</details>
+
+<details>
   <summary>Why does my image have a green tint?</summary>
 
 ***
