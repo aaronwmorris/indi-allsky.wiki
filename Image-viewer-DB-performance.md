@@ -16,5 +16,29 @@ sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite 'CREATE INDEX idx_mini_video_day
 # MariaDB
 MariaDB does not appear to support functional indexes
 
+Testing this
+```
+ALTER TABLE image ADD createDate_year INT GENERATED ALWAYS AS (YEAR(createDate)) STORED;
+ALTER TABLE image ADD createDate_month INT GENERATED ALWAYS AS (MONTH(createDate)) STORED;
+ALTER TABLE image ADD createDate_day INT GENERATED ALWAYS AS (DAY(createDate)) STORED;
+ALTER TABLE image ADD createDate_hour INT GENERATED ALWAYS AS (HOUR(createDate)) STORED;
+
+CREATE INDEX idx_image_createDate_Ymdh on image(
+ createDate_year,
+ createDate_month,
+ createDate_day,
+ createDate_hour
+);
+
+
+ALTER TABLE video ADD dayDate_year INT GENERATED ALWAYS AS (YEAR(dayDate)) STORED;
+ALTER TABLE video ADD dayDate_month INT GENERATED ALWAYS AS (MONTH(dayDate)) STORED;
+
+CREATE INDEX idx_video_dayDate_Ym on video(
+ dayDate_year,
+ dayDate_month
+);
+```
+
 # MySQL
 tbd
