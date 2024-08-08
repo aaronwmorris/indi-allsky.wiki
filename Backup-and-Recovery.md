@@ -46,8 +46,5 @@ The flask config is at `/etc/flask.json`
 ## indi-allsky environment
 Service environment variables are located at `/etc/indi-allsky/indi-allsky.env`.  This is an optional file.
 
-## Dark frames
-The dark frames are located at `/var/www/html/allsky/images/darks/`
-
 ## Images and videos
 Images and videos are normally located at `/var/www/html/allsky/images/`
