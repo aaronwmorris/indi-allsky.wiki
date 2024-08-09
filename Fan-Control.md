@@ -26,7 +26,7 @@ PWM support is not quite working yet.
 ```
 source virtualenv/indi-allsky/bin/activate
 
-pip uninstall RPi.GPIO
+pip uninstall RPi.GPIO rpi.lgpio
 
 pip install rpi.lgpio
 ```
