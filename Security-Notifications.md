@@ -8,8 +8,9 @@ The following distributions are recommmended if you want to be fully security ha
     * Raspberry Pi OS (bookworm)
 * Debian 11
     * Raspberry Pi OS (bullseye)
+* Ubuntu 24.04
 * Ubuntu 22.04
-* Ubuntu 20.04
+* Ubuntu 20.04 (EOL April 2025)
 
 The following distributions cannot have all Python vulnerabilities fully resolved and should **NOT** be made Internet facing.  Hosting on a home network or behind a firewall should be relatively safe, though.
 * Debian 10
@@ -25,6 +26,7 @@ The following distributions cannot have all Python vulnerabilities fully resolve
     * Raspberry Pi 3+
     * Rockchip
     * Orange Pi 3+
+    * Libre Computer
 
 
 ## 32-bit platforms
