@@ -21,5 +21,8 @@ The Accumulator camera is a special type of interface for creating synthetic ima
 
 The INDI Accumulator only supports INDI based cameras.
 
+Key Settings:
+1. Accumulator Max Sub-exposure - The maximum exposure of each individual sub-exposure.  If you request a 14.5 second exposure with a 1 second max sub-exposure, this will result in 14 one second exposures, and a 0.5 second final exposure.
+
 ## INDI (Passive)
 The INDI Passive interface is a special interface for allowing a second installation of indi-allsky to receive images from a camera (via an indiserver) which is being managed by another instance of indi-allsky.  The Passive interface does not allow changing any settings or taking exposures, it relies on the primary indi-allsky instance to control the camera.  The Passive instance just receives all of the images requested by the primary instance.
