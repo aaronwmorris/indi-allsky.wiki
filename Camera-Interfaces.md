@@ -13,6 +13,10 @@ Key Settings:
 ## libcamera
 The libcamera interface utilizes the libcamera command-line interface rpicam-still or libcamera-still to interface with CSI/MIPI connected cameras such as the Raspberry PI HQ Camera.  The libcamera interface supports RAW image capture via the DNG file format.  You may also utilize JPEG capture and the AWB features of libcamera.
 
+Key Settings:
+* AWB: libcamera AWB performs white balancing in camera.  libcamera takes multiple exposures and returns the best result.  The lag of the multiple exposures is not noticeable a low exposures during the day, but at night, a 15 second exposure might take 1 minute or more to complete.
+* DNG RAW mode - indi-allsky processes the DNG RAW data by default, but you may revert to JPEG mode.  DNG mode is recommended if you want to take Dark frames.
+
 ## pyCurl Camera
 The pyCurl camera was designed to interface with common Network IP Web Cameras like security cameras.  The pyCurl interface downloads a JPEG or PNG image from the web server running on the IP Web Camera.  The IP Web Camera exposure and gain are managed by the camera itself and not by indi-allsky.
 
