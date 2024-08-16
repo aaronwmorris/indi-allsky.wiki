@@ -277,6 +277,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
 
 # DSLR
 ## Canon resolution and RAW mode
+
+**Please ensure your camera is set to Manual/Bulb mode**
+
 ```json
 {
     "PROPERTIES" : {
