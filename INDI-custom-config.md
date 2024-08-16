@@ -301,8 +301,10 @@ The configuration format is JSON data.  The final item in any array or dictionar
     }
 }
 ```
-* Canon 1300D: FORMAT_9
-* Canon 450D: FORMAT_7
+* Canon 1300D: `FORMAT_9`
+* Canon 450D: `FORMAT_7`
+* Canon 60D: `FORMAT_8`
+* Canon 6D: `FORMAT_8`
 
 ## CCD cooling
 indi-allsky has native support for controlling temperature, however, you can still control the rate of temperature change
