@@ -58,15 +58,17 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
 1. Once the web interface is online on the NEW system, delete the following files (on the NEW system)
 
         rm -i /etc/indi-allsky/flask.json
+        rm -i /etc/indi-allsky/indi-allsky.env
         
         # do not forget the asterisk, could be up to 3 files
         rm -i /var/lib/indi-allsky/indi-allsky.sqlite*
         
         rm -i /var/lib/indi-allsky/migrations/versions/*.py
 
-1. Copy the `/etc/indi-allsky/flask.json` from the old system to the new system.
+1. Copy the files in /etc/indi-allsky/ from the old system to the new system.
 
         rsync -pv /etc/indi-allsky/flask.json username@newallsky.local:/etc/indi-allsky/.
+        rsync -pv /etc/indi-allsky/indi-allsky.env username@newallsky.local:/etc/indi-allsky/.
 
 1. Copy the database migrations from the old system
 
