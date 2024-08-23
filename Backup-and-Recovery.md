@@ -48,3 +48,48 @@ Service environment variables are located at `/etc/indi-allsky/indi-allsky.env`.
 
 ## Images and videos
 Images and videos are normally located at `/var/www/html/allsky/images/`
+
+# Migrate to a newer OS
+1. Install a new OS
+1. Perform full indi-allsky setup as if setting up a new system
+1. Disable indi-allsky auto-start on new system
+
+        systemctl --user disable indi-allsky.timer
+
+1. Once the web interface is online on the NEW system, delete the following files (on the NEW system)
+
+        rm -i /etc/indi-allsky/flask.json
+        
+        # do not forget the asterisk, could be up to 3 files
+        rm -i /var/lib/indi-allsky/indi-allsky.sqlite*
+        
+        rm -i /var/lib/indi-allsky/migrations/versions/*.py
+
+1. Copy the `/etc/indi-allsky/flask.json` from the old system to the new system.
+
+        rsync -av /etc/indi-allsky/flask.json username@newallsky.local:/etc/indi-allsky/.
+
+1. Copy the database migrations from the old system
+
+        rsync -av /var/lib/indi-allsky/migrations/versions/*.py username@newallsky.local:/var/lib/indi-allsky/migrations/versions/.
+
+1. Perform a backup of the SQLite database using the commands above.  Copy the export to the new system and restore using instructions above.
+1. Restart the gunicorn service on the new system
+
+        systemctl --user restart gunicorn-indi-allsky
+
+1. You should be able to navigate to the web interface and see your original camera referenced.  If so, copy your original images to the new system.  This might take a while.
+
+        rsync -arv /var/www/html/allsky/images/. username@newallsky.local:/var/www/html/allsky/images/.
+
+1. Re-run `setup.sh` on the new system to fix any outstanding file permissions issues.
+1. If all is well, you should be able to view images in the Gallery, Image Viewer, and Timelapse views.
+1. Try to start the capture process now
+
+        source virtualenv/indi-allsky/bin/activate
+        
+        ./allsky run
+
+1. Re-enable indi-allsky auto-start
+
+       systemctl --user enable indi-allsky.timer
