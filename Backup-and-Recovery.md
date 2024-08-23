@@ -57,9 +57,6 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
 
 1. Once the web interface is online on the NEW system, delete the following files (on the NEW system)
 
-        rm -i /etc/indi-allsky/flask.json
-        rm -i /etc/indi-allsky/indi-allsky.env
-        
         # do not forget the asterisk, could be up to 3 files
         rm -i /var/lib/indi-allsky/indi-allsky.sqlite*
         
