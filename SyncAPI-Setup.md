@@ -75,6 +75,7 @@ Normally, in a REST service, data is added using a JSON request, however in orde
 | CAMERA           | sync/v1/camera          |      |
 | IMAGE            | sync/v1/image           |      |
 | VIDEO            | sync/v1/video           |      |
+| MINI_VIDEO       | sync/v1/minivideo       |      |
 | KEOGRAM          | sync/v1/keogram         |      |
 | STARTRAIL        | sync/v1/startrail       |      |
 | STARTRAIL_VIDEO  | sync/v1/startrailvideo  |      |
