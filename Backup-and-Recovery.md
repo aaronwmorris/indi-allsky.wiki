@@ -84,22 +84,22 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
 
 1. Re-run `setup.sh` on the new system to fix any outstanding file permissions issues.
 1. If all is well, you should be able to view images in the Gallery, Image Viewer, and Timelapse views.
-1. Try to start the capture process now
-
-        source virtualenv/indi-allsky/bin/activate
-        
-        ./allsky run
-
 1. Move your camera to the new system
     * Reboot your system if you hot-plugged your camera.
     * libcamera cameras may need overlays setup.  Make sure your camera is detected.
+1. Try to start the capture process now and verify new images are generated
+
+        source virtualenv/indi-allsky/bin/activate
+        
+        ./allsky.py run
+
 1. Re-enable indi-allsky auto-start
 
         systemctl --user enable indi-allsky.timer
 
-1. Start indi-allsky and verify new images are generated
+1. Start indi-allsky
 
         systemctl --user start indi-allsky
 
 ## Possible issues
-* If INDI is a newer release, there is a small chance that your camera might get renamed
+* If INDI is a newer release, there is a small chance that your camera might get renamed which would result in a new camera entry.  There are ways to rename the camera entries in the database, please open a support issue.
