@@ -68,6 +68,8 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
 1. Copy the files in /etc/indi-allsky/ from the old system to the new system.
 
         rsync -pv /etc/indi-allsky/flask.json username@newallsky.local:/etc/indi-allsky/.
+        
+        # this file might not exist
         rsync -pv /etc/indi-allsky/indi-allsky.env username@newallsky.local:/etc/indi-allsky/.
 
 1. Copy the database migrations from the old system
