@@ -4,7 +4,6 @@ Backup and recovery of indi-allsky involves backing up several areas
 1. Database migrations
 1. Flask config
 1. indi-allsky environment (optional)
-1. Dark frames
 1. Images and videos
 
 ## Database
