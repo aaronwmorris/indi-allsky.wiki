@@ -67,11 +67,11 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
 
 1. Copy the `/etc/indi-allsky/flask.json` from the old system to the new system.
 
-        rsync -av /etc/indi-allsky/flask.json username@newallsky.local:/etc/indi-allsky/.
+        rsync -pv /etc/indi-allsky/flask.json username@newallsky.local:/etc/indi-allsky/.
 
 1. Copy the database migrations from the old system
 
-        rsync -av /var/lib/indi-allsky/migrations/versions/*.py username@newallsky.local:/var/lib/indi-allsky/migrations/versions/.
+        rsync -pv /var/lib/indi-allsky/migrations/versions/*.py username@newallsky.local:/var/lib/indi-allsky/migrations/versions/.
 
 1. Perform a backup of the SQLite database using the commands above.  Copy the export to the new system and restore using instructions above.
 1. Restart the gunicorn service on the new system
@@ -80,7 +80,7 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
 
 1. You should be able to navigate to the web interface and see your original camera referenced.  If so, copy your original images to the new system.  This might take a while.
 
-        rsync -arv /var/www/html/allsky/images/. username@newallsky.local:/var/www/html/allsky/images/.
+        rsync -prv /var/www/html/allsky/images/. username@newallsky.local:/var/www/html/allsky/images/.
 
 1. Re-run `setup.sh` on the new system to fix any outstanding file permissions issues.
 1. If all is well, you should be able to view images in the Gallery, Image Viewer, and Timelapse views.
@@ -92,6 +92,8 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
         source virtualenv/indi-allsky/bin/activate
         
         ./allsky.py run
+        
+        (Ctrl-C to stop)
 
 1. Re-enable indi-allsky auto-start
 
