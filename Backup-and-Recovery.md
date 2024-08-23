@@ -95,9 +95,11 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
     * libcamera cameras may need overlays setup.  Make sure your camera is detected.
 1. Re-enable indi-allsky auto-start
 
-       systemctl --user enable indi-allsky.timer
+        systemctl --user enable indi-allsky.timer
 
 1. Start indi-allsky and verify new images are generated
+
+        systemctl --user start indi-allsky
 
 ## Possible issues
 * If INDI is a newer release, there is a small chance that your camera might get renamed
