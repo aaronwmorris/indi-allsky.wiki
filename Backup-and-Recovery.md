@@ -41,7 +41,7 @@ tar -C /var/lib/indi-allsky/migrations -xvfz backup_indi-allsky_migrations_00000
 ```
 
 ## Flask config
-The flask config is at `/etc/flask.json`
+The flask config is at `/etc/indi-allsky/flask.json`
 
 ## indi-allsky environment
 Service environment variables are located at `/etc/indi-allsky/indi-allsky.env`.  This is an optional file.
