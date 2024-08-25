@@ -9,6 +9,16 @@ If you receive a `PermissionDenied` exception when accessing GPIO pins
 
 https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
+
+## Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
+```
+source virtualenv/indi-allsky/bin/activate
+
+pip uninstall RPi.GPIO rpi.lgpio
+
+pip install rpi.lgpio
+```
+
 ## Sensor Units
 Sensor values may be reported in either Celcius or Fahrenheit depending on the setting for `Temperature Display` on the Camera tab under configuration.
 
