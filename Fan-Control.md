@@ -23,6 +23,9 @@ The PWM fan may be set to different power levels by utilizing the hardware PWM s
 ### Raspberry Pi 5
 PWM support is not quite working yet.
 
+
+### Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
+
 ```
 source virtualenv/indi-allsky/bin/activate
 
