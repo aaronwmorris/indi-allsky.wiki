@@ -24,6 +24,7 @@ The PWM dew heater may be set to different power levels by utilizing the hardwar
 ### Raspberry Pi 5
 PWM support is not quite working yet.
 
+#### Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
 ```
 source virtualenv/indi-allsky/bin/activate
 
