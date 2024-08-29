@@ -17,6 +17,11 @@ indi_pylibcamera is writtin in Python, therefore, it has higher memory requireme
 sudo apt-get install \
     python3-picamera2 \
     python3-libcamera
+
+# may be necessary
+sudo apt-get install \
+    libgles2-mesa
+
 ```
 
 Note:  It is possible to install `picamera2` in the indi-allsky virtualenv, but it is not possible to install the `libcamera` python modules [in the virtualenv].
