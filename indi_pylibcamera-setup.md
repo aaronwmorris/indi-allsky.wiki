@@ -2,6 +2,9 @@
 
 * Recommend `Raspberry Pi OS 12 64-bit (bookworm)` minimum
 
+## Git repo
+https://github.com/scriptorron/indi_pylibcamera
+
 #### Bullseye note
 It may be possible to install on Raspberry Pi OS 11 (bullseye), but libcamera is an older version.
 
