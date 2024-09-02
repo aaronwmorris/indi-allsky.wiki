@@ -74,3 +74,10 @@ ATTRS{idVendor}=="1618", MODE="0666"
 LABEL="qhy_end_new"
 EOF
 ```
+
+* Dynamically reload udev rules
+```
+sudo udevadm control --reload-rules
+sudo udevadm trigger
+
+```
