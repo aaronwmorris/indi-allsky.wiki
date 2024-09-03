@@ -5,10 +5,29 @@ indi-allsky supports several views to redirect requests to the latest images or 
 These redirect directly to the image or video file
 
 ### Latest Image
-Redirects to latest image file
+Redirects to latest timelapse image file
 * https://hostname.local/indi-allsky/latestimage
     * Optional Parameters
         * `camera_id` - Camera ID
+
+### Latest Keogram
+Redirects to latest keogram image file
+* https://hostname.local/indi-allsky/latestkeogram
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
+### Latest Startrail
+Redirects to latest startrail image file
+* https://hostname.local/indi-allsky/lateststartrail
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
+### Latest Startrail
+Redirects to latest startrail image file
+* https://hostname.local/indi-allsky/latestpanorama
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
 
 ### Latest Timelapse Video
 Redirects to latest timelapse video
@@ -19,24 +38,51 @@ Redirects to latest timelapse video
 
 ### Latest Startrail Timelapse Video
 Redirects to latest startrail timelapse video
-* https://hostname.local/indi-allsky/lateststartrail
+* https://hostname.local/indi-allsky/lateststartrailvideo
     * Optional Parameters
         * `camera_id` - Camera ID
 
+### Latest Panorama Video
+Redirects to latest panorama video
+* https://hostname.local/indi-allsky/latestpanoramavideo
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
+
 ## View redirects
 These redirect to the templated view to for the media
-### Latest Image view
+### Latest Timelapse Image view
 * https://hostname.local/indi-allsky/latestimageview
     * Optional Parameters
         * `camera_id` - Camera ID
 
-### Latest Timelapse view
+### Latest Keogram view
+* https://hostname.local/indi-allsky/latestkeogramview
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
+### Latest Startrail view
+* https://hostname.local/indi-allsky/lateststartrailview
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
+### Latest Panorama view
+* https://hostname.local/indi-allsky/latestpanoramaview
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
+### Latest Timelapse Video view
 * https://hostname.local/indi-allsky/latesttimelapsewatch
     * Optional Parameters
         * `camera_id` - Camera ID
         * `night` - 0 for day, 1 for night
 
-### Latest Startrail view
-* https://hostname.local/indi-allsky/lateststartrailwatch
+### Latest Startrail Video view
+* https://hostname.local/indi-allsky/lateststartrailvideowatch
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
+### Latest Panorama Video view
+* https://hostname.local/indi-allsky/latestpanoramavideowatch
     * Optional Parameters
         * `camera_id` - Camera ID
