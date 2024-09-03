@@ -6,7 +6,7 @@ indi-allsky provides a new web service API to synchronize images and videos to a
 * `remote` - The server receiving the uploaded files
 
 ## Distributions
-* Debian
+* Debian 12
     * Raspberry Pi OS 12
 * Debian 11
     * Raspberry Pi OS 11
