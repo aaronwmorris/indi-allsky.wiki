@@ -86,3 +86,5 @@ These redirect to the templated view to for the media
 * https://hostname.local/indi-allsky/latestpanoramavideowatch
     * Optional Parameters
         * `camera_id` - Camera ID
+        * `night` - 0 for day, 1 for night
+
