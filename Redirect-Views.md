@@ -15,6 +15,7 @@ Redirects to latest keogram image file
 * https://hostname.local/indi-allsky/latestkeogram
     * Optional Parameters
         * `camera_id` - Camera ID
+        * `night` - 0 for day, 1 for night
 
 ### Latest Startrail
 Redirects to latest startrail image file
@@ -22,8 +23,9 @@ Redirects to latest startrail image file
     * Optional Parameters
         * `camera_id` - Camera ID
 
-### Latest Startrail
-Redirects to latest startrail image file
+
+### Latest Panorama Image
+Redirects to latest panorama image file
 * https://hostname.local/indi-allsky/latestpanorama
     * Optional Parameters
         * `camera_id` - Camera ID
@@ -60,6 +62,7 @@ These redirect to the templated view to for the media
 * https://hostname.local/indi-allsky/latestkeogramview
     * Optional Parameters
         * `camera_id` - Camera ID
+        * `night` - 0 for day, 1 for night
 
 ### Latest Startrail view
 * https://hostname.local/indi-allsky/lateststartrailview
