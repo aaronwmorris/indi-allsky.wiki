@@ -5,6 +5,15 @@ indi-allsky provides a new web service API to synchronize images and videos to a
 * `local` - The server connected to the camera
 * `remote` - The server receiving the uploaded files
 
+## Distributions
+* Debian
+    * Raspberry Pi OS 12
+* Debian 11
+    * Raspberry Pi OS 11
+* Ubuntu 24.04
+* Ubuntu 22.04
+* Ubuntu 20.04
+
 ## Install remote server
 Install the indi-allsky web application on the remote server.  The server needs the ability to run a gunicorn service via systemd and a reverse proxy using Apache.  It is also possible to use Nginx as a reverse proxy (manual setup).
 
