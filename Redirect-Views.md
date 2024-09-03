@@ -49,6 +49,7 @@ Redirects to latest panorama video
 * https://hostname.local/indi-allsky/latestpanoramavideo
     * Optional Parameters
         * `camera_id` - Camera ID
+        * `night` - 0 for day, 1 for night
 
 
 ## View redirects
@@ -69,7 +70,7 @@ These redirect to the templated view to for the media
     * Optional Parameters
         * `camera_id` - Camera ID
 
-### Latest Panorama view
+### Latest Panorama Image view
 * https://hostname.local/indi-allsky/latestpanoramaview
     * Optional Parameters
         * `camera_id` - Camera ID
