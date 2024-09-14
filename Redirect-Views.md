@@ -53,7 +53,7 @@ Redirects to latest panorama video
 
 
 ## View redirects
-These redirect to the templated view to for the media
+These redirect to the templated view for the media
 ### Latest Timelapse Image view
 * https://hostname.local/indi-allsky/latestimageview
     * Optional Parameters
