@@ -190,6 +190,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
         }
     }
 }
+```
 
 ### Altair GPCAM3 678
 ```json
@@ -218,7 +219,6 @@ The configuration format is JSON data.  The final item in any array or dictionar
 }
 ```
 
-```
 ## Altair Hypercam 178C
 ```json
 {
