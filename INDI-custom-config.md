@@ -190,6 +190,34 @@ The configuration format is JSON data.  The final item in any array or dictionar
         }
     }
 }
+
+### Altair GPCAM3 678
+```json
+{
+    "PROPERTIES": {},
+    "SWITCHES": {
+        "CCD_RESOLUTION": {
+            "on": [
+                "3840 x 2160"
+            ]
+        },
+        "TC_CONVERSION_GAIN": {
+            "on": [
+                "GAIN_HIGH"
+            ],
+            "off": [
+                "GAIN_LOW"
+            ]
+        },
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "INDI_RAW"
+            ]
+        }
+    }
+}
+```
+
 ```
 ## Altair Hypercam 178C
 ```json
