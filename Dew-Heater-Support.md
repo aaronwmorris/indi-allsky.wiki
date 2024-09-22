@@ -22,7 +22,9 @@ The PWM dew heater may be set to different power levels by utilizing the hardwar
 **The pins from a SBC cannot be used to directly drive a dew heater.  Trying to do so WILL damage your system.**
 
 ### Raspberry Pi 5
-PWM support is not quite working yet.
+~~PWM support is not quite working yet.~~
+
+PWM appears to be working as of Sept 2024.
 
 #### Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
 ```
