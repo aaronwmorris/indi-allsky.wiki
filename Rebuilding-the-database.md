@@ -52,6 +52,10 @@ _If you are using a libcamera type camera, the name should be something like `li
 
         ./allsky.py dbImportImages
 
+1. Recreate thumbnails
+
+        ./misc/create_thumbnails.py
+
 1. Import dark frames
 
         ./misc/import_darks_frames.py
