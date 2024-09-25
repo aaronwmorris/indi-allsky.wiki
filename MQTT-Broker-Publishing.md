@@ -21,6 +21,7 @@ The default base topic is `indi-allsky/`.  This can be overridden in the config 
 | indi-allsky/latest     | bytearray | Latest binary image |
 | indi-allsky/sqm        | float     | SQM value |
 | indi-allsky/stars      | int       | Number of stars detected |
+| indi-allsky/exp_date   | str       | Exposure date and time |
 | indi-allsky/exposure   | float     | Last camera exposure |
 | indi-allsky/bin        | int       | Camera bin value |
 | indi-allsky/temp       | float     | Last camera temperature reading |
