@@ -109,6 +109,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | VEML7700 | Light | Working |
 | BH1750   | Light | Working |
 | SI1145   | Light | Working |
+| LTR390   | Light | Untested |
 
 
 ### OpenWeather Map ###
@@ -312,13 +313,22 @@ The BH1750 has an i2c interface.  Default i2c address is `0x23`
 Returns 1 value:
 * `lux`
 
-### SI1145 Light Sensor
+### SI1145 UV Light Sensor
 The SI1145 has an i2c interface.  Default i2c address is `0x60`
 
-Returns 3 value:
+Returns 3 values:
 * `visible`
 * `ir`
 * `uv index`
+
+### LTR390 UV Light Sensor
+The LTR390 has an i2c interface.  Default i2c address is `0x53`
+
+Returns 4 values:
+* `uv`
+* `light`
+* `uv index`
+* `lux`
 
 ### Test Data Generator
 This simulates a sensor with 4 data points.  For development systems.
