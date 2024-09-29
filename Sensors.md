@@ -109,7 +109,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | VEML7700 | Light | Working |
 | BH1750   | Light | Working |
 | SI1145   | Light | Working |
-| LTR390   | Light | Untested |
+| LTR390   | Light | Working |
 
 
 ### OpenWeather Map ###
