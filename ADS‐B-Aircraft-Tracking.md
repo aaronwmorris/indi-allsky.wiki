@@ -17,3 +17,6 @@ sudo systemctl disable lighttpd
 ```
 
 dump1090-mutability installs lighttpd for the web server component, but Apache is already use for indi-allsky.  The Apache config for indi-allsky has some commented configuration to enable serving the aircraft.json file.  `/etc/apache2/sites-enabled/indi-allsky.conf`
+
+## Location Precision
+In order to accurately calculate the location of aircraft relative to your position, your latitude and longitude need to be defined with **at least 2 digits of precision**.  Three digits of precision is recommended.
