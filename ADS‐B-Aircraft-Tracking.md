@@ -10,6 +10,11 @@ sudo apt-get install dump1090-mutability
 # Indicate dump1090 should be started automatically at boot
 ```
 
+### Device permissions
+```
+sudo usermod -a -G plugdev dump1090
+```
+
 ### Web server
 If you operate the SDR on the same system as your allsky camera, you will need to disable lighttpd since Apache is already installed.
 ```
