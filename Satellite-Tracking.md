@@ -7,6 +7,7 @@ indi-allsky is able to track satellites and label which might be visible in your
 | title          | str          |            | Satellite name |
 | alt            | float        |            | Angular altitude |
 | az             | float        |            | Azimuth |
+| dir            | str          |            | Cardinal direction from observer |
 | elevation      | float        |            | Elevation (km) above sea level (WGS66) |
 | mag            | float        |            | Magnitude (max) |
 | sublat         | float        |            | Geocentric latitude |
