@@ -25,3 +25,20 @@ dump1090-mutability installs lighttpd for the web server component, but Apache i
 
 ## Location Precision
 In order to accurately calculate the location of aircraft relative to your position, your latitude and longitude need to be defined with **at least 2 digits of precision**.  Three digits of precision is recommended.
+
+## Label Variables
+| Name           | Type         | Add Date   | Info |
+| -------------- | ------------ | ---------- | ---- |
+| id             | str          |            | flight, squawk, or hex identifier.  This ensures a name is assigned to the aircraft. |
+| flight         | str          |            | flight id (may not be populated) |
+| squawk         | str          |            | Aircraft squawk (may not be populated) |
+| hex            | str          |            | ADS-B hex id |
+| latitude       | float        |            | Geocentric latitude |
+| longitude      | float        |            | Geocentric longitude |
+| elevation      | float        |            | Pressure altitude |
+| altitude       | float        |            | Alias of elevation |
+| distance       | float        |            | Ground distance (km) |
+| range          | float        |            | Range to aircraft (km) |
+| alt            | float        |            | Angular altitude |
+| az             | float        |            | Azimuth |
+| dir            | str          |            | Cardinal direction from observer |
