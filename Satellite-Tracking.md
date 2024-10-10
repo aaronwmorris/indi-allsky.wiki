@@ -1,7 +1,7 @@
 # Overview
 indi-allsky is able to track satellites and label which might be visible in your pictures.  Currently, only the [100 (or so) Brightest](https://celestrak.org/NORAD/elements/table.php?GROUP=visual&FORMAT=tle) list from CelesTrak is tracked.
 
-## Variables
+## Label Variables
 | Name           | Type         | Add Date   | Info |
 | -------------- | ------------ | ---------- | ---- |
 | title          | str          |            | Satellite name |
