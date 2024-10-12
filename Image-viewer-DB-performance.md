@@ -1,3 +1,8 @@
+# UPDATE
+Every since https://github.com/aaronwmorris/indi-allsky/pull/1488, the following index are no longer needed.
+
+
+# LEGACY
 indi-allsky already makes extensive use of database indexes for peformance, but even those sometimes have limits.
 
 
