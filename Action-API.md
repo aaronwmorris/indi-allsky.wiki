@@ -1,6 +1,8 @@
 # Overview
 The Action API allows you to control the behavior of indi-allsky via HTTP POST requests.
 
+Most actions are asynchronous, therefore, when the HTTP request is completed, that does not mean the action has fully completed.  The action may require 1-3 minutes to complete.
+
 ## Data format
 Data must be posted in JSON format with the username and password attributes
 
