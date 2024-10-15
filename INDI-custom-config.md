@@ -192,6 +192,30 @@ The configuration format is JSON data.  The final item in any array or dictionar
 }
 ```
 
+### IUC26000KPA
+```json
+{
+    "PROPERTIES": {},
+    "SWITCHES": {
+        "CCD_RESOLUTION": {
+            "on": [
+                "6224 x 4168"
+            ]
+        },
+        "TC_CONVERSION_GAIN": {
+            "on": [
+                "GAIN_HIGH"
+            ]
+        },
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "INDI_RAW"
+            ]
+        }
+    }
+}
+```
+
 ### Altair GPCAM3 678
 ```json
 {
