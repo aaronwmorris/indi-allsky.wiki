@@ -4,6 +4,11 @@ indi-allsky supports several views to redirect requests to the latest images or 
 ## Direct file redirects
 These redirect directly to the image or video file
 
+### Curl download example
+```
+curl -L -o "latest_$(date +%Y%m%d_%H%M%S).jpg" https://vm-debian12.local/indi-allsky/latestimage
+```
+
 ### Latest Image
 Redirects to latest timelapse image file
 * https://hostname.local/indi-allsky/latestimage
