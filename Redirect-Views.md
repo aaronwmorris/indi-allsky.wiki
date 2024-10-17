@@ -31,6 +31,13 @@ Redirects to latest panorama image file
         * `camera_id` - Camera ID
 
 
+### Latest RAW Image
+Redirects to latest RAW image file
+* https://hostname.local/indi-allsky/latestraw
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
+
 ### Latest Timelapse Video
 Redirects to latest timelapse video
 * https://hostname.local/indi-allsky/latesttimelapse
@@ -74,6 +81,12 @@ These redirect to the templated view for the media
 * https://hostname.local/indi-allsky/latestpanoramaview
     * Optional Parameters
         * `camera_id` - Camera ID
+
+### Latest RAW Image view
+* https://hostname.local/indi-allsky/latestrawview
+    * Optional Parameters
+        * `camera_id` - Camera ID
+
 
 ### Latest Timelapse Video view
 * https://hostname.local/indi-allsky/latesttimelapsewatch
