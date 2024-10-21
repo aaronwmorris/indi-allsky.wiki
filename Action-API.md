@@ -16,10 +16,10 @@ Data must be posted in JSON format with the username and password attributes
 ### curl example
 ```bash
 curl \
-  -k \
-  -i \
-  -H "Content-Type: application/json" \
-  -X POST \
+  --insecure \
+  --include \
+  --header "Content-Type: application/json" \
+  --request POST \
   --data '{"username": "foo", "password": "bar"}' \
   https://localhost/indi-allsky/action/pause
 ```
