@@ -27,6 +27,10 @@ https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#canon-resolu
     ```
     systemctl --user stop indi-allsky
     ```
+1. Enter the indi-allsky git checkout folder
+    ```
+    cd indi-allsky
+    ```
 1. Activate the indi-allsky python virtual environment
     ```
     source virtualenv/indi-allsky/bin/activate
