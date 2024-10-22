@@ -26,6 +26,15 @@ dump1090-mutability installs lighttpd for the web server component, but Apache i
 ## Location Precision
 In order to accurately calculate the location of aircraft relative to your position, your latitude and longitude need to be defined with **at least 2 digits of precision**.  Three digits of precision is recommended.
 
+## Testing ADS-B
+There is a test script will will execute the same code that indi-allsky utilizes so you do not have to start the program to validate the behavior.
+
+```
+source virtualenv/indi-allsky/bin/activate
+
+./misc/adsb_test.py
+```
+
 ## Label Variables
 | Name           | Type         | Add Date   | Info |
 | -------------- | ------------ | ---------- | ---- |
