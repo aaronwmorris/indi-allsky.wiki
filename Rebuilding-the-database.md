@@ -11,6 +11,9 @@ sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
 If the sqlite database becomes corrupted or you move the files to a new device, you can easily rebuild the sqlite DB.
 
 The import process will try to reimport all images, dark frames, timelapse videos, and keograms.
+1. Enter the indi-allsky git checkout folder
+
+        cd indi-allsky
 
 1. Activate virtualenv
 
