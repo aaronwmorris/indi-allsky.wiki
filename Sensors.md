@@ -284,6 +284,8 @@ Returns 2 values:
 ### MLX90640 Thermal Camera
 This MLX90640 has an i2c interface.  Default i2c address is `0x33`
 
+Thermal image is TBD.
+
 Returns 1 value:
 * `avg_temperature`
   
