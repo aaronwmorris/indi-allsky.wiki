@@ -104,6 +104,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | LM35 via ADS1015   | Temp | Untested |
 | LM35 via ADS1115   | Temp | Untested |
 | MLX90614 | Sky Temp | Working |
+| MLX90640 | Thermal Camera | Working |
 | TSL2561  | Light | Working |
 | TSL2591  | Light | Working |
 | VEML7700 | Light | Working |
@@ -279,6 +280,12 @@ Note:  My module was not detected with i2cdetect, but it still worked.
 Returns 2 values:
 * `temperature`
 * `sky_temperature`
+
+### MLX90640 Thermal Camera
+This MLX90640 has an i2c interface.  Default i2c address is `0x33`
+
+Returns 1 value:
+* `avg_temperature`
   
 ### TSL2561 Light Sensor
 The TSL2561 has an i2c interface.  Default i2c address is `0x39`
