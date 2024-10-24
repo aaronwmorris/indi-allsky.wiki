@@ -16,7 +16,7 @@ source virtualenv/indi-allsky/bin/activate
 
 pip uninstall RPi.GPIO rpi.lgpio
 
-pip install rpi.lgpio
+pip install --upgrade rpi.lgpio
 ```
 
 ## Sensor Units
