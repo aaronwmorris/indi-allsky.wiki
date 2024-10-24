@@ -36,7 +36,7 @@ pip install --upgrade rpi.lgpio
 ```
 
 ### System virtualenv
-If your virtualenv uses system python modules (like with indi_pylibcamera), it may be necessary to remove certain system python packages.  This is not normally required.
+If your virtualenv uses system python modules (like with indi_pylibcamera), it may be necessary to remove certain system python packages.  _This is not normally required._
 
 ```
 sudo apt-get remove python3-rpi.gpio python3-lgpio python3-gpiozero python3-pigpio
