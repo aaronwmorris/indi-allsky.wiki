@@ -424,6 +424,8 @@ indi-allsky has native support for controlling temperature, however, you can sti
 ```
 
 ## Webcam - IP Camera - Reolink
+_Note: It is not recommended to use indi_webcam_ccd to download images from an IP Webcam.  Please use the pyCurl Camera instead._
+
 ```json
 {
     "PROPERTIES": {},
