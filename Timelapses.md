@@ -24,7 +24,13 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 | 9152 x 6944 (64MP) | 16GB               |                       | 12.0GB                |
 
 ## Processors
-| Processor        | Note | 
-| ---------------- | ---- |
+| Processor        | Description | 
+| ---------------- | ----------- |
 | Standard         | No pre-processing is performed, images used as-is |
 | Wrapped Keogram  | The keogram for the time period is wrapped around the image circle |
+
+### Processor settings
+| Setting         | Description |
+| --------------- | ----------- |
+| Image Circle    | Size of the image circle for processing (Used by Wrapped Keogram) |
+| Keogram Ratio   | For the Wrapped Keogram, this is the ratio of the size of the keogram to the image circle.  0.15 = 15% |
