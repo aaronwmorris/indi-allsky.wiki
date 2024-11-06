@@ -23,14 +23,19 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 | 6224 x 4168 (26MP) | 8GB                |                       | 5.0GB                 |
 | 9152 x 6944 (64MP) | 16GB               |                       | 12.0GB                |
 
-## Processors
+## Pre-Processors
 | Processor        | Description | 
 | ---------------- | ----------- |
 | Standard         | No pre-processing is performed, images used as-is |
 | Wrapped Keogram  | The keogram for the time period is wrapped around the image circle |
 
-### Processor settings
+### Pre-Processor settings
 | Setting         | Description |
 | --------------- | ----------- |
 | Image Circle    | Size of the image circle for processing (Used by Wrapped Keogram) |
 | Keogram Ratio   | For the Wrapped Keogram, this is the ratio of the size of the keogram to the image circle.  0.15 = 15% |
+
+### Pre-Processing resources
+Pre-processors that process every image for a timelapse have to read each image, run the processing, and write new temporary images.  On a Raspberry Pi 3 system, processing averaged 1.5s per image for the wrapped keogram.  This would mean a 2000 image timelapse required 3000 seconds (50 minutes) of pre-processing time, in addition to the 15-30 minutes for building the timelapse from those images.
+
+Depending on the resolution of the camera, the temporary images may require 1-4GB of disk scratch space while the timelapse is generated.
