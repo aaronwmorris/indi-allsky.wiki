@@ -22,3 +22,9 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 | 4056 x 3040 (12MP) | 4GB                |                       | 2.5GB                 |
 | 6224 x 4168 (26MP) | 8GB                |                       | 5.0GB                 |
 | 9152 x 6944 (64MP) | 16GB               |                       | 12.0GB                |
+
+## Processors
+| Processor        | Note | 
+| ---------------- | ---- |
+| Standard         | No pre-processing is performed, images used as-is |
+| Wrapped Keogram  | The keogram for the time period is wrapped around the image circle |
