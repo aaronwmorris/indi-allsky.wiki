@@ -7,7 +7,6 @@
 1. Stop indi-allsky & gunicorn
 
         systemctl --user stop indi-allsky
-        systemctl --user stop gunicorn-indi-allsky
 
 1. Pull the latest changes via git
 
@@ -65,13 +64,9 @@ Note:  This does not upgrade Python modules.  If you have problems with modules,
 
         git pull origin main
 
-1. Stop gunicorn
-
-        systemctl --user stop gunicorn-indi-allsky
-
 1. Re-run setup.sh to configure system
 
-        ./misc/upgrade_web.sh
+        ./misc/web_only_setup.sh
 
 ## Docker upgrade path
 
