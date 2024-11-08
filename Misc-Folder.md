@@ -17,7 +17,7 @@ Contents of the misc/ folder in indi-allsky
 | setup_mosquitto.sh       | Install and basic etup for mosquitto MQTT broker |
 | setup_rtc_i2c.sh         | Setup of I2C real-time clock module |
 | setup_usb_automount.sh   | Setup of udisk2 automount for USB devices |
-| upgrade_web.sh           | Simplified setup.sh replacement for web-only installs of indi-allsky |
+| web_only_setup.sh        | Simplified setup.sh replacement for web-only installs of indi-allsky |
 | upload_sync.py           | Script to retry failed uploads |
 | usertool.py              | CLI user management tool for indi-allsky |
 | validate_db_entries.py   | Validates image and video files referenced in the database |
