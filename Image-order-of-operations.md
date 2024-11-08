@@ -29,6 +29,7 @@
 1. Logo overlay
 1. Scale image
 1. Fish-eye to Panorama
+1. Moon overlay
 1. Label image
     1. Orbs
     1. Cardinal Directions
