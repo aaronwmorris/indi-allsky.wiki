@@ -64,7 +64,7 @@ Note:  This does not upgrade Python modules.  If you have problems with modules,
 
         git pull origin main
 
-1. Re-run setup.sh to configure system
+1. Re-run web_only_setup.sh to configure system
 
         ./misc/web_only_setup.sh
 
