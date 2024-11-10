@@ -39,3 +39,5 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 Pre-processors that process every image for a timelapse have to read each image, run the processing, and write new temporary images.  On a Raspberry Pi 3 system, processing averaged 1.5s per image for the wrapped keogram.  This would mean a 2000 image timelapse required 3000 seconds (50 minutes) of pre-processing time, in addition to the 15-30 minutes for building the timelapse from those images.
 
 Depending on the resolution of the camera, the temporary images may require 1-4GB of disk scratch space while the timelapse is generated.
+
+If the processor expands the size of the image, it will require more memory.  Recommend 4GB of memory for pre-processors.
