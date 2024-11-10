@@ -27,11 +27,11 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 | Codec             | Notes |
 | ----------------- | ----- |
 | x264              |       |
-| x265 hevc         | Slower on SBCs like Raspberry Pi.  Greater memory usage.  HVEC supported by Firefox |
+| x265 hevc         | Slower on SBCs like Raspberry Pi.  Greater memory usage.  HVEC not widely supported by browsers |
 | webm              |       |
 | h264 OMX          | Limited to Raspberry Pi running 32-bit OS |
 | h264 v4l2m2m      | Raspberry Pi - Limited to 1920x1080.  Use Scaling |
-| h265 hvec v4l2m2m | Raspberry Pi - HVEC not supported by Firefox |
+| h265 hvec v4l2m2m | Raspberry Pi - HVEC not supported by most browsers |
 | h264 QSV          | Intel accelerated encoder |
 
 ### Intel QSV
