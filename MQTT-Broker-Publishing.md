@@ -28,6 +28,7 @@ The default base topic is `indi-allsky/`.  This can be overridden in the config 
 | indi-allsky/sunalt     | float     | Sun altitude |
 | indi-allsky/moonalt    | float     | Moon altiude |
 | indi-allsky/moonphase  | float     | Moon phase % |
+| indi-allsky/mooncycle  | float     | Moon cycle % |
 | indi-allsky/moonmode   | bool      | True if indi-allsky has detected moon mode |
 | indi-allsky/night      | bool      | True if indi-allsky is in night mode |
 | indi-allsky/latitude   | float     | Latitude |
