@@ -135,6 +135,7 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sun_alt        | float        |            | Sun altitude |
 | moon_alt       | float        |            | Moon altitude |
 | moon_phase     | float        |            | Moon phase percentage |
+| moon_cycle     | float        |            | Moon cycle percentage |
 | moon_up        | str          |            | Moon above horizon |
 | sun_moon_sep   | float        |            | Angular separation of sun and moon |
 | latitude       | float        |            | Latitude |
