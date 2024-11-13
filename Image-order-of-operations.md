@@ -39,10 +39,11 @@
 # History
 
 ## Nov 2024
-Add Moon Overlay
+* Add Moon Overlay
+* Fish-eye to Panorama before Logo overlay and Scale image
 
 ## Nov 2023
-Add cardinal directions
+* Add cardinal directions
 
 ## Oct 2023
-Moved star and line detection before rotation/flip/crop
+* Moved star and line detection before rotation/flip/crop
