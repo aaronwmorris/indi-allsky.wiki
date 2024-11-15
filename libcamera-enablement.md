@@ -28,7 +28,7 @@ Please read the instructions on the Waveshare site
 Camera auto-detection may not detect the camera.  You may need to manual load the overlay for your camera.
 
 ### IMX477
-Add to `/boot/config.txt`
+Add to `/boot/firmware/config.txt`
 ```
 dtoverlay=imx477
 # imx477 requires minimum 32MB of GPU memory
@@ -36,7 +36,7 @@ dtoverlay=imx477
 ```
 
 ### IMX378
-Add to `/boot/config.txt`
+Add to `/boot/firmware/config.txt`
 ```
 dtoverlay=imx378
 # imx378 requires minimum 32MB of GPU memory
@@ -44,7 +44,7 @@ dtoverlay=imx378
 ```
 
 ### IMX708
-Add to `/boot/config.txt`
+Add to `/boot/firmware/config.txt`
 ```
 dtoverlay=imx708
 # imx708 requires minimum 32MB of GPU memory
@@ -52,7 +52,7 @@ dtoverlay=imx708
 ```
 
 ### IMX462
-Add to `/boot/config.txt`
+Add to `/boot/firmware/config.txt`
 ```
 dtoverlay=imx462,clock-frequency=74250000
 # imx462 requires minimum 32MB of GPU memory
@@ -60,7 +60,7 @@ dtoverlay=imx462,clock-frequency=74250000
 ```
 
 ### IMX519
-Add to `/boot/config.txt`
+Add to `/boot/firmware/config.txt`
 ```
 dtoverlay=imx519
 # imx519 requires minimum 32MB of GPU memory
