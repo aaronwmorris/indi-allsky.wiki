@@ -1,6 +1,6 @@
 # General
 
-Create a script in /usr/local/bin
+Create a script in `/usr/local/bin`
 
 ## Raspberry Pi
 /usr/local/bin/disable_leds.sh
@@ -33,7 +33,7 @@ EOF
 ```
 
 ### Alternative
-Add the following parameters to `/boot/config.txt`
+Add the following parameters to `/boot/firmware/config.txt`
 
 Disable the PWR LED
 ```
