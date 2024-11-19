@@ -133,3 +133,6 @@ cd indi-allsky/
 5. Login to the indi-allsky web application
 https://hostname/
  * *Note: The web server is configured with a self-signed certificate.*
+
+6. On an internet-facing system, you now have the opportunity to setup proper signed certificate using [Lets Encrypt](https://letsencrypt.org/) or a similar service.  The certificate locations can be updated in the following location:
+ * `/etc/apache2/sites-enabled/indi-allsky.conf`
