@@ -354,7 +354,8 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 # indi_libcamera_ccd
-Disable AWB (not sure if this works)
+## Disable AWB
+(not sure if this works)
 ```json
 {
     "PROPERTIES" : {
@@ -364,6 +365,23 @@ Disable AWB (not sure if this works)
         }
     },
     "SWITCHES": {}
+}
+```
+
+# indi_pylibcamera
+## Enable AWB
+```json
+{
+    "SWITCHES": {
+        "CAMCTRL_AWBENABLE": {
+            "on": [
+                "INDI_ENABLED"
+            ],
+            "off": []
+        }
+    },
+    "PROPERTIES": {},
+    "TEXT": {}
 }
 ```
 
