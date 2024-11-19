@@ -105,3 +105,31 @@ The indi-allsky system consists of three services:
 | Capture    | indi-allsky          | Responsible for taking images, generating timelapses, and file transfers |
 | indiserver | indiserver           | Manages the camera hardware |
 | Web Server | gunicorn-indi-allsky | Web interface |
+
+
+## Web-only install
+The web-only install is intended for configuration to use the [SyncAPI](https://github.com/aaronwmorris/indi-allsky/wiki/SyncAPI-Setup) and no camera is directly connected.
+
+1. Install git
+```
+sudo apt-get install git
+```
+
+2. Clone the indi-allsky git repository
+```
+git clone https://github.com/aaronwmorris/indi-allsky.git
+```
+
+3. Navigate to the indi-allky sub-directory
+```
+cd indi-allsky/
+```
+
+4. Run setup.sh to install the indi-allsky system
+```
+./misc/web_only_setup.sh
+```
+
+5. Login to the indi-allsky web application
+https://hostname/
+ * *Note: The web server is configured with a self-signed certificate.*
