@@ -353,6 +353,20 @@ The configuration format is JSON data.  The final item in any array or dictionar
 }
 ```
 
+# indi_libcamera_ccd
+Disable AWB (not sure if this works)
+```json
+{
+    "PROPERTIES" : {
+        "Adjustments": {
+            "AwbRed" : 1,
+            "AwbBlue" : 1
+        }
+    },
+    "SWITCHES": {}
+}
+```
+
 # DSLR
 ## Canon resolution and RAW mode
 
@@ -383,6 +397,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 * Canon 450D: `FORMAT_7`
 * Canon 60D: `FORMAT_8`
 * Canon 6D: `FORMAT_8`
+
 
 ## CCD cooling
 indi-allsky has native support for controlling temperature, however, you can still control the rate of temperature change
