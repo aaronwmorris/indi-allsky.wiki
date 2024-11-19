@@ -40,6 +40,10 @@ source virtualenv/indi-allsky/bin/activate
 ./misc/adsb_test.py
 ```
 
+## aircraft.json URL variations
+* http://hostname/dump1090/data/aircraft.json
+* http://hostname/skyaware/data/aircraft.json
+
 ## Label Variables
 | Name           | Type         | Add Date   | Info |
 | -------------- | ------------ | ---------- | ---- |
