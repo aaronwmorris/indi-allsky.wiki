@@ -3,15 +3,21 @@ This page is dedicated to providing notice for security issues that affect indi-
 
 
 ## Recommended Distributions
-The following distributions are recommmended if you want to be fully security hardened:
+The following distributions are recommended if you want to be fully security hardened:
 * Debian 12
     * Raspberry Pi OS (bookworm)
 * Debian 11
     * Raspberry Pi OS (bullseye)
 * Ubuntu 24.04
 * Ubuntu 22.04
-* Ubuntu 20.04 (EOL April 2025)
 
+
+## Not recommended (but may work)
+* Ubuntu 20.04 (EOL April 2025)
+    * Default Python 3.8 EOL October 2024, however indi-allsky uses the included Python 3.9
+
+
+## Unsupported
 The following distributions cannot have all Python vulnerabilities fully resolved and should **NOT** be made Internet facing.  Hosting on a home network or behind a firewall should be relatively safe, though.
 * Debian 10
     * Raspberry Pi OS (buster)
