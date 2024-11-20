@@ -29,6 +29,7 @@
 1. Fish-eye to Panorama
 1. Logo overlay
 1. Scale image
+1. Image border
 1. Moon overlay
 1. Label image
     1. Orbs
@@ -39,6 +40,7 @@
 # History
 
 ## Nov 2024
+* Add Image border
 * Add Moon Overlay
 * Fish-eye to Panorama before Logo overlay and Scale image
 
