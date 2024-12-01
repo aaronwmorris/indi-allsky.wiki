@@ -137,6 +137,10 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sun_next_rise_h | float       | Nov 2024   | Next sunrise in hours |
 | sun_next_set   | str          | Nov 2024   | Next sunset time |
 | sun_next_set_h | float        | Nov 2024   | next sunset in hours |
+| sun_next_astro_twilight_rise   | str    | Nov 2024   | Next astro twilight (sunrise) time |
+| sun_next_astro_twilight_rise_h | float  | Nov 2024   | Next astro twilight (sunrise) in hours |
+| sun_next_astro_twilight_set    | str    | Nov 2024   | Next astro twilight (sunset) time |
+| sun_next_astro_twilight_set_h  | float  | Nov 2024   | next astro twilight (sunset) in hours |
 | moon_alt       | float        |            | Moon altitude |
 | moon_phase     | float        |            | Moon phase percentage |
 | moon_cycle     | float        |            | Moon cycle percentage |
