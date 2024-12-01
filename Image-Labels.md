@@ -133,10 +133,14 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | ovation_max    | int          |            | Percentage chance of aurora visibility |
 | smoke_rating   | str          |            | Smoke rating for your location NOAA *(North America only)* |
 | sun_alt        | float        |            | Sun altitude |
+| sun_next_rise  | str          | Nov 2024   | Next sunrise time |
+| sun_next_set   | str          | Nov 2024   | Next sunset time |
 | moon_alt       | float        |            | Moon altitude |
 | moon_phase     | float        |            | Moon phase percentage |
 | moon_cycle     | float        |            | Moon cycle percentage |
 | moon_up        | str          |            | Moon above horizon |
+| moon_next_rise | str          | Nov 2024   | Next moon-rise time |
+| moon_next_set  | str          | Nov 2024   | Next moon-set time |
 | sun_moon_sep   | float        |            | Angular separation of sun and moon |
 | latitude       | float        |            | Latitude |
 | longitude      | float        |            | Longitude |
