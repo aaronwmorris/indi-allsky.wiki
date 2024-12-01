@@ -35,6 +35,10 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | sun_dir        | str          |            | Sun direction (arrow) |
 | sun_next_rise  | str          | Nov 2024   | Next sunrise time |
 | sun_next_set   | str          | Nov 2024   | Next sunset time |
+| sun_next_astro_twilight_rise   | str    | Nov 2024   | Next astro twilight (sunrise) time |
+| sun_next_astro_twilight_rise_h | float  | Nov 2024   | Next astro twilight (sunrise) in hours |
+| sun_next_astro_twilight_set    | str    | Nov 2024   | Next astro twilight (sunset) time |
+| sun_next_astro_twilight_set_h  | float  | Nov 2024   | next astro twilight (sunset) in hours |
 | moon_alt       | float        |            | Moon Altitude |
 | moon_dir       | str          |            | Moon direction (arrow) |
 | moon_phase_str | str          |            | Moon phase string (Waxing/Waning) |
