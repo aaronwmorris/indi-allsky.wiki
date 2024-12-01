@@ -34,7 +34,9 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | sun_alt        | float        |            | Sun Altitude |
 | sun_dir        | str          |            | Sun direction (arrow) |
 | sun_next_rise  | str          | Nov 2024   | Next sunrise time |
+| sun_next_rise_h | float       | Nov 2024   | Next sunrise in hours |
 | sun_next_set   | str          | Nov 2024   | Next sunset time |
+| sun_next_set_h | float        | Nov 2024   | next sunset in hours |
 | sun_next_astro_twilight_rise   | str    | Nov 2024   | Next astro twilight (sunrise) time |
 | sun_next_astro_twilight_rise_h | float  | Nov 2024   | Next astro twilight (sunrise) in hours |
 | sun_next_astro_twilight_set    | str    | Nov 2024   | Next astro twilight (sunset) time |
@@ -46,7 +48,9 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | moon_phase     | float        |            | Moon phase (percentage) |
 | moon_cycle_percent | float    |            | Current moon cycle percentage |
 | moon_next_rise | str          | Nov 2024   | Next moon-rise time |
+| moon_next_rise_h | float      | Nov 2024   | Next moon-rise in hours |
 | moon_next_set  | str          | Nov 2024   | next moon-set time |
+| moon_next_set_h | float       | Nov 2024   | Next moon-set in hours |
 | smoke_rating   | str          |            | Smoke rating |
 | smoke_rating_status | str     |            | Smoke rating data status (will indicate if data is old) |
 | kpindex        | float        |            | K-P Index |
