@@ -33,12 +33,16 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | mode           | str          |            | Mode (Day/Night) |
 | sun_alt        | float        |            | Sun Altitude |
 | sun_dir        | str          |            | Sun direction (arrow) |
+| sun_next_rise  | str          | Nov 2024   | Next sunrise time |
+| sun_next_set   | str          | Nov 2024   | Next sunset time |
 | moon_alt       | float        |            | Moon Altitude |
 | moon_dir       | str          |            | Moon direction (arrow) |
 | moon_phase_str | str          |            | Moon phase string (Waxing/Waning) |
 | moon_glyph     | str          |            | Moon glyph HTML character |
 | moon_phase     | float        |            | Moon phase (percentage) |
 | moon_cycle_percent | float    |            | Current moon cycle percentage |
+| moon_next_rise | str          | Nov 2024   | Next moon-rise time |
+| moon_next_set  | str          | Nov 2024   | next moon-set time |
 | smoke_rating   | str          |            | Smoke rating |
 | smoke_rating_status | str     |            | Smoke rating data status (will indicate if data is old) |
 | kpindex        | float        |            | K-P Index |
