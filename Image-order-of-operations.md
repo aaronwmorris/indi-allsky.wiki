@@ -2,10 +2,10 @@
 1. Dark frame calibration
 1. Save FITS
 1. Calculate jSQM
-1. Stack
 1. Debayer
-1. Save RAW (non-stacked)
 1. Calculate ADU
+1. Stack
+1. Save RAW (non-stacked)
 1. Stretch (16-bit)
 1. 16-bit Contrast enhance (CLAHE)
 1. Downsample to 8-bit
