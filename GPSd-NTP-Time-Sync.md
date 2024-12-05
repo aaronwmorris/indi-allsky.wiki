@@ -10,6 +10,9 @@ Ensure your GPS adapter is plugged in.
 ./misc/setup_gpsd.sh
 ```
 
+# Optional
+Install ntpsec if you want to perform time synchronization using GPS.
+
 ## Install ntpsec
 ```
 sudo apt-get install ntpsec
