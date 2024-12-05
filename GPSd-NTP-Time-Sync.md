@@ -27,6 +27,10 @@ Add the following to `/etc/ntpsec/ntp.conf`
 server 127.127.28.0 minpoll 4 maxpoll 4 prefer
 fudge 127.127.28.0 refid GPS stratum 1
 
+### PPS Kernel mode
+#server 127.127.22.0 minpoll 4 maxpoll 4
+#fudge 127.127.22.0 flag3 1 refid PPS
+
 ### Uncomment if not connected to Internet.  ntp normally requires multiple time sources.
 ### If you only have GPS connectivity, you must reduce the minimum number of sane time sources to 1.
 #tos minclock 1 minsane 1
