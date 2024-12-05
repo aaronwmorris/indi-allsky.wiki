@@ -38,6 +38,8 @@
 1. Save image
 
 # History
+## Dec 2024
+* Perform debayer before stacking
 
 ## Nov 2024
 * Add Image border
