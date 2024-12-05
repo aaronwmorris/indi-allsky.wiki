@@ -23,11 +23,12 @@ sudo apt-get install ntpsec
 Add the following to `/etc/ntpsec/ntp.conf`
 
 ```
-# The magic pseudo-IP address 127.127.28.0 identifies unit 0 of the ntpd shared-memory driver (NTP0)
+### The magic pseudo-IP address 127.127.28.0 identifies unit 0 of the ntpd shared-memory driver (NTP0)
 server 127.127.28.0 minpoll 4 maxpoll 4 prefer
 fudge 127.127.28.0 refid GPS stratum 1
 
-# Uncomment if not connected to internet
+### Uncomment if not connected to Internet.  ntp normally requires multiple time sources.
+### If you only have GPS connectivity, you must reduce the minimum number of sane time sources to 1.
 #tos minclock 1 minsane 1
 ```
 
