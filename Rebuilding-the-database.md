@@ -9,9 +9,9 @@ sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
 
 ## MySQL/MariaDB Integrity Check
 ```
-sudo mysqlcheck -u root --analyze
+sudo mysqlcheck -u root indi_allsky --analyze
 
-sudo mysqlcheck -u root --repair
+sudo mysqlcheck -u root indi_allsky --repair
 ```
 
 
