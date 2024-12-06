@@ -7,6 +7,14 @@ If the database has become corrupted, try to run an integrity check.  A common e
 sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
 ```
 
+## MySQL/MariaDB Integrity Check
+```
+sudo mysqlcheck -u root --analyze
+
+sudo mysqlcheck -u root --repair
+```
+
+
 ## Rebuild
 If the sqlite database becomes corrupted or you move the files to a new device, you can easily rebuild the sqlite DB.
 
