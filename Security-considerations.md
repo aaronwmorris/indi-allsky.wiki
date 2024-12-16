@@ -9,6 +9,9 @@ I have tried to take security considerations as a first class design principle. 
 * The user used will be added as a member of the following groups for device access:
     * `video` - Access to web cameras
     * `dialout` - Access to serial ports
+    * `gpio` - Access to GPIO pins
+    * `i2c` - Access to I2C bus (sensors)
+    * `spi` - Access to SPI bus (sensors)
 
 # Privileged Access
 The indi-allsky OS user is assigned the following designated privileged actions:
