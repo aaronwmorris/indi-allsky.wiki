@@ -28,7 +28,7 @@ On the remote indi-allsky server, after the web server is deployed, generate an 
 
         source virtualenv/indi-allsky/bin/activate
         
-        $ ./misc/usertool.py adduser -u foobar123
+        $ ./misc/usertool.py adduser -u syncuser
         Password (not echoed):
         Password (again):
         Name: SyncAPI user
@@ -36,11 +36,11 @@ On the remote indi-allsky server, after the web server is deployed, generate an 
 
 * Set admin
 
-        $ ./misc/usertool.py setadmin -u foobar123
+        $ ./misc/usertool.py setadmin -u syncuser
 
 * Generate API key
 
-        $ ./misc/usertool.py genapikey -u foobar123
+        $ ./misc/usertool.py genapikey -u syncuser
 
         API key: 00000000000000000000000000000000000000000000000000
 
