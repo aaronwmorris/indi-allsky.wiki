@@ -3,6 +3,8 @@
 ## docker compose v2
 Please ensure you have the latest docker packages installed from the Docker site.  The docker build for indi-allsky requires docker compose v2.
 
+Do **NOT** use the `docker-compose` syntax (with the dash) which implies docker compose v1.  Docker compose v2 uses `docker compose`.
+
 
 ### Platforms
 * x86_64
