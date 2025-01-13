@@ -44,6 +44,6 @@ Utilize a memory backed filesystem for /tmp to reduce writes
 ```
 # /etc/fstab
 ...
-tmpfs /tmp tmpfs defaults,nosuid,size=256m 0 0
+tmpfs /tmp tmpfs defaults,nosuid,size=512m 0 0
 ...
 ```
