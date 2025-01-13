@@ -197,7 +197,11 @@ The configuration format is JSON data.  The final item in any array or dictionar
 #### Night (HCG)
 ```json
 {
-    "PROPERTIES": {},
+    "PROPERTIES": {
+        "CCD_CONTROLS": {
+            "Speed": 9
+        }
+    },
     "SWITCHES": {
         "CCD_RESOLUTION": {
             "on": [
@@ -221,7 +225,11 @@ The configuration format is JSON data.  The final item in any array or dictionar
 #### Day (LCG)
 ```json
 {
-    "PROPERTIES": {},
+    "PROPERTIES": {
+        "CCD_CONTROLS": {
+            "Speed": 9
+        }
+    },
     "SWITCHES": {
         "CCD_RESOLUTION": {
             "on": [
