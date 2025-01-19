@@ -77,7 +77,7 @@ cd indi-allsky/
 ```
 ./misc/indiserver_only_setup.sh
 ```
-_The setup.sh script will tell you if you are required to build the INDI software (documented below)_
+_The setup script will tell you if you are required to build the INDI software (documented below)_
 
 
 ### Manual operation
