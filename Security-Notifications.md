@@ -7,7 +7,9 @@ The following distributions are recommended if you want to be fully security har
 * Debian 12
     * Raspberry Pi OS (bookworm)
 * Ubuntu 24.04
+    * Stellarmate OS 1.8.x (beta)
 * Ubuntu 22.04
+    * Stellarmate OS 1.8.x
 
 
 ## Not recommended (but may work)
