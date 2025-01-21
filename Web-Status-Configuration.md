@@ -34,6 +34,8 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | elevation      | int          |            | Elevation |
 | sidereal_time  | str          |            | Local Sidereal time |
 | mode           | str          |            | Mode (Day/Night) |
+| mode_next_change   | str      | Jan 2025   | Next mode change |
+| mode_next_change_h | float    | Jan 2025   | Next mode change (hours) |  
 | sun_alt        | float        |            | Sun Altitude |
 | sun_dir        | str          |            | Sun direction (arrow) |
 | sun_next_rise  | str          | Nov 2024   | Next sunrise time |
