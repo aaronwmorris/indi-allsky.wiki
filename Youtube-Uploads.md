@@ -26,6 +26,7 @@
         * Create
         * Download JSON credentials
 * In the Config tab in indi-allsky, add the file location to the client-secrets.json file.
+    * The file must be on the filesystem of the indi-allsky server
 * Save config
 * Click `Authorize` button to start the OAuth2 process.  You will have to select your Youtube account and sign-in to authorize indi-allsky to upload to your Youtube account.  You may have to approve the Multi-factor requests on your mobile device as well.
     * Assuming everything is setup correctly, you will see a very scary warning because your Google Cloud Platform application is not approved.  Click `Advanced` and proceed with the approval.
