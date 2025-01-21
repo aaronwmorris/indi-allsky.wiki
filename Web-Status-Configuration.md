@@ -13,9 +13,8 @@ Status: {status:s}
 Lat: {latitude:0.1f}/Long: {longitude:0.1f}
 Sidereal: {sidereal_time:s}
 Mode: {mode:s}
+Next change: {mode_next_change:s} [{mode_next_change_h:0.1f}h]
 Sun: {sun_alt:0.1f}&deg; {sun_dir:s}
-Twilight Rise: {sun_next_astro_twilight_rise:s} [{sun_next_astro_twilight_rise_h:0.1f}h]
-Twilight Set: {sun_next_astro_twilight_set:s} [{sun_next_astro_twilight_set_h:0.1f}h]
 Moon: {moon_alt:0.1f}&deg; {moon_dir:s}
 Rise: {moon_next_rise:s} [{moon_next_rise_h:0.1f}h]
 Set: {moon_next_set:s} [{moon_next_set_h:0.1f}h]
