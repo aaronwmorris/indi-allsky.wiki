@@ -168,7 +168,9 @@ The Astrospheric API may be used to query weather conditions.  This is not a phy
 
 https://www.astrospheric.com/
 
-The API is queried every 30 minutes, therefore there should be no more than 48 (automated) queries per day.
+The API is queried every 120 minutes, therefore there should be no more than 12 (automated) queries per day.
+
+_Note: As of January 2025, users are granted 100 API credits per day and each call to the API incurs a cost of 5 credits._
 
 Returns 5 values:
 * `temperature`
