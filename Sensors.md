@@ -87,6 +87,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | -------- | ----- | ------ |
 | OpenWeather Map API | Temp | Working |
 | Weather Underground API | Temp | Working |
+| Astrospheric API | Temp | Working |
 | MQTT Broker |    | Working |
 | DS18x20  | Temp  | Working |
 | DHT11    | Temp  | Working |
@@ -129,6 +130,12 @@ Returns 9 values:
 * `1h rain`
 * `1h snow`
 
+Additional values:
+* `dew point`
+* `frost point`
+* `heat index`
+* `wind direction`
+
 ### Weather Underground ###
 The Weather Underground API may be used to query weather conditions.  This is not a physical sensor, but data is returned for your local weather conditions based on a given Station ID.
 
@@ -145,6 +152,29 @@ Returns 8 values:
 * `total rain`
 * `solar radiation`
 * `uv`
+
+Additional values:
+* `dew point`
+* `frost point`
+* `heat index`
+* `wind direction`
+
+### Astrospheric ###
+The Astrospheric API may be used to query weather conditions.  This is not a physical sensor, but data is returned for your local weather conditions based on a given Latitude/Longitude.
+
+The API is queried every 30 minutes, therefore there should be no more than 48 (automated) queries per day.
+
+Returns 5 values:
+* `temperature`
+* `atmospheric seeing`
+* `atmospheric transparency`
+* `clouds percent`
+* `wind speed`
+
+Additional values:
+* `dew point`
+* `frost point`
+* `wind direction`
 
 
 ### MQTT Broker Sensor ###
