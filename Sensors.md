@@ -117,6 +117,8 @@ dtoverlay=w1-gpio,gpiopin=5
 ### OpenWeather Map ###
 The OpenWeather Map API may be used to query local weather conditions for your location.  This is not a physical sensor, but data is returned for your local weather conditions based on longitude and latitude.
 
+https://openweathermap.org/api
+
 The API is queried every 5 minutes, therefore there should be no more than 288 (automated) queries per day.
 
 Returns 9 values:
@@ -138,6 +140,8 @@ Additional values:
 
 ### Weather Underground ###
 The Weather Underground API may be used to query weather conditions.  This is not a physical sensor, but data is returned for your local weather conditions based on a given Station ID.
+
+https://www.wunderground.com/
 
 The API is queried every 5 minutes, therefore there should be no more than 288 (automated) queries per day.
 
@@ -161,6 +165,8 @@ Additional values:
 
 ### Astrospheric ###
 The Astrospheric API may be used to query weather conditions.  This is not a physical sensor, but data is returned for your local weather conditions based on a given Latitude/Longitude.
+
+https://www.astrospheric.com/
 
 The API is queried every 30 minutes, therefore there should be no more than 48 (automated) queries per day.
 
