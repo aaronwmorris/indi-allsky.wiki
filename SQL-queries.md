@@ -19,7 +19,7 @@ sqlite> UPDATE camera SET hidden=1 WHERE id=1;
 ```
 
 ## Use Non-Local Images S3 with SyncAPI
-If you are uploading images to S3, you can configure the web interface to serve images from S3 on the remote syncapi server.
+If you are uploading images to S3, you can configure the web interface to serve images from S3 on the **REMOTE** SyncAPI server.  (This is not necessary on the local server)
 ```
 sqlite> SELECT id, name, friendlyName, web_nonlocal_images, web_local_images_admin FROM camera;
 +----+------------------+--------------+---------------------+------------------------+
