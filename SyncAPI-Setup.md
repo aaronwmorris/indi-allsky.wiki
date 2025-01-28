@@ -65,6 +65,31 @@ As of March 2023, for SyncAPI, the timestamps of assets are remapped to the loca
 All time calculations for the web interface are offset based on the camera timezone.  If it is currently 6:00am EST, "now" for a camera in located in PST will be 3:00am.
 
 
+# S3 and SyncAPI integration
+## Use Non-Local Images S3
+If you are uploading images to S3, you can configure the web interface to serve images from S3 on the **REMOTE** SyncAPI server.  (This is not necessary on the local server)
+```
+sqlite3 -table -header /var/lib/indi-allsky/indi-allsky.sqlite
+
+sqlite> SELECT id, name, friendlyName, web_nonlocal_images, web_local_images_admin FROM camera;
++----+------------------+--------------+---------------------+------------------------+
+| id |       name       | friendlyName | web_nonlocal_images | web_local_images_admin |
++----+------------------+--------------+---------------------+------------------------+
+| 1  | CCD Simulator    |              | 0                   | 0                      |
+| 2  | ZWO CCD ASI290MM |              | 0                   | 0                      |
++----+------------------+--------------+---------------------+------------------------+
+
+sqlite> UPDATE camera SET web_nonlocal_images=1 WHERE id=1;
+```
+
+### (Optional) Admin local images
+If you want to serve local images on admin networks (but serve S3 from non-admin networks) when uploading to S3
+```
+sqlite> UPDATE camera SET web_nonlocal_images=1 WHERE id=1;
+sqlite> UPDATE camera SET web_local_images_admin=1 WHERE id=1;
+```
+
+
 # API Overview
 
 The SyncAPI is roughly idiomatic with a standard REST API, however there are some deviations.
@@ -75,7 +100,7 @@ Images and videos have two components that are required for uploads:
 
 Normally, in a REST service, data is added using a JSON request, however in order to minimize the number of calls required to upload a file, the POST, PUT, and DELETE methods are implemented as a `multipart/form-data` form upload.  The metadata and media file are uploaded as two separate file objects and processed in the same request.
 
-## Endpoints:
+## Endpoints
 | Type             | Endpoint                | Note |
 | ---------------- | ----------------------- | ---- |
 | CAMERA           | sync/v1/camera          |      |
