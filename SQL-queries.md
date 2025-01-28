@@ -21,13 +21,13 @@ sqlite> UPDATE camera SET hidden=1 WHERE id=1;
 ## Use Non-Local Images S3
 If you are uploading images to S3, you can configure a 
 ```
-sqlite> SELECT id, name, friendlyName, hidden FROM camera;
-+----+------------------+--------------+--------+
-| id |       name       | friendlyName | hidden |
-+----+------------------+--------------+--------+
-| 1  | CCD Simulator    |              | 0      |
-| 2  | ZWO CCD ASI290MM |              | 0      |
-+----+------------------+--------------+--------+
+sqlite> SELECT id, name, friendlyName, web_nonlocal_images, web_local_images_admin FROM camera;
++----+------------------+--------------+---------------------+------------------------+
+| id |       name       | friendlyName | web_nonlocal_images | web_local_images_admin |
++----+------------------+--------------+---------------------+------------------------+
+| 1  | CCD Simulator    |              | 0                   | 0                      |
+| 2  | ZWO CCD ASI290MM |              | 0                   | 0                      |
++----+------------------+--------------+---------------------+------------------------+
 
 sqlite> UPDATE camera SET web_nonlocal_images=1 WHERE id=1;
 ```
