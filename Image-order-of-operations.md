@@ -31,6 +31,7 @@
 1. Scale image
 1. Image border
 1. Moon overlay
+1. Lightgraph overlay
 1. Label image
     1. Orbs
     1. Cardinal Directions
@@ -38,6 +39,9 @@
 1. Save image
 
 # History
+## Jan 2025
+* Add Lightgraph Overlay
+
 ## Dec 2024
 * Perform debayer before stacking
 
