@@ -67,7 +67,7 @@ All time calculations for the web interface are offset based on the camera timez
 
 # S3 and SyncAPI integration
 ## Use Non-Local Images S3
-If you are uploading images to S3, you can configure the web interface to serve images from S3 on the **REMOTE** SyncAPI server.  (This is not necessary on the local server)
+If you are uploading images to S3, you can configure the web interface to serve images from S3 on the **REMOTE** SyncAPI server.  (This is not necessary on the local server since the related settings are used from the Config Admin tab)
 ```
 sqlite3 -table -header /var/lib/indi-allsky/indi-allsky.sqlite
 
