@@ -95,6 +95,8 @@ dtoverlay=w1-gpio,gpiopin=5
 | DHT22    | Temp  | Working |
 | SHT3x    | Temp  | Working |
 | SHT4x    | Temp  | Working |
+| HTU21D   | Temp  | Not tested |
+| HTU31D   | Temp  | Not tested |
 | AHT10/20 | Temp  | Working |
 | BMP180   | Temp  | Working |
 | BMP/BME280 | Temp  | Working - BMP modules do not report humidity |
@@ -282,6 +284,20 @@ Returns 2 values
 
 ### SHT40/41/45 Temperature Sensor
 The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
+
+Returns 2 values
+* `temperature`
+* `humidity`
+
+### HTU21D Temperature Sensor
+The HTU21D has an i2c interface. Default I2C address is `0x40`.
+
+Returns 2 values
+* `temperature`
+* `humidity`
+
+### HTU31D Temperature Sensor
+The HTU31D has an i2c interface. Common I2C addresses are `0x40` and `0x41`.
 
 Returns 2 values
 * `temperature`
