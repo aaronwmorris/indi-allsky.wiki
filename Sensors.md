@@ -271,6 +271,8 @@ Returns 4 values:
 ### Si7021 Temperature Sensor
 The Si7021 has an i2c interface.  Default I2C address is `0x40`.
 
+An internal heater is available for high humidity environments.
+
 Returns 2 values
 * `temperature`
 * `humidity`
