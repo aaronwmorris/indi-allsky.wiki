@@ -199,3 +199,13 @@ It is strongly encouraged to use an SBC with 64-bit ARM support and 2+ GB of RAM
 Unfortunately, **the Raspberry PI camera modules will only work with Raspberry Pi hardware**.  Dedicated astronomy planetary/deep-sky cameras all work great with alternate hardware.
 ***
 </details>
+
+<details>
+  <summary>TJs Allsky's images from the HQ camera look better than indi-allsky</summary>
+
+***
+indi-allsky consumes RAW/DNG data by default.  RAW data is generally unprocessed, it is literally the raw data from the image sensor.  Most image software performs optimization/processing on the images before presenting it to the user and this is also true of libcamera.  Processing usually includes debayering, white balance, color corrections, etc.  When you deal with RAW data, all of this must be done manually.
+
+TJ's Allsky ingests JPEG data from libcamera and libcamera performs more processing by default on the JPEG output.  You should be able to get the same output from indi-allsky if you switch the libcamera configuration to provide JPEG data instead of DNG data.
+***
+</details>
