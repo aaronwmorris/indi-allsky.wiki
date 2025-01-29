@@ -278,12 +278,16 @@ Returns 2 values
 ### SHT3x Temperature Sensor
 The SHT3x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 
+An internal heater is available for high humidity environments.
+
 Returns 2 values
 * `temperature`
 * `humidity`
 
 ### SHT40/41/45 Temperature Sensor
 The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
+
+An internal heater is available for high humidity environments.
 
 Returns 2 values
 * `temperature`
@@ -298,6 +302,8 @@ Returns 2 values
 
 ### HTU31D Temperature Sensor
 The HTU31D has an i2c interface. Common I2C addresses are `0x40` and `0x41`.
+
+An internal heater is available for high humidity environments.
 
 Returns 2 values
 * `temperature`
