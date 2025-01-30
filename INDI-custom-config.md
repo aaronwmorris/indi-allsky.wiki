@@ -64,6 +64,28 @@ The configuration format is JSON data.  The final item in any array or dictionar
     "SWITCHES" : {}
 }
 ```
+## Fix ASI120 black bands
+* https://bbs.zwoastro.com/d/11923-firmware-bug-asi120mm-mini
+
+```json
+{
+    "PROPERTIES": {
+      "CCD_CONTROLS": {
+        "BandWidth": 100
+      }
+    },
+    "SWITCHES": {
+      "CCD_VIDEO_FORMAT": {
+        "on": [
+          "ASI_IMG_RAW16"
+        ],
+        "off": [
+          "ASI_IMG_RAW8"
+        ]
+      }
+    }
+}
+```
 
 # Svbony
 ## Svbony sv305 16-bit mode (INDI 2.0.4)
