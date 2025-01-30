@@ -86,6 +86,12 @@ MARIADB_USER=indi_allsky_own
 MARIADB_PASSWORD=randomlygeneratedpassword
 ```
 
+### Update camera driver
+If you have a ZWO camera, change the driver to the following
+```
+INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
+```
+
 ### Build containers
 
 ```
