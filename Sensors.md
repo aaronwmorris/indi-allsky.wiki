@@ -93,15 +93,15 @@ dtoverlay=w1-gpio,gpiopin=5
 | DHT11    | Temp  | Working |
 | DHT21    | Temp  | My sample did not work |
 | DHT22    | Temp  | Working |
-| SHT3x    | Temp  | Working |
-| SHT4x    | Temp  | Working |
-| HTU21D   | Temp  | Not tested |
-| HTU31D   | Temp  | Not tested |
+| SHT3x    | Temp  | Working - Heater untested |
+| SHT4x    | Temp  | Working - Heater untested |
+| HTU21D   | Temp  | Working |
+| HTU31D   | Temp  | Not tested - Heater untested |
 | AHT10/20 | Temp  | Working |
 | BMP180   | Temp  | Working |
 | BMP/BME280 | Temp  | Working - BMP modules do not report humidity |
 | BME680   | Temp  | Working |
-| Si7021   | Temp  | Working |
+| Si7021   | Temp  | Working - Heater untested |
 | TMP36 via ADS1015  | Temp | Working |
 | TMP36 via ADS1115  | Temp | Untested |
 | LM35 via ADS1015   | Temp | Untested |
