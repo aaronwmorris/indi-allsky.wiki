@@ -385,7 +385,6 @@ The configuration format is JSON data.  The final item in any array or dictionar
 
 # indi_libcamera_ccd
 ## Disable AWB
-(not sure if this works)
 ```json
 {
     "PROPERTIES" : {
@@ -395,6 +394,20 @@ The configuration format is JSON data.  The final item in any array or dictionar
         }
     },
     "SWITCHES": {}
+}
+```
+
+## Enable JPEG mode
+```json
+{
+    "SWITCHES": {
+        "CCD_CAPTURE_FORMAT": {
+            "on": ["JPG"],
+            "off": ["DNG"]
+        }
+    },
+    "PROPERTIES": {},
+    "TEXT": {}
 }
 ```
 
