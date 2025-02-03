@@ -217,8 +217,8 @@ Returns 2 values: `temperature` and `pressure` (hPa)
 | --- | ---- | ---- |
 | VCC |      | 5v on 5 pin sensors, 3.3v on 4 pin modules |
 | GND |      |      |
-| SLC | SLC  | Raspi pin 2 |
-| SDA | SDA  | Raspi pin 3 |
+| SLC | SLC  | Raspi pin 5 (GPIO 3) |
+| SDA | SDA  | Raspi pin 3 (GPIO 2) |
 | 3.3 |      | Not available on 4 pin modules |
 
 ### BMP/BME280 Temperature Sensor
@@ -233,10 +233,10 @@ Returns 3 values:
 | --- | ---- | ---- | ---- |
 | VCC |      |      | Usually 3.3v |
 | GND |      |      |      |
-| SLC | SLC  | SCLK | I2C - Raspi pin 2<br>SPI - Raspi pin 23 (SCLK) |
-| SDA | SDA  | MISO | I2C - Raspi pin 3<br>SPI - Raspi pin 19 (MOSI) |
+| SLC | SLC  | SCLK | I2C - Raspi pin 5 (GPIO 3)<br>SPI - Raspi pin 23 (SCLK) (GPIO 11) |
+| SDA | SDA  | MISO | I2C - Raspi pin 3 (GPIO 2)<br>SPI - Raspi pin 19 (MOSI) (GPIO 10) |
 | CSB |      | CS   | SPI - Any GPIO pin |
-| SDO |      | MOSI | SPI - Raspi pin 21 (MISO) |
+| SDO |      | MOSI | SPI - Raspi pin 21 (MISO) (GPIO 9) |
 
 #### BMP280
 BMP280 does not support humidity measurements.  Chip ID `0x58`.  **Without the humidity measurement, dew point calculations will not be available.**
@@ -260,9 +260,9 @@ Returns 4 values:
 | --- | ---- | ---- | ---- |
 | VCC |      |      | Usually 3.3v |
 | GND |      |      |      |
-| SLC | SLC  | SCLK | I2C - Raspi pin 2<br>SPI - Raspi pin 23 (SCLK) |
-| SDA | SDA  | MISO | I2C - Raspi pin 3<br>SPI - Raspi pin 19 (MOSI) |
-| SDO |      | MOSI | SPI - Raspi pin 21 (MISO) |
+| SLC | SLC  | SCLK | I2C - Raspi pin 5 (GPIO 3)<br>SPI - Raspi pin 23 (SCLK) (GPIO 11)|
+| SDA | SDA  | MISO | I2C - Raspi pin 3 (GPIO 2)<br>SPI - Raspi pin 19 (MOSI) (GPIO 10)|
+| SDO |      | MOSI | SPI - Raspi pin 21 (MISO) (GPIO 9)|
 | CSB |      | CS   | SPI - Any GPIO pin |
 
 #### BME680 notes
