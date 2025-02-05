@@ -129,10 +129,6 @@ There is no hard requirement specifically for the libcamera supported cameras to
 You may also utilize the GPSd integration with INDI if you have a GPS adapter.
 
 If you know you will not be using an astronomy camera, you can skip building the INDI 3rd party drivers.
-
-```
-BUILD_INDI_3RDPARTY=false ./misc/build_indi.sh
-```
 ***
 </details>
 
