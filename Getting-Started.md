@@ -5,7 +5,7 @@ indi-allsky has a significant set of library requirements.  Not every package th
 | Platform        | Recommendation |
 | --------------- | -------------- |
 | Raspberry Pi 3+ | Raspberry Pi OS 12 64-bit Bookworm |
-| x86_64          | Ubuntu 22.04 Jammy or Debian 12 Bookworm |
+| x86_64          | Ubuntu 24.04 Noble or Debian 12 Bookworm |
 
 ### 32-bit Debian 12 (bookworm) & 11 (bullseye)
 **WARNING**: Many python modules need to be compiled from source.  This can take several hours to complete.  Recommend the 64-bit release.
@@ -115,8 +115,6 @@ The script requires an Internet connection to download packages and the source f
 
 #### libcamera only build
 If you plan on using a libcamera supported camera module, you only need to compile the core INDI library (without the 3rd party libraries and drivers).  **This can reduce your compile time by 50%**
-
-    BUILD_INDI_CORE=true BUILD_INDI_3RDPARTY=false ./misc/build_indi.sh
 
 **WARNING**: If you do this, the 3rd party indiserver drivers for ZWO, Player One, Touptek, etc will **NOT** be built. 
 
