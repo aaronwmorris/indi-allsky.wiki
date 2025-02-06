@@ -7,8 +7,18 @@ If you receive a `PermissionDenied` exception when accessing GPIO pins
 https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
 ## 28BYJ-48 Stepper Motor
-This is a common and cheap stepper motor that is commonly distributed with a ULN2003 driver.  This configuration only requires 4 GPIO pins (+GND and Power).
+This is a common and inexpensive stepper motor that is commonly distributed with a ULN2003 driver.  This configuration only requires 4 GPIO pins (+GND and Power).
 
 The 28BYJ-48 Stepper Motor has multiple variations, but the 1/64 geared is the most common variety.  If you have one where the gear ratio is not supported, please open an issue and we can add the version.
 
 https://ben.akrin.com/driving-a-28byj-48-stepper-motor-uln2003-driver-with-a-raspberry-pi/
+
+## NEMA17 Stepper Motor with A4988 controller
+The NEMA17 stepper motor support 200 steps per revolution (1.8 degrees per step) in full step mode.  This configuration requires only 2 GPIO pins in full step mode.  Two additional GPIO pins may be used for half, quarter, and eighth step modes.
+
+| GPIO Pin     | AS4988 Pin     |
+| ------------ | -------------- |
+| GPIO Pin 1   | STEP           |
+| GPIO Pin 2   | DIR            |
+| GPIO Pin 3   | MS1 (optional) |
+| GPIO Pin 4   | MS2 (optional) |
