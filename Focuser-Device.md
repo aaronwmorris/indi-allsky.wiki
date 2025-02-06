@@ -13,6 +13,14 @@ The 28BYJ-48 Stepper Motor has multiple variations, but the 1/64 geared is the m
 
 https://ben.akrin.com/driving-a-28byj-48-stepper-motor-uln2003-driver-with-a-raspberry-pi/
 
+| GPIO Pin     | Driver Pin     |
+| ------------ | -------------- |
+| GPIO Pin 1   | IN1            |
+| GPIO Pin 2   | IN2            |
+| GPIO Pin 3   | IN3            |
+| GPIO Pin 4   | IN4            |
+
+
 ## NEMA17 Stepper Motor with A4988 controller
 The NEMA17 stepper motor support 200 steps per revolution (1.8 degrees per step) in full step mode.  This configuration requires only 2 GPIO pins in full step mode.  One additional GPIO pin may be used for half step (0.9 degrees/step) mode.
 
