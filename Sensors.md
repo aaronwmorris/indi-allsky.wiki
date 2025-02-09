@@ -89,6 +89,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | Weather Underground API | Temp | Working |
 | Astrospheric API | Temp | Working |
 | Ambient Weather API | Temp | Working |
+| Ecowitt API | Temp | Not tested |
 | MQTT Broker |    | Working |
 | DS18x20  | Temp  | Working |
 | DHT11    | Temp  | Working |
@@ -218,6 +219,35 @@ Ambient Weather requires three values to access their API:
 * Device MAC Address - Obtained from the Devices page.
 
 NOTE: Not all values will populate with data. Values will only be populated for the data sent by your weather station.
+
+### Ecowitt ###
+The Ecowitt API may be used to query weather conditions provided by your local weather device.  This is not a physical sensor, but data is returned for your local weather conditions provided by your Ecowitt internet connected device.
+
+https://www.ecowitt.net/
+
+The API is queried every 5 minutes.
+
+Returns 9 values:
+* `temperature`
+* `feels like seeing`
+* `relative humidity`
+* `atmospheric pressure`
+* `wind speed`
+* `wind gust speed`
+* `1hr rain`
+* `solar radiation`
+* `uv`
+
+Additional values:
+* `dew point`
+* `frost point`
+* `heat index`
+* `wind direction`
+
+Ecowitt requires three values to access their API:
+* API Key - Obtained from your ecowitt.net Dashboard. Click your account icon then User Profile Create a new API Key or re-use an existing one.
+* Application Key - Obtained from the same page as the API Key. You're asked to describe the application that you are developing. Indicate that you'll be using the API to get data for a personal All Sky camera.
+* Device MAC Address - Obtained from the Devices page (unconfirmed).
 
 
 ### MQTT Broker Sensor ###
