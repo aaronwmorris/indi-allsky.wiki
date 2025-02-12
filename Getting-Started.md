@@ -1,11 +1,15 @@
 # Overview
 indi-allsky has a significant set of library requirements.  Not every package that is installed is needed in all cases, however, they are installed as a precaution.  In some cases where pre-compiled Python wheels are not available for a platform, the Python pip tool may attempt to compile python modules from source.
 
-## Recommended OS
-| Platform        | Recommendation |
-| --------------- | -------------- |
-| Raspberry Pi 3+ | Raspberry Pi OS 12 64-bit Bookworm |
-| x86_64          | Ubuntu 24.04 Noble or Debian 12 Bookworm |
+## Recommendations
+| Component             | Recommendation  | Minimum |
+| --------------------- | --------------- | ------- |
+| Single board computer | Raspberry Pi 4+<br>Any SBC with 2+GB of RAM | Raspberry Pi 3 |
+| Mini PC               | Any modern Intel/AMD processor<br>Most Virtualization Platforms | |
+| OS                    | Ubuntu 24.04 Noble or Debian 12 Bookworm | Ubuntu 22.04/Debian 11 |
+| CPUs                  | 2+              | 1       |
+| RAM                   | 2+              | 1       |
+| Storage               | 256GB           | 64GB    |
 
 ### 32-bit Debian 12 (bookworm) & 11 (bullseye)
 **WARNING**: Many python modules need to be compiled from source.  This can take several hours to complete.  Recommend the 64-bit release.
