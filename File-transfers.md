@@ -35,7 +35,7 @@ indi-allsky supports several methods of file transfers.  All are implemented usi
 
 
 # Atomic file transfers
-Atomic file transfers upload the file as a temporary name then renames the file after it is fully uploaded.  This prevents images from being half loaded when viewed while the file is being uploaded.
+Atomic file transfers upload the file as a temporary name then renames the file after it is fully uploaded.  This prevents images from being partially loaded when viewed while the file is being uploaded.
 
 ## Atomic support
 * `pycurl_sftp`
