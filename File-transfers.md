@@ -27,6 +27,21 @@ indi-allsky supports several methods of file transfers.  All are implemented usi
 | timestamp      | datetime     | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
 | ts             | datetime     | Shortcut for `timestamp` |
 | day_date       | date         | Day reference for exposure.  Referencing the date when the timelapse set starts. |
+| ext            | str          | File extension (no dot) |
+| camera_uuid    | str          | Camera UUID |
+| camera_id      | int          | Camera ID |
+| timeofday      | str          | `night` or `day` |
+| tod            | str          | Shortcut for `timeofday` |
+
+
+# Atomic file transfers
+Atomic file transfers upload the file as a temporary name then renames the file after it is fully uploaded.  This prevents images from being half loaded when viewed while the file is being uploaded.
+
+## Atomic support
+* `pycurl_sftp`
+* `pycurl_ftp`
+* `pycurl_ftpes`
+* `pycurl_ftps`
 
 
 # SFTP
