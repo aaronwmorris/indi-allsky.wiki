@@ -10,6 +10,10 @@ Use these instructions if you want to revert all configurations to the defaults.
 
         source virtualenv/indi-allsky/bin/activate
 
+1. Backup current config
+
+        ./config.py dump > indi_allsky_config_$(date +%Y%m%d_%H%M%S).json
+
 1. Flush all configs
 
         ./config.py flush
