@@ -4,7 +4,7 @@ These instructions are mainly for Raspberry PI hardware.  If your hardware has 4
 ## Decrease swappiness
 This will decrease the rate at which the Linux kernel will swap out memory pages to the swap file and reduce disk I/O.
 ```bash
-echo "vm.swappiness = 1" | sudo tee /etc/sysctl.d/90-swappiness.conf
+echo "vm.swappiness = 1" | sudo tee /etc/sysctl.d/90-indi-allsky.conf
 
 sudo sysctl --system
 ```
