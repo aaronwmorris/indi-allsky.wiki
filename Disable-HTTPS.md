@@ -48,7 +48,7 @@ After making these changes, it will be necessary to flush the cache in your brow
         server {
             listen %HTTP_PORT%;
             
-            root %DOCROOT_FOLDER%;
+            root /var/www/html/allsky;
             
             ### Comment this section to permit HTTP access to indi-allsky
             ###  SESSION_COOKIE_SECURE will have to be set to "false" in flash config
