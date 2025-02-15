@@ -32,3 +32,7 @@ After making these changes, it will be necessary to flush the cache in your brow
           "SESSION_COOKIE_SECURE": false,
           ...
           "REMEMBER_COOKIE_SECURE": false,
+
+* Restart flask
+
+        systemctl --user restart gunicorn-indi-allsky
