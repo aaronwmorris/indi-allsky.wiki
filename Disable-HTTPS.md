@@ -1,4 +1,7 @@
 ## Disable HTTP redirect
+indi-allsky runs in HTTPS-only mode by default.  Any requests to HTTP are automatically redirect to HTTPS.  You may use the following instructions to disable the HTTPS requirement.
+
+After making these changes, it will be necessary to flush the cache in your browser to remove the HTTP Strict Transport Security [HSTS] settings.
 
 ### Apache
 * File:  `/etc/apache2/sites-enabled/indi-allsky.conf`
