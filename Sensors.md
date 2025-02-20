@@ -104,12 +104,14 @@ dtoverlay=w1-gpio,gpiopin=5
 | BMP/BME280 | Temp  | Working - BMP modules do not report humidity |
 | BME680   | Temp  | Working |
 | Si7021   | Temp  | Working - Heater untested |
+| SCD-30   | Temp  | Untested |
+| SCD-4x   | Temp  | Untested |
+| MLX90614 | Sky Temp | Working |
+| MLX90640 | Thermal Camera | Working |
 | TMP36 via ADS1015  | Temp | Working |
 | TMP36 via ADS1115  | Temp | Untested |
 | LM35 via ADS1015   | Temp | Untested |
 | LM35 via ADS1115   | Temp | Untested |
-| MLX90614 | Sky Temp | Working |
-| MLX90640 | Thermal Camera | Working |
 | TSL2561  | Light | Working |
 | TSL2591  | Light | Working |
 | VEML7700 | Light | Working |
@@ -373,6 +375,32 @@ An internal heater is available for high humidity environments.
 Returns 2 values
 * `temperature`
 * `humidity`
+
+### AHT10/20 Temperature Sensor
+The AHTx0 has an i2c interface.  Default I2C address is `0x38`.
+
+Returns 2 values
+* `temperature`
+* `humidity`
+
+
+### SCD-30 Temperature Sensor
+The SCD30 has an i2c interface. Default I2C address is `0x61`.
+
+Returns 3 values
+* `temperature`
+* `humidity`
+* `CO2`
+
+
+### SCD-4x Temperature Sensor
+The SCD40 and SCD41 has an i2c interface. Default I2C address is `0x62`.
+
+Returns 3 values
+* `temperature`
+* `humidity`
+* `CO2`
+
 
 ### AHT10/20 Temperature Sensor
 The AHTx0 has an i2c interface.  Default I2C address is `0x38`.
