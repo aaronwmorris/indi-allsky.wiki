@@ -25,6 +25,7 @@
 1. Saturation
 1. Contrast enhance (CLAHE)
 1. Colorize (if grayscale)
+1. Extract Long Term Keogram data
 1. Image Circle Mask
 1. Fish-eye to Panorama
     1. Flip
