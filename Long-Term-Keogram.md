@@ -1,6 +1,10 @@
 # Overview
 indi-allsky has the ability to produce a long term keogram, sometimes referred to a "year long keogram".
 
+The algorithm is agnostic to the length of the exposures and missing data is gracefully handled. 
+
+## SyncAPI support
+The long term keogram data is included with the SyncAPI so it is available on the remote instance.
 
 ## Generating
 | Parameter | Usage |
