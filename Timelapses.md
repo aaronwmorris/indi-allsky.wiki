@@ -1,6 +1,7 @@
 # Overview
 indi-allsky utilizes [ffmpeg](https://www.ffmpeg.org/) to convert a sequence of images into a timelapse video.
 
+Click here for information about [Mini-Timelapses](https://github.com/aaronwmorris/indi-allsky/wiki/Mini-Timelapses)
 
 ## Key settings
 * `Framerate` - The number of frames per second to be utilized for the timelapse video.  A smaller number will make the video longer, but it will be choppier.  A larger number will be more smooth, but shorten the video.
