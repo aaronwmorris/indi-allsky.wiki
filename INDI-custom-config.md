@@ -412,7 +412,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Multiple cameras
-If you have multiple cameras, they will be presented as different cameras in the indi connection.  You will need to manually specify the camera name in the `CAMERA_NAME` field
+If you have multiple MIPI CSI connected cameras, each will be presented as different cameras in the indi connection.  You will need to manually specify the camera name in the `CAMERA_NAME` field if you want a specific camera.  Otherwise, indi-allsky just picks the first camera it detects (which might be random).
 
 For example:
 * `LibCamera imx477-0`
