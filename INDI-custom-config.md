@@ -411,6 +411,13 @@ The configuration format is JSON data.  The final item in any array or dictionar
 }
 ```
 
+## Multiple cameras
+If you have multiple cameras, they will be presented as different cameras in the indi connection.  You will need to manually specify the camera name in the `CAMERA_NAME` field
+
+For example:
+* `LibCamera imx477-0`
+* `LibCamera imx708-1`
+
 # indi_pylibcamera
 ## Enable AWB
 ```json
