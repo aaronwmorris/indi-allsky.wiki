@@ -31,6 +31,7 @@ Camera auto-detection may not detect the camera.  You may need to manual load th
 Add to `/boot/firmware/config.txt`
 ```
 dtoverlay=imx477
+#dtoverlay=imx477,cam0
 # imx477 requires minimum 32MB of GPU memory
 #gpu_mem=32
 ```
