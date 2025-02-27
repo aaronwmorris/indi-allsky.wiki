@@ -139,17 +139,17 @@ July 2023 update.  The location of the tuning files has changed.
 
 #### Raspberry Pi 5
 ```
---tuning-file /usr/share/libcamera/ipa/rpi/pisp/camera.json
+--tuning-file /usr/share/libcamera/ipa/rpi/pisp/imx477.json
 ```
 
 #### Raspberry Pi 3-4, Zero
 ```
---tuning-file /usr/share/libcamera/ipa/rpi/vc4/camera.json
+--tuning-file /usr/share/libcamera/ipa/rpi/vc4/imx477.json
 ```
 
 Old location
 ```
---tuning-file /usr/share/libcamera/ipa/raspberrypi/camera.json
+--tuning-file /usr/share/libcamera/ipa/raspberrypi/imx477.json
 ```
 
 #### Manual size adjustment
