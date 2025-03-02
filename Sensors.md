@@ -127,7 +127,7 @@ https://openweathermap.org/api
 
 The API is queried every 5 minutes, therefore there should be no more than 288 (automated) queries per day.
 
-Returns 9 values:
+Returns 10 values:
 * `temperature`
 * `"Feels Like" temperature`
 * `humidity`
@@ -137,6 +137,7 @@ Returns 9 values:
 * `wind gusts`
 * `1h rain`
 * `1h snow`
+* `dew point`
 
 Additional values:
 * `dew point`
@@ -153,7 +154,7 @@ The API is queried every 5 minutes, therefore there should be no more than 288 (
 
 Note: **The `Pin/Port` field is used for the `Station ID`**
 
-Returns 8 values:
+Returns 9 values:
 * `temperature`
 * `humidity`
 * `pressure`
@@ -162,6 +163,7 @@ Returns 8 values:
 * `total rain`
 * `solar radiation`
 * `uv`
+* `dew point`
 
 Additional values:
 * `dew point`
@@ -178,12 +180,13 @@ The API is queried every 120 minutes, therefore there should be no more than 12 
 
 _Note: As of January 2025, users are granted 100 API credits per day and each call to the API incurs a cost of 5 credits._
 
-Returns 5 values:
+Returns 6 values:
 * `temperature`
 * `atmospheric seeing`
 * `atmospheric transparency`
 * `clouds percent`
 * `wind speed`
+* `dew point`
 
 Additional values:
 * `dew point`
@@ -198,7 +201,7 @@ https://www.ambientweather.net/
 
 The API is queried every 5 minutes.
 
-Returns 9 values:
+Returns 10 values:
 * `temperature`
 * `feels like seeing`
 * `relative humidity`
@@ -208,6 +211,7 @@ Returns 9 values:
 * `1hr rain`
 * `solar radiation`
 * `uv`
+* `dew point`
 
 Additional values:
 * `dew point`
@@ -229,7 +233,7 @@ https://www.ecowitt.net/
 
 The API is queried every 5 minutes.
 
-Returns 9 values:
+Returns 10 values:
 * `temperature`
 * `feels like seeing`
 * `relative humidity`
@@ -239,6 +243,7 @@ Returns 9 values:
 * `1hr rain`
 * `solar radiation`
 * `uv`
+* `dew point`
 
 Additional values:
 * `dew point`
@@ -269,14 +274,17 @@ Returns 1 value:
 ### DHT11/21/22 Temperature Sensor
 This sensor only requires a single pin and in some cases a pull up resistor.
 
-Returns 2 values:
+Returns 3 values:
 * `temperature`
 * `humidity`
+* `dew point`
 
 ### BMP180 Temperature Sensor
 The BMP180 has an i2c interface.  Common I2C addresses are `0x77` and `0x76`.
 
-Returns 2 values: `temperature` and `pressure` (hPa)
+Returns 2 values:
+* `temperature`
+* `pressure`
 
 | Pin | I2C  | Note |
 | --- | ---- | ---- |
@@ -289,10 +297,11 @@ Returns 2 values: `temperature` and `pressure` (hPa)
 ### BMP/BME280 Temperature Sensor
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
-Returns 3 values:
+Returns 4 values:
 * `temperature`
 * `humidity`
 * `pressure`
+* `dew point`
 
 | Pin | I2C  | SPI  | Note |
 | --- | ---- | ---- | ---- |
@@ -315,11 +324,12 @@ If you receive this Exception, you need to edit `virtualenv/indi-allsky/lib/pyth
 ### BME680 Temperature Sensor
 The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
-Returns 4 values:
+Returns 5 values:
 * `temperature`
 * `humidity`
 * `pressure`
 * `gas` (ohm)
+* `dew point`
 
 | Pin | I2C  | SPI  | Note |
 | --- | ---- | ---- | ---- |
@@ -338,76 +348,85 @@ The Si7021 has an i2c interface.  Default I2C address is `0x40`.
 
 An internal heater is available for high humidity environments.
 
-Returns 2 values
+Returns 3 values
 * `temperature`
 * `humidity`
+* `dew point`
 
 ### SHT3x Temperature Sensor
 The SHT3x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 
 An internal heater is available for high humidity environments.
 
-Returns 2 values
+Returns 3 values
 * `temperature`
 * `humidity`
+* `dew point`
 
 ### SHT40/41/45 Temperature Sensor
 The SHT4x has an i2c interface.  Common I2C addresses are `0x44` and `0x45`.
 
 An internal heater is available for high humidity environments.
 
-Returns 2 values
+Returns 3 values
 * `temperature`
 * `humidity`
+* `dew point`
 
 ### HTU21D Temperature Sensor
 The HTU21D has an i2c interface. Default I2C address is `0x40`.
 
-Returns 2 values
+Returns 3 values
 * `temperature`
 * `humidity`
+* `dew point`
 
 ### HTU31D Temperature Sensor
 The HTU31D has an i2c interface. Common I2C addresses are `0x40` and `0x41`.
 
 An internal heater is available for high humidity environments.
 
-Returns 2 values
+Returns 3 values
 * `temperature`
 * `humidity`
+* `dew point`
 
 ### AHT10/20 Temperature Sensor
 The AHTx0 has an i2c interface.  Default I2C address is `0x38`.
 
-Returns 2 values
+Returns 3 values
 * `temperature`
 * `humidity`
+* `dew point`
 
 
 ### SCD-30 Temperature Sensor
 The SCD30 has an i2c interface. Default I2C address is `0x61`.
 
-Returns 3 values
+Returns 4 values
 * `temperature`
 * `humidity`
 * `CO2`
+* `dew point`
 
 
 ### SCD-4x Temperature Sensor
 The SCD40 and SCD41 has an i2c interface. Default I2C address is `0x62`.
 
-Returns 3 values
+Returns 4 values
 * `temperature`
 * `humidity`
 * `CO2`
+* `dew point`
 
 
 ### AHT10/20 Temperature Sensor
 The AHTx0 has an i2c interface.  Default I2C address is `0x38`.
 
-Returns 2 values
+Returns 3 values
 * `temperature`
 * `humidity`
+* `dew point`
 
 ### TMP36 Temperature Sensor via ADS1x15 ADC
 The ADS1x15 ADC has an i2c interface.  Common I2C addresses are `0x48`, `0x49`, `0x4a`, and `0x4b`
