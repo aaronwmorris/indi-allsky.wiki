@@ -131,6 +131,12 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | location       | str          |            | Camera location |
 | kpindex        | float        |            | Global Kp-index value |
 | ovation_max    | int          |            | Percentage chance of aurora visibility |
+| aurora_mag_bt  | float        | Mar 2025   | Interplanetary Magnetic Field strength |
+| aurora_mag_gsm_bz     | float | Mar 2025   | Interplanetary Magnetic Field direction (North/South) |
+| aurora_plasma_density | float | Mar 2025   | Solar Wind density |
+| aurora_plasma_speed   | float | Mar 2025   | Solar Wind speed |
+| aurora_n_hemi_gw      | int   | Mar 2025   | Hemispheric power - Northern Hemisphere |
+| aurora_s_hemi_gw      | int   | Mar 2025   | Hemispheric power - Southern Hemisphere |
 | smoke_rating   | str          |            | Smoke rating for your location NOAA *(North America only)* |
 | sun_alt        | float        |            | Sun altitude |
 | sun_next_rise  | str          | Nov 2024   | Next sunrise time |
