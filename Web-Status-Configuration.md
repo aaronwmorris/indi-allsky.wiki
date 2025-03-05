@@ -64,6 +64,13 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | kpindex_status | str          |            | K-P Index data status (will indicate if data is old) |
 | ovation_max    | int          |            | Aurora Ovation score for current location |
 | ovation_max_status | str      |            | Aurora Ovation data status (will indicate if data is old) |
+| aurora_mag_bt         | float | Mar 2025   | Interplanetary Magnetic Field strength |
+| aurora_mag_gsm_bz     | float | Mar 2025   | Interplanetary Magnetic Field direction (North/South) |
+| aurora_plasma_density | float | Mar 2025   | Solar Wind density (1/cm^3) - 20m average |
+| aurora_plasma_speed   | float | Mar 2025   | Solar Wind speed (km/s) - 20m average |
+| aurora_plasma_temp    | int   | Mar 2025   | Solar Wind temperature (Kelvin) - 20m average |
+| aurora_n_hemi_gw      | int   | Mar 2025   | Hemispheric power - Northern Hemisphere (Gigawatts) |
+| aurora_s_hemi_gw      | int   | Mar 2025   | Hemispheric power - Southern Hemisphere (Gigawatts) |
 | owner          | str          |            | Owner |
 | location       | str          |            | Location name |
 | lens_name      | str          |            | Lens description |
