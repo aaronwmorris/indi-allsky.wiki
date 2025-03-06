@@ -61,9 +61,10 @@ Aurora: {ovation_max:d}% {ovation_max_status}
 | kpindex        | float        |            | K-P Index |
 | kpindex_rating | str          |            | K-P Index text rating (LOW/HIGH) |
 | kpindex_trend  | str          |            | K-P Index trend (arrow) |
-| kpindex_status | str          |            | K-P Index data status (will indicate if data is old) |
+| kpindex_status | str          |            | [LEGACY] K-P Index data status (will indicate if data is old) |
 | ovation_max    | int          |            | Aurora Ovation score for current location |
-| ovation_max_status | str      |            | Aurora Ovation data status (will indicate if data is old) |
+| ovation_max_status | str      |            | [LEGACY] Aurora Ovation data status (will indicate if data is old) |
+| aurora_data_status | str      | Mar 2025   | Aurora data status (will indicate if data is old) |
 | aurora_mag_bt         | float | Mar 2025   | Interplanetary Magnetic Field strength |
 | aurora_mag_gsm_bz     | float | Mar 2025   | Interplanetary Magnetic Field direction (North/South) |
 | aurora_plasma_density | float | Mar 2025   | Solar Wind density (1/cm^3) - 20m average |
