@@ -57,3 +57,14 @@ sudo systemctl disable apache2
 
 # Git checkout
 Finally, delete the git checkout folder
+
+# TJs AllSky
+If you want to switch back to TJ's AllSky, you need to disable the `apache2` service and re-enable the `lighttpd` service.
+
+```
+sudo systemctl stop apache2
+sudo systemctl disable apache2
+
+sudo systemctl enable lighttpd
+sudo systemctl start lighttpd
+```
