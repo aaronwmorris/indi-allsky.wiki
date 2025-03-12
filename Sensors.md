@@ -103,9 +103,11 @@ dtoverlay=w1-gpio,gpiopin=5
 | BMP180   | Temp  | Working |
 | BMP/BME280 | Temp  | Working - BMP modules do not report humidity |
 | BME680   | Temp  | Working |
+| BMP3xx   | Temp  | Untested |
 | Si7021   | Temp  | Working - Heater untested |
 | SCD-30   | Temp  | Untested |
 | SCD-4x   | Temp  | Untested |
+| HDC302x  | Temp  | Untested |
 | MLX90614 | Sky Temp | Working |
 | MLX90640 | Thermal Camera | Working |
 | TMP36 via ADS1015  | Temp | Working |
@@ -343,6 +345,16 @@ Returns 5 values:
 #### BME680 notes
 * The initial humidity measurement may always be 100%.  Subsequent measurements should be correct.
 
+
+### BMP3xx Temperature Sensor
+The BMP3xx can be used in either i2c or SPI modes.  Default I2C addresses is `0x77`.
+
+Returns 3 values:
+* `temperature`
+* `humidity`
+* `dew point`
+
+
 ### Si7021 Temperature Sensor
 The Si7021 has an i2c interface.  Default I2C address is `0x40`.
 
@@ -427,6 +439,15 @@ Returns 3 values
 * `temperature`
 * `humidity`
 * `dew point`
+
+
+### HDC302x Temperature Sensor
+The HDC302x has an i2c interface.  Common I2C addresses are `0x44`, `0x45`, `0x46`, and `0x47`.
+
+Returns 2 values:
+* `temperature`
+* `pressure`
+
 
 ### TMP36 Temperature Sensor via ADS1x15 ADC
 The ADS1x15 ADC has an i2c interface.  Common I2C addresses are `0x48`, `0x49`, `0x4a`, and `0x4b`
