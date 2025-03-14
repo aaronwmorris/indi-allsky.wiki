@@ -23,10 +23,12 @@
     1. Manual WB
     1. Auto WB
 1. Saturation
+1. Gamma Correction
 1. Contrast enhance (CLAHE)
 1. Colorize (if grayscale)
 1. Extract Long Term Keogram data
 1. Image Circle Mask
+1. Realtime Keogram
 1. Fish-eye to Panorama
     1. Flip
     1. Label
@@ -43,6 +45,10 @@
 1. Save image
 
 # History
+## Mar 2025
+* Add Gamma Correction
+* Realtime Keogram
+
 ## Jan 2025
 * Add Lightgraph Overlay
 
