@@ -11,7 +11,6 @@ This is the default template
 ```
 Status: {status:s}
 Lat: {latitude:0.1f}/Long: {longitude:0.1f}
-Sidereal: {sidereal_time:s}
 Mode: {mode:s}
 Next change: {mode_next_change:s} [{mode_next_change_h:0.1f}h]
 Sun: {sun_alt:0.1f}&deg; {sun_dir:s}
@@ -20,8 +19,9 @@ Rise: {moon_next_rise:s} [{moon_next_rise_h:0.1f}h]
 Set: {moon_next_set:s} [{moon_next_set_h:0.1f}h]
 Phase: {moon_phase_str:s} <span data-bs-toggle="tooltip" data-bs-placement="right" title="{moon_phase:0.0f}%">{moon_glyph:s}</span>
 Smoke: {smoke_rating:s} {smoke_rating_status}
-Kp-index: {kpindex:0.2f} {kpindex_rating:s} {kpindex_trend:s} {kpindex_status:s}
-Aurora: {ovation_max:d}% {ovation_max_status}
+Kp-index: {kpindex:0.2f} {kpindex_rating:s} {kpindex_trend:s}
+Bt: {aurora_mag_bt:0.1f}nT/Bz: {aurora_mag_gsm_bz:+0.1f}/NH: {aurora_n_hemi_gw:d}GW
+Aurora: {ovation_max:d}% {aurora_data_status:s}
 ```
 
 ## Variables
