@@ -67,7 +67,7 @@ Aurora: {ovation_max:d}% {aurora_data_status:s}
 | aurora_data_status | str      | Mar 2025   | Aurora data status (will indicate if data is old) |
 | aurora_mag_bt         | float | Mar 2025   | Interplanetary Magnetic Field strength [nT] - 20m average |
 | aurora_mag_gsm_bz     | float | Mar 2025   | Interplanetary Magnetic Field direction (+North/-South) - 20m average |
-| aurora_plasma_density | float | Mar 2025   | Solar Wind density [1/cm^3] - 20m average |
+| aurora_plasma_density | float | Mar 2025   | Solar Wind density [1/cm³] - 20m average |
 | aurora_plasma_speed   | float | Mar 2025   | Solar Wind speed [km/s] - 20m average |
 | aurora_plasma_temp    | int   | Mar 2025   | Solar Wind temperature [Kelvin] - 20m average |
 | aurora_n_hemi_gw      | int   | Mar 2025   | Hemispheric power - Northern Hemisphere (Gigawatts) |
