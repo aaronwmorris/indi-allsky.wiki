@@ -5,8 +5,11 @@ indi-allsky fully automates the capture and processing of master dark calibratio
 
 Dark frames work best when created from RAW, unprocessed sources.  It not recommended to generate dark frames from JPEG, PNG or other RGB sources, but it is possible.
 
+
 ### Update Dec 2023
 It is now possible to generate dark frames from JPEG and PNG devices such as IP web cameras that do not support RAW mode.
+
+**Note: It is only possible to use the `average` mode when generating dark frames with RGB data**
 
 ### Altair & Touptek
 The Altair and Touptek drivers start color cameras in INDI_RGB mode by default.  You must update the configuration to set the cameras to INDI_RAW mode
