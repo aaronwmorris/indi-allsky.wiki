@@ -39,8 +39,9 @@ systemctl show | grep -i watchdog
 ### Operation
 Run this command to trace the actual watchdog keepalive.
 
-```
+```bash
 $ sudo strace -t -e ioctl -p 1 | grep WDIOC_KEEPALIVE
+
 strace: Process 1 attached
 19:50:23 ioctl(9, WDIOC_KEEPALIVE)      = 0
 19:50:28 ioctl(9, WDIOC_KEEPALIVE)      = 0
