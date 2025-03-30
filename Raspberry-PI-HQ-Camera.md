@@ -19,3 +19,8 @@ DPC can be disabled with the following command on older Raspbian systems
 ```
 sudo vcdbg set imx477_dpc 0
 ```
+
+## Disable CCM
+```
+jq 'walk(if type == "object" and has ("rpi.ccm") then (.["x.rpi.ccm"] = .["rpi.ccm"] | del(.["rpi.ccm"])) else . end)' /usr/share/libcamera/ipa/rpi/pisp/imx477.json > /etc/indi-allsky/imx477_no_ccm.json
+```
