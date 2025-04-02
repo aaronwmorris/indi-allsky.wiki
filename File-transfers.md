@@ -49,6 +49,7 @@ Atomic file transfers upload the file as a temporary name then renames the file 
 SFTP protocol implemented via libcurl.
 
 * Does *not* support relative remote paths.  You may use tilde `~` for the remote home directory.
+    * `~` shortcut is not compatible with atomic transfers
 * You may have to manually accept the remote hostkey using ssh on the command line before file transfers can occur.
 * Use Private and Public key inputs or `PycURL Options` for key based authentication
     * Both private and public keys must be specified
