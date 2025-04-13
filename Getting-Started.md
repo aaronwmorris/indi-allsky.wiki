@@ -21,27 +21,32 @@ Due to the large number of packages installed, it is **NOT** recommended to inst
 To run an instance of indi-allsky, you need to perform the following actions:
 
 1. Install git
-```
-sudo apt-get install git
-```
+
+        sudo apt-get install git
+
 
 2. Clone the indi-allsky git repository
-```
-git clone https://github.com/aaronwmorris/indi-allsky.git
-```
+
+        git clone https://github.com/aaronwmorris/indi-allsky.git
+
+
+ * Note:  If git prompts for a password, use the following command instead.
+        
+        GIT_ASKPASS=false git clone https://github.com/aaronwmorris/indi-allsky.git
+
 
 3. Navigate to the indi-allky sub-directory
-```
-cd indi-allsky/
-```
+
+        cd indi-allsky/
+
 
 4. Run setup.sh to install the indi-allsky system
-```
-./setup.sh
-```
+
+        ./setup.sh
+
 _The setup.sh script will tell you if you are required to build the INDI software (documented below)_
 
-Note 1: If you run into problems with missing commands here, you may need to install additional packages to get started.
+ * Note 1: If you run into problems with missing commands here, you may need to install additional packages to get started.
 
         sudo apt-get install lsb-release libc-bin whiptail
 
@@ -51,9 +56,9 @@ Note 1: If you run into problems with missing commands here, you may need to ins
 Note 2:  If you run into a problem where the DBUS user session is not found even after rebooting, make sure you are running setup.sh **WITHOUT** the use of a virtual terminal such as `screen`, `tmux`, or `byobu`.  Some condition, which is not fully understood, may cause problems with the DBUS user session.
 
 5. Start the software
-```
-systemctl --user start indi-allsky
-```
+
+        systemctl --user start indi-allsky
+
 _Make sure your camera is plugged in before starting the services_
 
 6. Login to the indi-allsky web application
@@ -63,40 +68,40 @@ https://raspberrypi.local/
 
 ## indiserver-only Install
 1. Install git
-```
-sudo apt-get install git
-```
+
+        sudo apt-get install git
+
 
 2. Clone the indi-allsky git repository
-```
-git clone https://github.com/aaronwmorris/indi-allsky.git
-```
+
+        git clone https://github.com/aaronwmorris/indi-allsky.git
+
 
 3. Navigate to the indi-allky sub-directory
-```
-cd indi-allsky/
-```
+
+        cd indi-allsky/
+
 
 4. Run indiserver_only_setup.sh to install the indiserver
-```
-./misc/indiserver_only_setup.sh
-```
+
+        ./misc/indiserver_only_setup.sh
+
 _The setup script will tell you if you are required to build the INDI software (documented below)_
 
 
 ### Manual operation
 1. Stop indi-allsky service
-```
-systemctl --user stop indi-allsky
-```
+
+        systemctl --user stop indi-allsky
+
 2. Activate the indi-allsky python virtual environment
-```
-source virtualenv/indi-allsky/bin/activate
-```
+
+        source virtualenv/indi-allsky/bin/activate
+
 3. Start indi-allsky
-```
-./allsky.py run
-```
+
+        ./allsky.py run
+
 
 
 ## INDI requirements
@@ -136,24 +141,24 @@ The indi-allsky system consists of three services:
 The web-only install is intended for configuration to use the [SyncAPI](https://github.com/aaronwmorris/indi-allsky/wiki/SyncAPI-Setup) and no camera is directly connected.
 
 1. Install git
-```
-sudo apt-get install git
-```
+
+        sudo apt-get install git
+
 
 2. Clone the indi-allsky git repository
-```
-git clone https://github.com/aaronwmorris/indi-allsky.git
-```
+
+        git clone https://github.com/aaronwmorris/indi-allsky.git
+
 
 3. Navigate to the indi-allky sub-directory
-```
-cd indi-allsky/
-```
+
+        cd indi-allsky/
+
 
 4. Run setup.sh to install the indi-allsky system
-```
-./misc/web_only_setup.sh
-```
+
+        ./misc/web_only_setup.sh
+
 
 5. Login to the indi-allsky web application
 https://hostname/
