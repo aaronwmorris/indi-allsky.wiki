@@ -1,4 +1,9 @@
 # General
+indi-allsky upgrades are rolling releases.  You should be able to upgrade to the latest release of indi-allsky from any previous release.
+
+*Note: Upgrading INDI is not necessary when upgrading indi-allsky*
+
+
 ## Normal upgrade
 1. Navigate to the current git clone
 
