@@ -40,7 +40,11 @@ https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#canon-resolu
     ```
 1. Run darks.py to capture and stack dark frames
     ```
+    # Use "sigmaclip" if your camera returns 16-bit RAW data
     ./darks.py sigmaclip
+
+    # Use "average" if your camera returns RGB data
+    ./darks.py average
     ```
 
 * Darks will be generated in 5 second increments for the configured gain for night, moonmode, and day frames.
@@ -53,8 +57,8 @@ https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#canon-resolu
 
 ## Options
 
-* `average` - Capture and stack dark frames using average values
 * `sigmaclip` - Capture and stack dark using sigma clipping
+* `average` - Capture and stack dark frames using average values
 * `tempaverage` - Capture and stack (average) a set of dark frames for every 5c degrees of temperature change
 * `tempsigmaclip` - Capture and stack (sigma clipping) a set of dark frames for every 5c degrees of temperature change
 * `flush` - Delete all existing dark frames
