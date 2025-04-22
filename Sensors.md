@@ -89,7 +89,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | Weather Underground API | Temp | Working |
 | Astrospheric API | Temp | Working |
 | Ambient Weather API | Temp | Working |
-| Ecowitt API | Temp | Not tested |
+| Ecowitt API | Temp | Working |
 | MQTT Broker |    | Working |
 | DS18x20  | Temp  | Working |
 | DHT11    | Temp  | Working |
