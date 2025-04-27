@@ -108,8 +108,8 @@ HTTP(S) protocol via libcurl.
 * Encrypted when endpoint is `https://`
 * Certificate validation is disabled by default
 
-# Latest Images
-The options related to latest images allows you to upload the last generated image and videos to the remote server as a static file name so that this will always reference the latest version of the asset.
+# Latest Images and Videos
+The options related to latest images and videos allows you to upload the last generated image and videos to the remote server as a static filename so that this will always reference the latest version of the asset.
 
 * latest_image.jpg
 * latest_panorama.jpg
