@@ -108,6 +108,18 @@ HTTP(S) protocol via libcurl.
 * Encrypted when endpoint is `https://`
 * Certificate validation is disabled by default
 
+# Latest Images
+The options related to latest images allows you to upload the last generated image and videos to the remote server as a static file name so that this will always reference the latest version of the asset.
+
+* latest_image.jpg
+* latest_panorama.jpg
+* latest_raw_image.jpg
+* latest_timelapse.mp4
+* latest_keogram.jpg
+* latest_startrail.jpg
+* latest_startrail_timelapse.mp4
+* latest_panorama_timelapse.mp4
+
 # Notes
 
 * libcurl error codes:  https://curl.se/libcurl/c/libcurl-errors.html
