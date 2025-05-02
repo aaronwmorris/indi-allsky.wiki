@@ -59,6 +59,7 @@ SFTP protocol implemented via libcurl.
     * Convert keys using `ssh-keygen -p -m PEM -f /home/pi/.ssh/id_rsa`
         * Correct key:  `-----BEGIN RSA PRIVATE KEY-----`
         * If ssh key starts with `-----BEGIN OPENSSH PRIVATE KEY-----` **IT WILL NOT WORK**
+* On Windows based SFTP servers, remote folder should NOT start with `/`.  Folder should be the drive path: `C:/Users/foobar`
 
 
 ## Paramiko SFTP
@@ -74,6 +75,7 @@ SFTP protocol implemented via the paramiko module.
         * `$HOME/.ssh/id_ecdsa`
         * `$HOME/.ssh/id_ed25519`
 * Host key validation is disabled by default
+* On Windows based SFTP servers, remote folder should NOT start with `/`.  Folder should be the drive path: `C:/Users/foobar`
 
 # FTP
 ## PycURL FTP
