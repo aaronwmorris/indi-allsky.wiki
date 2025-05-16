@@ -8,7 +8,7 @@ sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
 ```
 
 ### Recover by dumping
-Another alternative is to run a `.recover`
+Another alternative is to run a `.dump`
 ```
 cd /var/lib/indi-allsky
 
