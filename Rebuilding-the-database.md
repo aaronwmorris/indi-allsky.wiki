@@ -19,6 +19,8 @@ mkdir bad_db
 mv indi-allsky.sqlite* bad_db
 
 cat recover_indi-allsky.sql | sqlite3 indi-allsky.sqlite
+
+sqlite3 indi-allsky.sqlite "PRAGMA integrity_check;"
 ```
 
 
