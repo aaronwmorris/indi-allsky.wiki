@@ -7,6 +7,22 @@ If the database has become corrupted, try to run an integrity check.  A common e
 sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
 ```
 
+### Recover by dumping
+Another alternative is to run a `.recover`
+```
+cd /var/lib/indi-allsky
+
+sqlite3 indi-allsky.sqlite ".dump" > recover_indi-allsky.sql
+
+# move the corrupted files out of the way
+mkdir bad_db
+mv indi-allsky.sqlite* bad_db
+
+cat recover_indi-allsky.sql | sqlite3 indi-allsky.sqlite
+```
+
+
+
 ## MySQL/MariaDB Integrity Check
 ```
 sudo mysqlcheck -u root indi_allsky --analyze
