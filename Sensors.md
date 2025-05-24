@@ -120,6 +120,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | BH1750   | Light | Working |
 | SI1145   | Light | Working |
 | LTR390   | Light | Working |
+| MMC5983MA | Magnet | Untested |
 
 
 ### OpenWeather Map ###
@@ -531,6 +532,16 @@ Returns 4 values:
 * `light`
 * `uv index`
 * `lux`
+
+### MMC5983MA Magnetometer/Gauss Sensor
+The MMC5983MA has an i2c interface.  Default i2c address is `0x30`
+
+Returns 4 values:
+* `x gauss`
+* `y gauss`
+* `z gauss`
+* `temperature`
+
 
 ### Test Data Generator
 This simulates a sensor with 4 data points.  For development systems.
