@@ -40,7 +40,7 @@ sqlite> UPDATE camera SET web_local_images_admin=1 WHERE id=1;
 ```
 
 ## Queries
-* Example of chart data
+### Example of chart data
    * Averaging stars by 5 entries
    * Showing SQM deltas from previous entry
 ```sql
@@ -64,7 +64,7 @@ ORDER BY
     i.createDate DESC;
 ```
 
-* Show number of seconds between each image and the last image for the last 24 hours.
+### Show number of seconds between each image and the last image for the last 24 hours.
 
 ```sql
 SELECT
@@ -83,7 +83,7 @@ ORDER BY
   i.createDate DESC;
 ```
 
-* Show SQM values and relative increase from last SQM value for the last hour.
+### Show SQM values and relative increase from last SQM value for the last hour.
 
 ```sql
 SELECT
