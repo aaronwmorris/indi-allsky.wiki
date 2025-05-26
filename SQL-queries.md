@@ -70,7 +70,9 @@ ORDER BY
 SELECT
   i.id,
   i.createDate,
-  ROUND(i.exposure, 1),
+  ROUND(i.exposure, 2),
+  ROUND(i.exp_elapsed, 2),
+  ROUND(i.process_elapsed, 2),
   strftime('%s', i.createDate) - LAG(strftime('%s', i.createDate))
     OVER (ORDER BY i.createDate) AS date_diff
 FROM image i
