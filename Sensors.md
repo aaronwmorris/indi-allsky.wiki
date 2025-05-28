@@ -69,6 +69,31 @@ Use `i2cdetect -y 1` to inspect the I2C bus to find the correct address for your
 sudo apt-get install i2c-tools
 ```
 
+#### Alternate I2C buses
+On a Raspberry Pi, most people would use I2C bus 1 (pins 2/3).  However, there are cases where it is necessary to use I2C bus 0 (pins 27/28) if a HAT is using those pins.  The code will have to be manually updated to use the alternate bus.
+
+* /etc/firmware/config.txt
+
+        dtparam=i2c_vc=on
+
+* Sensor modifications
+```diff
+         i2c_address_str = kwargs['i2c_address']
+ 
+         import board
+-        #import busio
++        import busio
+         import adafruit_bh1750
+ 
+         i2c_address = int(i2c_address_str, 16)  # string in config
+ 
+         logger.warning('Initializing [%s] BH1750 I2C light sensor device @ %s', self.name, hex(i2c_address))
+-        i2c = board.I2C()
++        #i2c = board.I2C()
++        i2c = busio.I2C(board.D1, board.D0, frequency=100000)  # Raspberry Pi i2c bus 0 (pins 28/27)
+         self.bh1750 = adafruit_bh1750.BH1750(i2c, address=i2c_address)
+```
+
 ### SPI
 The SPI interface needs to be activated on your SBC.  This can be done with `sudo raspi-config` on Raspberry Pi systems.
 
