@@ -145,7 +145,8 @@ dtoverlay=w1-gpio,gpiopin=5
 | BH1750   | Light | Working |
 | SI1145   | Light | Working |
 | LTR390   | Light | Working |
-| MMC5983MA | Magnet | Untested |
+| MMC5983MA | Magnet | Working |
+| INA3221 | Current | Untested |
 
 
 ### OpenWeather Map ###
@@ -541,6 +542,7 @@ The BH1750 has an i2c interface.  Default i2c address is `0x23`
 Returns 1 value:
 * `lux`
 
+
 ### SI1145 UV Light Sensor
 The SI1145 has an i2c interface.  Default i2c address is `0x60`
 
@@ -548,6 +550,7 @@ Returns 3 values:
 * `visible`
 * `ir`
 * `uv index`
+
 
 ### LTR390 UV Light Sensor
 The LTR390 has an i2c interface.  Default i2c address is `0x53`
@@ -558,6 +561,7 @@ Returns 4 values:
 * `uv index`
 * `lux`
 
+
 ### MMC5983MA Magnetometer/Gauss Sensor
 The MMC5983MA has an i2c interface.  Default i2c address is `0x30`
 
@@ -566,6 +570,21 @@ Returns 4 values:
 * `y gauss`
 * `z gauss`
 * `temperature`
+
+
+### INA3221 Current Sensor
+The INA3221 has an i2c interface.  Common I2C addresses are `0x40`, `0x41`, `0x42`, and `0x43`
+
+Returns 9 values:
+* `channel 1 voltage`
+* `channel 1 current`
+* `channel 1 watts`
+* `channel 2 voltage`
+* `channel 2 current`
+* `channel 2 watts`
+* `channel 3 voltage`
+* `channel 3 current`
+* `channel 3 watts`
 
 
 ### Test Data Generator
