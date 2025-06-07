@@ -1,5 +1,5 @@
 # Order of Operations
-1. Start image pre-save hook
+1. Start image pre-save hook (runs concurrently in background)
 1. Dark frame calibration
 1. Save FITS
 1. Calculate jSQM
