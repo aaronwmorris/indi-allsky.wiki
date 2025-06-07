@@ -13,7 +13,7 @@ Database backups can be automatically uploaded to a remote FTP/SFTP server using
 
 ## Database
 ### SQLite database
-#### Backup with Backup API
+#### Manual Backup with Backup API
 ```
 # Backup (backup API)
 DB_BACKUP="backup_indi-allsky_sqlite_$(date +%Y%m%d_%H%M%S).sqlite"
