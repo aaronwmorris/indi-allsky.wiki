@@ -1,4 +1,5 @@
 # Order of Operations
+1. Start image pre-save hook
 1. Dark frame calibration
 1. Save FITS
 1. Calculate jSQM
@@ -41,10 +42,15 @@
 1. Label image
     1. Orbs
     1. Cardinal Directions
+    1. Wait on pre-save hook to complete
     1. Text Overlay
 1. Save image
+1. Execute image post-save hook
 
 # History
+## Jun 2025
+* Add pre- and post-save hooks
+
 ## Mar 2025
 * Add Gamma Correction
 * Realtime Keogram
