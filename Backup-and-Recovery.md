@@ -6,7 +6,7 @@ Backup and recovery of indi-allsky involves backing up several areas
 1. indi-allsky environment (optional)
 1. Images and videos
 
-## Automatic backups
+## Automated database backups
 NOTE: indi-allsky now automatically schedules and creates database backups (SQLite only).  The default backup schedule is every 7 days and is configurable.  Backups are stored in `/var/lib/indi-allsky/backup/`.  Seven (7) database backups are retained and older backups are automatically deleted.
 
 Database backups can be automatically uploaded to a remote FTP/SFTP server using the file transfer configuration.
