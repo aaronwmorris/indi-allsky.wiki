@@ -6,7 +6,7 @@ indi-allsky upgrades are rolling releases.  You should be able to upgrade to the
 ## Unattended Upgrade
 indi-allsky now has an unattended upgrade option that can perform a code upgrade with no interaction from the user.
 
-Navigate to `System` -> `Utilities` (tab) and select `Upgrade indi-allsky`.  The upgrade may require up to 5 minutes to complete.  During the upgrade, the indi-allsky capture process will be shutdown and restarted (if it was running) once the upgrade is complete.
+Navigate to `System` -> `Utilities` [tab] and select `Upgrade indi-allsky`.  The upgrade may require up to 5 minutes to complete.  During the upgrade, the indi-allsky capture process will be shutdown and restarted (if it was running) once the upgrade is complete.  A notification will be shown in the web interface once the upgrade has completed.
 
 The unattended upgrade runs as an out-of-band systemd service unit which allows it to function outside the indi-allsky system processes.
 
