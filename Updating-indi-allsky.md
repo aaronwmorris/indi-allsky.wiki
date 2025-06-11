@@ -10,7 +10,10 @@ Navigate to `System` -> `Utilities` [tab] and select `Upgrade indi-allsky`.  The
 
 The unattended upgrade runs as an out-of-band systemd service unit which allows it to function outside the indi-allsky system processes.
 
-* Note:  The unattended upgrade will only function when a non-authenticated GitHub checkout has been used (`https://`).
+* Notes
+    * The unattended upgrade will only function when a non-authenticated GitHub checkout has been used (`https://`).
+    * The upgrade will only proceed if you are on the `main` branch.
+    * Any code modifications prevent the unattended upgrade from running.
 
 ### Manual Unattended Upgrade
 You may run the unattended upgrade manually if the GitHub checkout requires an SSH key for authentication or you just want to monitor the process.
