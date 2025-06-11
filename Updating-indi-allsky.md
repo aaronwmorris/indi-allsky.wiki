@@ -3,6 +3,21 @@ indi-allsky upgrades are rolling releases.  You should be able to upgrade to the
 
 *Note: Upgrading INDI is not necessary when upgrading indi-allsky*
 
+## Unattended Upgrade
+indi-allsky now has an unattended upgrade option that can perform a code upgrade with no interaction from the user.
+
+Navigate to `System` -> `Utilities` (tab) and select `Upgrade indi-allsky`.  The upgrade may require up to 5 minutes to complete.  During the upgrade, the indi-allsky capture process will be shutdown and restarted (if it was running) once the upgrade is complete.
+
+The unattended upgrade runs as an out-of-band systemd service unit which allows it to function outside the indi-allsky system processes.
+
+* Note:  The unattended upgrade will only function when a non-authenticated GitHub checkout has been used (`https://`).
+
+### Manual Unattended Upgrade
+You may run the unattended upgrade manually if the GitHub checkout requires an SSH key for authentication or you just want to monitor the process.
+
+```
+./misc/unattended_upgrade.sh
+```
 
 ## Normal upgrade
 1. Navigate to the current git clone
