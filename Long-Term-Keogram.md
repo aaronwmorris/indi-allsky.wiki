@@ -17,3 +17,7 @@ The long term keogram data is included with the SyncAPI so it is available on th
 
 ### MySQL/MariaDB
 On my longer running all sky cameras which used MariaDB, I noticed the Long Term Keogram Generator would fail with an exception of a filesystem being out of space.  My investigation indicates either SQLAlchemy or MariaDB might be using temporary space in the `/tmp` filesystem and if there is not enough space available in `/tmp` the generator would fail.
+
+```
+raise get_mysql_exception(#012mysql.connector.errors.DatabaseError: 3 (HY000): Error writing file '/tmp/#sql/fd=104' (Errcode: 28 "No space left on device")
+```
