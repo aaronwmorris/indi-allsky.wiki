@@ -10,7 +10,7 @@ Note:  The SDR does NOT need to run on the all sky camera device.  It can run on
 `dump1090-mutability` is available in the Debian repositories, but `dump1090-fa` should function just as well.
 
 ```
-sudo apt-get install dump1090-mutability
+sudo apt-get install dump1090-mutability rtl-sdr
 
 # Indicate dump1090 should be started automatically at boot
 ```
@@ -32,6 +32,11 @@ dump1090-mutability installs lighttpd for the web server component, but Apache i
 In order to accurately calculate the location of aircraft relative to your position, your latitude and longitude need to be defined with **at least 2 digits of precision**.  Three digits of precision is recommended.
 
 ## Testing ADS-B
+Test your RTL-SDR receiver.
+```
+rtl_adsb
+```
+
 This will validate the dump1090 service is operating properly.
 ```
 view1090-mutability
