@@ -32,6 +32,11 @@ dump1090-mutability installs lighttpd for the web server component, but Apache i
 In order to accurately calculate the location of aircraft relative to your position, your latitude and longitude need to be defined with **at least 2 digits of precision**.  Three digits of precision is recommended.
 
 ## Testing ADS-B
+This will validate the dump1090 service is operating properly.
+```
+view1090-mutability
+```
+
 There is a test script will will execute the same code that indi-allsky utilizes so you do not have to start the program to validate the behavior.
 
 ```
