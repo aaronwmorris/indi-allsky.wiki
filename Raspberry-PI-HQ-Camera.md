@@ -21,6 +21,7 @@ sudo vcdbg set imx477_dpc 0
 ```
 
 ## Disable CCM
+Add `--tuning-file /etc/indi-allsky/imx477_no_ccm.json` to the libcamera options after you use the jq command to disable CCM options in the custom tuning file.
 
 ### Raspberry Pi 5
 ```
