@@ -27,8 +27,8 @@ bp_allsky = Blueprint(
 
 Change all instances with `/indi-allsky/`.
 * Remove the `RewriteRule` rule
-* Change `ProxyPass` directives
-* Change `ProxyPassReverse` directives
+* Change `ProxyPass` directives (multiple places in line)
+* Change `ProxyPassReverse` directives (multiple places in line)
 * Change `Alias` directives
 
 ### nginx
