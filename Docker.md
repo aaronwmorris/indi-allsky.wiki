@@ -93,9 +93,9 @@ INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
 ```
 
 ### Build containers
+* Manually build `indi.base` first
 
 ```
-# manually build indi.base first
 docker compose build indi.base
 
 docker compose build
