@@ -95,7 +95,7 @@ INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
 ### Build containers
 
 ```
-# docker compose does not resolve the image dependencies correctly 
+# manually build indi.base first
 docker compose build indi.base
 
 docker compose build
