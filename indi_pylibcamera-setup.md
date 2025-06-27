@@ -53,6 +53,12 @@ source virtualenv/indi-allsky/bin/activate
 pip3 install indi-pylibcamera
 ```
 
+## Upgrade simplejpeg
+* The OS distribution of picamera2 installs the distribution version of python3-simplejpeg.  simplejpeg needs to be rebuilt to support the newer version of numpy.
+```
+pip3 install --upgrade simplejpeg
+```
+
 ## systemd indiserver unit changes
 The indiserver systemd unit must be updated to allow the indi_pylibcamera module to function correctly.  Uncomment the two `Environment` settings and add `indi_pylibcamera`
 
