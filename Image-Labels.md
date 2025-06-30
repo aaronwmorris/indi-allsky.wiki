@@ -189,6 +189,7 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | tiangong_next_h     | float   | Feb 2024   | Next Tiangong pass in hours |
 | tiangong_next_alt   | float   | Feb 2024   | Next Tiangong max altitude |
 
+
 ## System Temperature Sensors
 **Note:  Each system temperature is available with a `_f` `_c` and `_k` suffix for a fixed unit**
 
@@ -226,6 +227,20 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sensor_user_8  | float        |            | Reserved |
 | sensor_user_9  | float        |            | Reserved |
 | sensor_user_10<br>sensor_user_11<br>...<br>sensor_user_29  | float        | May 2024   | Temperature, Humidity, etc data |
+
+## Custom slots
+Use these slots to add custom values to the overlay (in `indi-allsky/processing.py`)
+| Name           | Type         | Add Date   | Info |
+| -------------- | ------------ | ---------- | ---- |
+| custom_1            |         | June 2025  | Custom data |
+| custom_2            |         | June 2025  | Custom data |
+| custom_3            |         | June 2025  | Custom data |
+| custom_4            |         | June 2025  | Custom data |
+| custom_5            |         | June 2025  | Custom data |
+| custom_6            |         | June 2025  | Custom data |
+| custom_7            |         | June 2025  | Custom data |
+| custom_8            |         | June 2025  | Custom data |
+| custom_9            |         | June 2025  | Custom data |
 
 
 ## Full example
