@@ -49,8 +49,12 @@ Every API call incurs a quota cost (not a monetary cost).  Most accounts start w
 * https://developers.google.com/youtube/v3/guides/quota_and_compliance_audits
 * https://developers.google.com/youtube/v3/determine_quota_cost
 
+
 ## Notes
-The initial implementation allows you to upload individual timelapses (and startrail timelapses) to Youtube.  All videos are not automatically uploaded.  I can add an option to upload all videos to Youtube automatically if there is enough interest.
+
+### Multiple indi-allsky systems
+If you have multiple indi-allsky systems uploading to YouTube, you should create each credential in separate projects.  Failure to do so might result in the `refresh_token` not being generated in the client credentials which will cause uploads to eventually fail.
+
 
 ## Common problems
 Some users will have their videos marked as `locked as private` preventing the videos from ever being set as Public.  There is no workaround for this.
