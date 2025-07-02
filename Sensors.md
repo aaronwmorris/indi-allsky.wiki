@@ -146,7 +146,8 @@ dtoverlay=w1-gpio,gpiopin=5
 | SI1145   | Light | Working |
 | LTR390   | Light | Working |
 | MMC5983MA | Magnet | Working |
-| INA3221 | Current | Untested |
+| INA219   | Current | Untested |
+| INA3221  | Current | Untested |
 
 
 ### OpenWeather Map ###
@@ -572,8 +573,17 @@ Returns 4 values:
 * `temperature`
 
 
+### INA219 Current Sensor
+The INA219 has an i2c interface.  Common I2C addresses are `0x40` (default), `0x41`, `0x42`, and `0x43`
+
+Returns 3 values:
+* `voltage`
+* `current`
+* `watts`
+
+
 ### INA3221 Current Sensor
-The INA3221 has an i2c interface.  Common I2C addresses are `0x40`, `0x41`, `0x42`, and `0x43`
+The INA3221 has an i2c interface.  Common I2C addresses are `0x40` (default), `0x41`, `0x42`, and `0x43`
 
 Returns 9 values:
 * `channel 1 voltage`
