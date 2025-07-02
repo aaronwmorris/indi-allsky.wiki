@@ -231,6 +231,8 @@ The Ambient Weather API may be used to query weather conditions provided by your
 
 https://www.ambientweather.net/
 
+API Key Instruction:  https://ambientweather.com/faqs/question/view/id/1834/
+
 The API is queried every 5 minutes.
 
 Returns 10 values:
