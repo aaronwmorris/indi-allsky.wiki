@@ -146,7 +146,7 @@ dtoverlay=w1-gpio,gpiopin=5
 | SI1145   | Light | Working |
 | LTR390   | Light | Working |
 | MMC5983MA | Magnet | Working |
-| INA219   | Current | Untested |
+| INA219   | Current | Working |
 | INA228   | Current | Untested |
 | INA23x   | Current | Untested |
 | INA3221  | Current | Untested |
