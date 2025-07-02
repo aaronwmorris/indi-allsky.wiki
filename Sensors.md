@@ -147,6 +147,8 @@ dtoverlay=w1-gpio,gpiopin=5
 | LTR390   | Light | Working |
 | MMC5983MA | Magnet | Working |
 | INA219   | Current | Untested |
+| INA228   | Current | Untested |
+| INA23x   | Current | Untested |
 | INA3221  | Current | Untested |
 
 
@@ -580,6 +582,26 @@ Returns 3 values:
 * `voltage`
 * `current`
 * `watts`
+
+
+### INA228 Current Sensor
+The INA228 has an i2c interface.  Common I2C addresses are `0x40` (default), `0x41`, `0x42`, and `0x43`
+
+Returns 4 values:
+* `voltage`
+* `current`
+* `watts`
+* `die temperature`
+
+
+### INA23x Current Sensor
+The INA237 and INA238 have an i2c interface.  Common I2C addresses are `0x40` (default), `0x41`, `0x42`, and `0x43`
+
+Returns 4 values:
+* `voltage`
+* `current`
+* `watts`
+* `die temperature`
 
 
 ### INA3221 Current Sensor
