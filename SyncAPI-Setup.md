@@ -1,6 +1,10 @@
 # General
 indi-allsky provides a new web service API to synchronize images and videos to a remote indi-allsky [web] server.  indi-allsky is now capable of being its own remote web server instance.
 
+### Note
+
+_The indi-allsky web interface requires the use of a Virtual Private Server [VPS] where you have root access to be able to install packages and services.  A web hosting account, which hosts mainly PHP sites, is not sufficient to support indi-allsky._
+
 ## Terms
 * `local` - The server connected to the camera
 * `remote` - The server receiving the uploaded files
