@@ -24,26 +24,6 @@ Please read the instructions on the Waveshare site
 * 64mp OwlSight - https://docs.arducam.com/Raspberry-Pi-Camera/Native-camera/64MP-OV64A40/
 * IMX462 - https://www.waveshare.com/wiki/IMX462_2MP_Starlight_Camera
 
-## Streaming video
-### tcp
-* Raspberry Pi
-
-        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --listen --codec h264 -o tcp://0.0.0.0:8000
-
-* Client
-
-        vlc tcp/h264://raspberrypi.local:8000
-
-### RTSP
-* Raspberry Pi
-
-        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --codec h264 -o - | cvlc -vv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
-
-* Client
-
-        # I could got get VLC to open the RTSP stream
-        ffplay rtsp://raspberrypi.local:8554/stream
-
 
 ## Manual instructions
 Camera auto-detection may not detect the camera.  You may need to manual load the overlay for your camera.
@@ -189,3 +169,24 @@ Bin4 (4mp)
 ```
 --mode 2312:1736
 ```
+
+## Streaming video
+### tcp
+* Raspberry Pi
+
+        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --listen --codec h264 -o tcp://0.0.0.0:8000
+
+* Client
+
+        vlc tcp/h264://raspberrypi.local:8000
+
+### RTSP
+* Raspberry Pi
+
+        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --codec h264 -o - | cvlc -vv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
+
+* Client
+
+        # I could got get VLC to open the RTSP stream
+        ffplay rtsp://raspberrypi.local:8554/stream
+
