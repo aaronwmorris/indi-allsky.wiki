@@ -28,7 +28,7 @@ Please read the instructions on the Waveshare site
 ### tcp
 * Raspberry Pi
 
-        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --framerate 15 --listen --codec h264 -o tcp://0.0.0.0:8000
+        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --listen --codec h264 -o tcp://0.0.0.0:8000
 
 * Client
 
@@ -37,7 +37,7 @@ Please read the instructions on the Waveshare site
 ### RTSP
 * Raspberry Pi
 
-        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --framerate 15 --codec h264 -o - | cvlc -vv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
+        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --codec h264 -o - | cvlc -vv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
 
 * Client
 
