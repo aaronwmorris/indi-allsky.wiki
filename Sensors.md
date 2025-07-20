@@ -107,6 +107,8 @@ The default 1-Wire pin on Raspberry Pi devices is GPIO4 (pin 7).  This can be ov
 dtoverlay=w1-gpio,gpiopin=5
 ```
 
+Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this overlay is active.
+
 ## Sensors
 | Sensor   | Type  | Status |
 | -------- | ----- | ------ |
