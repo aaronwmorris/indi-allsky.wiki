@@ -61,7 +61,7 @@ source virtualenv/indi-allsky/bin/activate
 
 ## Interfaces
 ### I2C
-The I2C interface needs to be activated on your SBC.  This can be done with `sudo raspi-config` on Raspberry Pi systems.  `sudo armbian-config` on Armbian.
+The I2C interface may be activated with `sudo raspi-config` on Raspberry Pi systems.  `sudo armbian-config` on Armbian.
 
 Use `i2cdetect -y 1` to inspect the I2C bus to find the correct address for your device.
 
@@ -95,11 +95,11 @@ On a Raspberry Pi, most people would use I2C bus 1 (pins 2/3).  However, there a
 ```
 
 ### SPI
-The SPI interface needs to be activated on your SBC.  This can be done with `sudo raspi-config` on Raspberry Pi systems.
+The SPI interface may be activated with `sudo raspi-config` on Raspberry Pi systems.
 
 
 ### 1-Wire
-The 1-Wire interface needs to be activated on your SBC.  This can be done with `sudo raspi-config` on Raspberry Pi systems.
+The 1-Wire interface may be activated with `sudo raspi-config` on Raspberry Pi systems.
 
 The default 1-Wire pin on Raspberry Pi devices is GPIO4 (pin 7).  This can be overridden in `/boot/firmware/config.txt`
 
