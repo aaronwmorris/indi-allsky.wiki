@@ -230,6 +230,42 @@ docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-all
 docker exec -it 012345678901 /home/allsky/venv/bin/python3 /home/allsky/indi-allsky/misc/home_assistant_auto_discovery.py
 ```
 
+### Setup D-Bus connection to read time
+```bash
+# Create matching user account for allsky
+sudo useradd -u 10001 -s /bin/false -M -l allsky-container
+
+# Create dbus policy file
+sudo tee /etc/dbus-1/system.d/allsky-timedate-policy.conf << 'EOF'
+<!DOCTYPE busconfig PUBLIC
+ "-//freedesktop//DTD D-BUS Bus Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/dbus/1.0/busconfig.dtd">
+<busconfig>
+  <policy user="allsky-container">
+    <allow send_destination="org.freedesktop.timedate1"/>
+    <allow receive_sender="org.freedesktop.timedate1"/>
+    <allow send_destination="org.freedesktop.timedate1"
+           send_interface="org.freedesktop.DBus.Properties"/>
+    <allow send_destination="org.freedesktop.timedate1"
+           send_interface="org.freedesktop.timedate1"/>
+  </policy>
+</busconfig>
+EOF
+
+# Reload dbus configuration
+sudo systemctl reload dbus
+```
+
+#### Docker compose change
+
+Add to [docker-compose.yaml]
+```yaml
+services:
+  gunicorn.indi.allsky:
+    volumes:
+      - /var/run/dbus/system_bus_socket:/var/run/dbus/system_bus_socket:ro
+```
+
 ## Frequently Asked Questions
 <details>
   <summary>Why compile INDI from source and not use the PPA?</summary>
