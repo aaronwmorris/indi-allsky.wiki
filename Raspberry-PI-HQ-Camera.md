@@ -5,7 +5,8 @@
     * libcamera performs AWB by taking multiple (up to 5) exposures at a given level to calculate the proper white balance.  This means a 60 second exposure can take up to 300 seconds (5 minutes!) to complete.  A significant amount of time is lost between exposures.
     * The libcamera AWB is very good at correcting the color balance, therefore disabling AWB will require additional settings to try to achieve similar results.
 1. Enable SCNR - Average Neutral
-    * When you enable RAW [DNG] mode, the data is RAW sensor data where no processing has been applied.  Modern color image sensors have a color bayer matrix with two green pixels for every red and blue which will result in a overall green bias in the image.
+    * When you enable RAW [DNG] mode, the data is RAW sensor data where no processing has been applied.
+    * Modern color image sensors have a color bayer matrix with two green pixels for every red and blue which will result in a overall green bias in the image.
     * The SCNR algorithm creates a synthetic green channel and does a decent job at removing the green bias.
 1. Set gamma correction to `2.0`
 1. Stretching
