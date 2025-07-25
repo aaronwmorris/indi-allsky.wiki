@@ -1,4 +1,24 @@
-# General
+## Recommended settings
+1. Use DNG RAW mode
+1. Use 16-22 gain at night
+1. Disable libcamera Auto-White Balance [AWB] at night
+    * libcamera performs AWB by taking multiple (up to 5) exposures at a given level to calculate the proper white balance.  This means a 60 second exposure can take up to 300 seconds (5 minutes!) to complete.  A significant amount of time is lost between exposures.
+    * The libcamera AWB is very good at correcting the color balance, therefore disabling AWB will require additional settings to try to achieve similar results.
+1. Enable SCNR - Average Neutral
+    * When you enable RAW [DNG] mode, the data is the RAW sensor data when has had no processing applied.  Color image sensors have two green pixels for every red and blue
+1. Set gamma correction to `2.0`
+1. Stretching
+    * Standard Deviation Cutoff with cutoff of `2.25`
+    * or Midtone Transer Function [MTF] - Shadow cutoff `0.03`
+1. [Optional] - Set Camera Bit depth to 16
+    * DNG RAW mode only
+    * The automatic bit depth detection sometimes goes haywire and will detect the wrong bit depth which will result in a dark or completely gray image.
+
+### JPEG mode
+If you elect to use JPEG mode with AWB disabled, an additional configuration will be necessary.
+1.  Disable Color Correction Matrix [CCM]
+    * Instructions below
+    
 
 ## DPC "Star Eater" Algorithm
 
