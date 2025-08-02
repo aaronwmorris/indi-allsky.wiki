@@ -3,6 +3,7 @@ Welcome to the indi-allsky wiki!
 # Setup
 * [Getting Started](Getting-Started)
 * [Frequently Asked Questions](FAQ)
+* [Known Camera Problems](Known-Camera-Problems)
 * [Upgrading indi-allsky](Updating-indi-allsky)
 * [Backup and Recovery](Backup-and-Recovery)
 * [Reset Configuration](Reset-Configuration)
