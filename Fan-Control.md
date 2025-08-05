@@ -17,6 +17,9 @@ This type of fan only supports two modes:  ON and OFF.  Any duty cycle applied t
 ## Fan - PWM
 The PWM fan may be set to different power levels by utilizing the hardware PWM support from the SBC pins.  This type requires the use of a MOSFET driver.  A relay will not work.
 
+## Fan - Software PWM
+PWM control is software managed by either the `RPi.GPIO` or `gpiozero` modules.  The frequency is much more limited with Software PWM.  The default frequency is 100Hz.
+
 ## WARNING
 **The pins from a SBC cannot be used to directly drive a fan.  Trying to do so WILL damage your system.**
 
