@@ -18,6 +18,9 @@ This type of dew heater only supports two modes:  ON and OFF.  Any duty cycle ap
 ## Dew Heater - PWM
 The PWM dew heater may be set to different power levels by utilizing the hardware PWM support from the SBC pins.  This type requires the use of a MOSFET driver.  A relay will not work.
 
+## Dew Heater - Software PWM
+PWM control is software managed by either the `RPi.GPIO` or `gpiozero` modules.  The frequency is much more limited with Software PWM.  The default frequency is 100Hz.
+
 ## WARNING
 **The pins from a SBC cannot be used to directly drive a dew heater.  Trying to do so WILL damage your system.**
 
