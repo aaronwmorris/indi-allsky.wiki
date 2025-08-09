@@ -12,6 +12,9 @@ If you receive a `PermissionDenied` exception when accessing GPIO pins
 
 https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
+## WARNING
+**The pins from a SBC cannot be used to directly drive a dew heater.  Trying to do so WILL damage your system.**
+
 ## Dew Heater - Standard
 This type of dew heater only supports two modes:  ON and OFF.  Any duty cycle applied to this dew heater will set it to FULL power.  This type may use either a relay or MOSFET driver.
 
@@ -21,14 +24,18 @@ The PWM dew heater may be set to different power levels by utilizing the hardwar
 ## Dew Heater - Software PWM
 PWM control is software managed by either the `RPi.GPIO` or `gpiozero` modules.  The frequency is much more limited with Software PWM.  The default frequency is 100Hz.
 
-## WARNING
-**The pins from a SBC cannot be used to directly drive a dew heater.  Trying to do so WILL damage your system.**
+## Adafruit Motor Shield/Hat
+Support for the Motor Shield (various models) with the PCA9685 PWM driver is supported by the Adafruit MotorKit python driver.  The Motor Shield is controlled via I2C.  The default I2C address is `0x60`
+
+| Possible pin values |
+| ------------------- |
+| `motor1`            |
+| `motor2`            |
+| `motor3`            |
+| `motor4`            |
+
 
 ### Raspberry Pi 5
-~~PWM support is not quite working yet.~~
-
-PWM appears to be working as of Sept 2024.
-
 #### Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
 ```
 source virtualenv/indi-allsky/bin/activate
