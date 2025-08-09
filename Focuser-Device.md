@@ -37,3 +37,16 @@ The NEMA17 stepper motor support 200 steps per revolution (1.8 degrees per step)
 | GPIO Pin 2   | DIR            |
 | GPIO Pin 3   | MS1 (optional) |
 | GPIO Pin 4   | Unused         |
+
+## Adafruit Motor Shield/Hat
+Support for the Motor Shield (various models) with the PCA9685 PWM driver is supported by the Adafruit MotorKit python driver.  The Motor Shield is controlled via I2C.  The default I2C address is `0x60`
+
+| Possible pin values |
+| ------------------- |
+| `stepper1`          |
+| `stepper2`          |
+| `motor1`            |
+| `motor2`            |
+
+### Not about Motor Shield
+The Motor Shield may be used for both the focus controller and Dew Heater and Fan drivers, however, it will likely not be possible to utilize the focus/stepper capability while the fan and dew heater is active.  The focus controller runs in the web interface, while dew heater/fan runs in the capture process.  Trying to access the same i2c device across multiple processes will likely fail.
