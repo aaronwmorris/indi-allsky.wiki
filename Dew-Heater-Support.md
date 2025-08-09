@@ -34,6 +34,8 @@ Support for the Motor Shield (various models) with the PCA9685 PWM driver is sup
 | `motor3`            |
 | `motor4`            |
 
+### Note about Motor Shield concurrent access
+The Motor Shield may be used for both the focus controller and Dew Heater and Fan drivers, however, it will likely not be possible to utilize the focus/stepper capability while the fan and dew heater is active.  The focus controller runs in the web interface, while dew heater/fan runs in the capture process.  Trying to access the same i2c device across multiple processes will likely fail.
 
 ### Raspberry Pi 5
 #### Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
