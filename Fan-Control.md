@@ -11,6 +11,9 @@ If you receive a `PermissionDenied` exception when accessing GPIO pins
 
 https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
+## WARNING
+**The pins from a SBC cannot be used to directly drive a fan.  Trying to do so WILL damage your system.**
+
 ## Fan - Standard
 This type of fan only supports two modes:  ON and OFF.  Any duty cycle applied to the fan will set it to FULL power.  This type may use either a relay or MOSFET driver.
 
@@ -20,8 +23,18 @@ The PWM fan may be set to different power levels by utilizing the hardware PWM s
 ## Fan - Software PWM
 PWM control is software managed by either the `RPi.GPIO` or `gpiozero` modules.  The frequency is much more limited with Software PWM.  The default frequency is 100Hz.
 
-## WARNING
-**The pins from a SBC cannot be used to directly drive a fan.  Trying to do so WILL damage your system.**
+## Adafruit Motor Shield/Hat
+Support for the Motor Shield (various models) with the PCA9685 PWM driver is supported by the Adafruit MotorKit python driver.  The Motor Shield is controlled via I2C.  The default I2C address is `0x60`
+
+| Possible pin values |
+| ------------------- |
+| `motor1`            |
+| `motor2`            |
+| `motor3`            |
+| `motor4`            |
+
+### Note about Motor Shield concurrent access
+The Motor Shield may be used for both the focus controller and Dew Heater and Fan drivers, however, it will likely not be possible to utilize the focus/stepper capability while the fan and dew heater is active.  The focus controller runs in the web interface, while dew heater/fan runs in the capture process.  Trying to access the same i2c device across multiple processes will likely fail.
 
 ### Raspberry Pi 5
 ~~PWM support is not quite working yet.~~
