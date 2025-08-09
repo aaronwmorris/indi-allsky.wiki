@@ -6,6 +6,13 @@ If you receive a `PermissionDenied` exception when accessing GPIO pins
 
 https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
+## Support Matrix
+| Device                  | Note |
+| ----------------------- | ---- |
+| 28BYJ-48 Stepper        | Working |
+| A4988 w/ NEMA17         | Not tested |
+| Adafruit Motor Shield   | Not tested |
+
 ## 28BYJ-48 Stepper Motor
 This is a common and inexpensive stepper motor that is commonly distributed with a ULN2003 driver.  This configuration only requires 4 GPIO pins (+GND and Power).
 
