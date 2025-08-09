@@ -37,6 +37,16 @@ Support for the Motor Shield (various models) with the PCA9685 PWM driver is sup
 ### Note about Motor Shield concurrent access
 The Motor Shield may be used for both the focus controller and Dew Heater and Fan drivers, however, it will likely not be possible to utilize the focus/stepper capability while the fan and dew heater is active.  The focus controller runs in the web interface, while dew heater/fan runs in the capture process.  Trying to access the same i2c device across multiple processes will likely fail.
 
+## DockerPi 4 Channel Relay
+The DockerPi 4 Channel Relay hat has individually controlled relays that are addressable at different i2c addresses.
+
+| Channel | Address |
+| ------- | ------- |
+| Relay 1 | `0x10`  |
+| Relay 2 | `0x11`  |
+| Relay 3 | `0x12`  |
+| Relay 4 | `0x13`  |
+
 ### Raspberry Pi 5
 #### Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
 ```
