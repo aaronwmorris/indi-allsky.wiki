@@ -149,7 +149,7 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | LTR390   | Light | Working |
 | MMC5983MA | Magnet | Working |
 | INA219   | Current | Working |
-| INA228   | Current | Untested |
+| INA228   | Current | Working |
 | INA23x   | Current | Untested |
 | INA3221  | Current | Untested |
 
