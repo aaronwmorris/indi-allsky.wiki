@@ -205,7 +205,7 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sensor_temp_7  | float        | May 2024   | Reserved |
 | sensor_temp_8  | float        | May 2024   | Reserved |
 | sensor_temp_9  | float        | May 2024   | Reserved |
-| sensor_temp_10<br>sensor_temp_11<br>...<br>sensor_temp_29  | float        | May 2024   | System temperatures as reported by psutil |
+| sensor_temp_10<br>sensor_temp_11<br>...<br>sensor_temp_59  | float        | May 2024   | System temperatures as reported by psutil |
 
 * Raspberry Pi 3/4 - `sensor_temp_10` should be the CPU temperature
 * Raspberry Pi 5 - `sensor_temp_10` should be CPU, `sensor_temp_11` the GPU
@@ -226,7 +226,7 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sensor_user_7  | float        | June 2024  | SQM Magnitude |
 | sensor_user_8  | float        |            | Reserved |
 | sensor_user_9  | float        |            | Reserved |
-| sensor_user_10<br>sensor_user_11<br>...<br>sensor_user_29  | float        | May 2024   | Temperature, Humidity, etc data |
+| sensor_user_10<br>sensor_user_11<br>...<br>sensor_user_59  | float        | May 2024   | Temperature, Humidity, etc data |
 
 ## Custom slots
 Use these slots to add custom values to the overlay (in `indi-allsky/processing.py`)
