@@ -16,7 +16,7 @@ The key to producing good star trails is excluding images which have too much br
 | Star Trails Use Existing Data     | True    | Re-use the ADU and Stars data from when the images were created. Disabling this will cause the ADU and Stars to be recalculated.  ADU is fast, but star detection can take 1-3 seconds per image. |
 | Star Trails Min Stars             | 0       | The minimum number of stars need to include the image |
 | Star Trails Max ADU               | 65      | Images with an average ADU above this value are excluded.  This value should be less than the the night time target ADU for the exposure scaling algorithm |
-| Star Trails Mask Threshold ADU    | 190     | When the average ADU is below the Max ADU, but the percentage of pixels is above this ADU, the image is excluded |
+| Star Trails Mask Threshold ADU    | 255     | When the average ADU is below the Max ADU, but the percentage of pixels is above this ADU, the image is excluded.  255 effectively disables this threshold. |
 | Star Trails Pixel Threshold       | 1.0     | Percentage of pixels used for the Mask Threshold |
 | Star Trails Timelapse             | True    | Generate a star trails timelapse video |
 | Star Trails Timelapse Minimum Frames | 250  | A video will only be generated when this number of frames are available for the timelapse |
