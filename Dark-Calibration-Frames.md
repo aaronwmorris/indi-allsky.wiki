@@ -86,7 +86,9 @@ You may delete all of the existing dark frames by running the `flush` command
 ```
 # navigate to indi-allsky git checkout folder
 cd indi-allsky
+```
 
+```
 source virtualenv/indi-allsky/bin/activate
 
 ./darks.py flush
