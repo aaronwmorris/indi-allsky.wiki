@@ -650,7 +650,7 @@ Returns 4 values:
 | ---- | ---- | ---- |
 | VCC  |      | 3.3v |
 | GND  |      |      |
-| SLC  | SLC  | Raspi pin 5 (GPIO 3) |
+| SCL  | SCL  | Raspi pin 5 (GPIO 3) |
 | MOSI | SDA  | Raspi pin 3 (GPIO 2) |
 | SI   | SI   | Pull high to enable i2c |
 
