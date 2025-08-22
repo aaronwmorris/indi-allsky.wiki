@@ -638,6 +638,10 @@ The AS3935 relies on interrupts to indicate when lightning strikes occur which r
 Use the following command to scan the lower 7 addresses.
 `i2cdetect -a -y 1 0x00 0x77`
 
+Testing:  An electronic lighter or powering up a fluorescent light (with ballast) can be a decent test to see if the sensor responds.  These will usually be detected as noise, not lightning strikes.
+
+Note:  The AS3935 module is basically a noise detector.  It is designed to detect EMF noise emissions that roughly correspond with what lightning strikes produce.  It is very susceptible to other noise.
+
 Returns 4 values:
 * `strike count`
 * `minimum distance`
