@@ -152,6 +152,7 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | INA228   | Current | Working |
 | INA23x   | Current | Untested |
 | INA3221  | Current | Untested |
+| AS3935   | Lightning | Working (beta) |
 
 
 ### OpenWeather Map ###
@@ -621,6 +622,22 @@ Returns 9 values:
 * `channel 3 voltage`
 * `channel 3 current`
 * `channel 3 watts`
+
+
+### AS3935 Lightning Sensor
+The AS3935 Lightning sensor has a SPI and i2c interface.  Common I2C addresses are `0x03` (default), `0x02`, and `0x01`
+
+The recommended configuration is the SPI interface.  The i2c interface has some documented stability problems.
+
+The AS3935 relies on interrupts to indicate when lightning strikes occur which requires a second GPIO pin.  In SPI mode, pin1 is CS, pin2 is INT.  In i2c mode, pin1 is not used (set any valid pin) and pin2 is INT.
+
+Returns 4 values:
+* `strike count`
+* `minimum distance`
+* `maximum distance`
+* `average distance`
+* `disturber count`
+* `noise count`
 
 
 ### Test Data Generator
