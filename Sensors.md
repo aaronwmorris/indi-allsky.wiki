@@ -652,7 +652,7 @@ Returns 4 values:
 | GND  |      |      |
 | SCL  | SCL  | Raspi pin 5 (GPIO 3) |
 | MOSI | SDA  | Raspi pin 3 (GPIO 2) |
-| SI   | SI   | Pull high to enable i2c |
+| SI   | SI   | Low SPI, High i2c |
 
 
 
