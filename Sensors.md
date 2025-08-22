@@ -65,6 +65,10 @@ The I2C interface may be activated with `sudo raspi-config` on Raspberry Pi syst
 
 Use `i2cdetect -y 1` to inspect the I2C bus to find the correct address for your device.
 
+#### i2c extended detection
+Use the following command to scan the lower 7 addresses.
+`i2cdetect -a -y 1 0x00 0x77`
+
 ```
 sudo apt-get install i2c-tools
 ```
@@ -631,6 +635,9 @@ The recommended configuration is the SPI interface.  The i2c interface has some 
 
 The AS3935 relies on interrupts to indicate when lightning strikes occur which requires a second GPIO pin.  In SPI mode, pin1 is CS, pin2 is INT.  In i2c mode, pin1 is not used (set any valid pin) and pin2 is INT.
 
+Use the following command to scan the lower 7 addresses.
+`i2cdetect -a -y 1 0x00 0x77`
+
 Returns 4 values:
 * `strike count`
 * `minimum distance`
@@ -638,6 +645,15 @@ Returns 4 values:
 * `average distance`
 * `disturber count`
 * `noise count`
+
+| Pin  | I2C  | Note |
+| ---- | ---- | ---- |
+| VCC  |      | 3.3v |
+| GND  |      |      |
+| SLC  | SLC  | Raspi pin 5 (GPIO 3) |
+| MOSI | SDA  | Raspi pin 3 (GPIO 2) |
+| SI   | SI   | Pull high to enable i2c |
+
 
 
 ### Test Data Generator
