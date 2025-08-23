@@ -47,7 +47,11 @@ The following distributions cannot have all Python vulnerabilities fully resolve
 armv6l CPUs used in the original Raspberry Pi (v1) and Pi Zero (v1) require special handling.  Many ARM 32-bit Python modules appear to be compiled against the armv7l target which may result in segfaults due to unsupported CPU instructions on armv6l CPUs.  The workaround is installing even older Python modules which do not contain the unsupported instructions.  _These older Python modules will contain security vulnerabilities._
 
 
-## Python 3.7 (Debian/Raspbian 10)
+## Python 3.9 (Debian/Raspberry Pi OS 11)
+Python 3.9 is end of life as of October 2025.  Python modules necessary for indi-allsky have already stopped supporting this python release and it is necessary to install older module versions.
+
+
+## Python 3.7 (Debian/Raspberry Pi OS 10)
 Python 3.7 is end of life as of June 2023.  Python modules necessary for indi-allsky have already stopped supporting this python release and the functional modules have known security vulnerabilities that cannot be fixed.
 
 
