@@ -119,3 +119,5 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
 
 ## Possible issues
 * If INDI is a newer release, there is a small chance that your camera might get renamed which would result in a new camera entry.  There are ways to rename the camera entries in the database, please open a support issue.
+
+* There is now a script `./misc/merge_cameras.py` to merge two camera entries into one and all of the images will be merged in the database.
