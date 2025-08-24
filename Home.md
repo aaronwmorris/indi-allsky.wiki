@@ -5,8 +5,6 @@ Welcome to the indi-allsky wiki!
 * [Frequently Asked Questions](FAQ)
 * [Known Camera Problems](Known-Camera-Problems)
 * [Upgrading indi-allsky](Updating-indi-allsky)
-* [Backup and Recovery](Backup-and-Recovery)
-* [Reset Configuration](Reset-Configuration)
 * [Password Management](Web-Interface-Password)
 * [INDI Configuration](INDI-custom-config)
 * [libcamera setup](libcamera-enablement)
@@ -17,6 +15,11 @@ Welcome to the indi-allsky wiki!
 * [Detection Masks](Detection-Masks)
 * [Docker](Docker)
 * [YouTube Uploads](Youtube-Uploads)
+
+# Backup and Recovery
+* [Backup and Recovery](Backup-and-Recovery)
+* [Reset Configuration](Reset-Configuration)
+* [Rebuilding the Database(Rebuilding-the-database)
 
 # Hardware
 * [Lens Information](Lens-Information)
