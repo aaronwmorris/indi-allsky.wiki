@@ -19,7 +19,7 @@ Welcome to the indi-allsky wiki!
 # Backup and Recovery
 * [Backup and Recovery](Backup-and-Recovery)
 * [Reset Configuration](Reset-Configuration)
-* [Rebuilding the Database(Rebuilding-the-database)
+* [Rebuilding the Database](Rebuilding-the-database)
 
 # Hardware
 * [Lens Information](Lens-Information)
