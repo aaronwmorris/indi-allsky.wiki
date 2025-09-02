@@ -92,7 +92,7 @@ https://play.google.com/store/apps/details?id=net.routix.mqttdash
 You may subscribe to topics from the CLI to debug the information being passed.
 
 ```
-mosquitto_sub -d -h localhost -p 1883 -u indi-allsky -P password123 -t 'indi-allsky/exposure'
+mosquitto_sub -d -h localhost -p 1883 -u mqtt_username -P password123 -t 'indi-allsky/exposure'
 ```
 
 Certificate validation will likely fail for `mosquitto_sub`, therefore it is easier to subscribe to the non-TLS port.
