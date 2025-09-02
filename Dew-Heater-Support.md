@@ -47,6 +47,18 @@ The DockerPi 4 Channel Relay hat has individually controlled relays that are add
 | Relay 3 | `0x12`  |
 | Relay 4 | `0x13`  |
 
+
+## MQTT Dew Heater Management
+The MQTT support is for situations where the camera is remote from the indi-allsky capture instance.  The dew heater will be controlled by a remote script that monitors the MQTT topics for the expected dew heater state.
+
+The dew heater `Pin` in the config will be used as the MQTT topic name for publishing.
+
+Monitor dew heater topic manually:
+```
+mosquitto_sub -d -h localhost -p 1883 -u indi-allsky -P password123 -t "dew_heater_topic"
+```
+
+
 ### Raspberry Pi 5
 #### Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
 ```
