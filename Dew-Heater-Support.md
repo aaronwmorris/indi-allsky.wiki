@@ -55,7 +55,7 @@ The dew heater `Pin` in the config will be used as the MQTT topic name for publi
 
 Monitor dew heater topic manually:
 ```
-mosquitto_sub -d -h localhost -p 1883 -u indi-allsky -P password123 -t "dew_heater_topic"
+mosquitto_sub -d -h localhost -p 1883 -u mqtt_username -P password123 -t "dew_heater_topic"
 ```
 
 
