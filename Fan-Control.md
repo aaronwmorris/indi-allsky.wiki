@@ -47,12 +47,12 @@ The DockerPi 4 Channel Relay hat has individually controlled relays that are add
 | Relay 4 | `0x13`  |
 
 
-## MQTT Dew Heater Management
-The MQTT support is for situations where the camera is remote from the indi-allsky capture instance.  The dew heater will be controlled by a remote script that monitors the MQTT topics for the expected dew heater state.
+## MQTT Fan Management
+The MQTT support is for situations where the camera is remote from the indi-allsky capture instance.  The fan will be controlled by a remote script that monitors the MQTT topics for the expected dew heater state.
 
-The dew heater `Pin` in the config will be used as the MQTT topic name for publishing.
+The fan `Pin` in the config will be used as the MQTT topic name for publishing.
 
-The `./misc/mqtt_remote_dew_heater_fan.py` script may be used to operate the fan on the remote system.
+The `./misc/mqtt_remote_dew_heater_fan.py` script may be used to operate the dew heater and fan on the remote system.
 
 Monitor dew heater and fan topic manually:
 ```
