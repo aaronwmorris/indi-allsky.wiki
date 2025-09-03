@@ -53,7 +53,7 @@ The MQTT support is for situations where the camera is remote from the indi-alls
 
 The dew heater `Pin` in the config will be used as the MQTT topic name for publishing.
 
-The `./misc/mqtt_remote_dew_heater_fan.py` script may be used to operate the fan on the remote system.
+The `./misc/mqtt_remote_dew_heater_fan.py` script may be used to operate the dew heater and fan on the remote system.
 
 Monitor dew heater and fan topic manually:
 ```
