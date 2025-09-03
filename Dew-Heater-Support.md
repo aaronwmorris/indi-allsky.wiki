@@ -53,9 +53,9 @@ The MQTT support is for situations where the camera is remote from the indi-alls
 
 The dew heater `Pin` in the config will be used as the MQTT topic name for publishing.
 
-Monitor dew heater topic manually:
+Monitor dew heater and fan topic manually:
 ```
-mosquitto_sub -d -h localhost -p 1883 -u mqtt_username -P password123 -t "dew_heater_topic"
+mosquitto_sub -d -h localhost -p 1883 -u mqtt_username -P password123 -t "dew_heater_topic" -t "fan_topic"
 ```
 
 
