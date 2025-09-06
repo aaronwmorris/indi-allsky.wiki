@@ -50,17 +50,9 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 ### jellyfin-ffmpeg
 Upgrading ffmpeg is only necessary if you want to take advantage of more modern GPU accelerated encoding or other newer features.  It is not recommended for general usage.
 
+* https://jellyfin.org/downloads/server
 * https://github.com/jellyfin/jellyfin-ffmpeg/releases/
 
-Debian apt repo setup
-```
-sudo mkdir -p /etc/apt/keyrings
-curl -fsSL https://repo.jellyfin.org/debian/jellyfin_team.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/jellyfin.gpg
-echo "deb [signed-by=/etc/apt/keyrings/jellyfin.gpg] https://repo.jellyfin.org/debian bookworm main" | sudo tee /etc/apt/sources.list.d/jellyfin.list
-
-sudo apt update
-sudo apt install jellyfin-ffmpeg7
-```
 
 The indi-allsky source will need to be updated in `indi_allsky/timelapse.py` to point to the new ffmpeg binary.
 
