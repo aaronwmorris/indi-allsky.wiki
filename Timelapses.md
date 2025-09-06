@@ -61,6 +61,21 @@ sudo apt update
 sudo apt install jellyfin-ffmpeg7
 ```
 
+The indi-allsky source will need to be updated in `indi_allsky/timelapse.py` to point to the new ffmpeg binary.
+
+```diff
+ class TimelapseGenerator(object):
+ 
+     ### System default
+-    ffmpeg_bin = 'ffmpeg'
++    #ffmpeg_bin = 'ffmpeg'
+ 
+     ### jellyfin-ffmpeg
+-    #ffmpeg_bin = '/usr/lib/jellyfin-ffmpeg/ffmpeg'
++    ffmpeg_bin = '/usr/lib/jellyfin-ffmpeg/ffmpeg'
+
+```
+
 ### Intel QSV
 ```
 sudo apt-get install \
