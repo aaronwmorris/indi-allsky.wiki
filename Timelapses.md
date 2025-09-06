@@ -44,6 +44,8 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 | h264 NVENC        | Nvidia GPU accelerated encoding |
 | h264 VAAPI        | AMD GPU accelerated encoding |
 
+:warning: The Nvidia, AMD, and Intel encoding targets are just the basic stub options.  There will likely be additional "EXTRA" options necessary to fully utilize these targets.
+
 
 ## Upgrade ffmpeg
 Upgrading ffmpeg is only necessary if you want to take advantage of more modern GPU accelerated encoding or other newer features.  It is **NOT** recommended for general usage.
