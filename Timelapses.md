@@ -46,9 +46,9 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 
 
 ## Upgrade ffmpeg
+Upgrading ffmpeg is only necessary if you want to take advantage of more modern GPU accelerated encoding or other newer features.  It is **NOT** recommended for general usage.
 
 ### jellyfin-ffmpeg
-Upgrading ffmpeg is only necessary if you want to take advantage of more modern GPU accelerated encoding or other newer features.  It is not recommended for general usage.
 
 * https://jellyfin.org/downloads/server
 * https://github.com/jellyfin/jellyfin-ffmpeg/releases/
