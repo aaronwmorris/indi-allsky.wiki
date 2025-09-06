@@ -51,7 +51,7 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 
 * https://github.com/jellyfin/jellyfin-ffmpeg/releases/
 
-apt repo setup
+Debian apt repo setup
 ```
 sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://repo.jellyfin.org/debian/jellyfin_team.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/jellyfin.gpg
