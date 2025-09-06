@@ -41,6 +41,23 @@ Memory requirements are primarily driven by the resolution of the timelapse gene
 | h264 v4l2m2m      | Raspberry Pi - Limited to 1920x1920 - Use Scaling |
 | h265 hvec v4l2m2m | Raspberry Pi - Limited to 1920x1920 - HVEC not supported by most browsers |
 | h264 QSV          | Intel accelerated encoder |
+| h264 NVENC        | Nvidia GPU accelerated encoding |
+| h264 VAAPI        | AMD GPU accelerated encoding |
+
+
+## Upgrade ffmpeg
+
+### jellyfin-ffmpeg
+
+* https://github.com/jellyfin/jellyfin-ffmpeg/releases/
+
+apt repo setup
+```
+sudo mkdir -p /etc/apt/keyrings
+curl -fsSL https://repo.jellyfin.org/debian/jellyfin_team.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/jellyfin.gpg
+echo "deb [signed-by=/etc/apt/keyrings/jellyfin.gpg] https://repo.jellyfin.org/debian bookworm main" | sudo tee /etc/apt/sources.list.d/jellyfin.list
+sudo apt update && sudo apt install -y jellyfin-ffmpeg7
+```
 
 ### Intel QSV
 ```
