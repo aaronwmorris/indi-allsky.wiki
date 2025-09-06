@@ -56,7 +56,9 @@ apt repo setup
 sudo mkdir -p /etc/apt/keyrings
 curl -fsSL https://repo.jellyfin.org/debian/jellyfin_team.gpg.key | sudo gpg --dearmor -o /etc/apt/keyrings/jellyfin.gpg
 echo "deb [signed-by=/etc/apt/keyrings/jellyfin.gpg] https://repo.jellyfin.org/debian bookworm main" | sudo tee /etc/apt/sources.list.d/jellyfin.list
-sudo apt update && sudo apt install -y jellyfin-ffmpeg7
+
+sudo apt update
+sudo apt install jellyfin-ffmpeg7
 ```
 
 ### Intel QSV
