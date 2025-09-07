@@ -56,7 +56,7 @@ The `./misc/mqtt_remote_dew_heater_fan.py` script may be used to operate the dew
 
 Monitor dew heater and fan topic manually:
 ```
-mosquitto_sub -d -h localhost -p 1883 -u mqtt_username -P password123 -t "dew_heater_topic" -t "fan_topic"
+mosquitto_sub -d -V mqttv5 -F %j -h localhost -p 1883 -u mqtt_username -P password123 -t "dew_heater_topic" -t "fan_topic"
 ```
 
 
