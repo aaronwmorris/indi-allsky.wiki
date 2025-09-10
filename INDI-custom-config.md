@@ -461,6 +461,7 @@ For example:
     }
 }
 ```
+The capture format should set the camera to RAW mode.  See `./misc/camera_properties.py` to determine the correct FORMAT for your model.
 * Canon 1300D: `FORMAT_9`
 * Canon 450D: `FORMAT_7`
 * Canon 5D: `FORMAT_7`
