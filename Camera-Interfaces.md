@@ -13,6 +13,11 @@ Key Settings:
 ## libcamera
 The libcamera interface utilizes the libcamera command-line interface rpicam-still or libcamera-still to interface with CSI/MIPI connected cameras such as the Raspberry PI HQ Camera.  The libcamera interface supports RAW image capture via the DNG file format.  You may also utilize JPEG capture and the AWB features of libcamera.
 
+## MQTT - libcamera
+This interface allows you to control exposures on a remote Raspberry Pi with a CSI/MIPI camera.  The script `./misc/mqtt_remote_libcamera.py` can be installed on the remote Raspberry Pi and listens for exposure requests on an MQTT topic.  Once the exposure is completed, the image and metadata are sent back on a different MQTT topic for indi-allsky to process.
+
+* `MQTT_HOSTNAME=hostname MQTT_USERNAME=username MQTT_PASSWORD=password ./misc/mqtt_remote_libcamera.py`
+
 Key Settings:
 * AWB: libcamera AWB performs white balancing in camera.  libcamera takes multiple exposures and returns the best result.  The lag of the multiple exposures is not noticeable a low exposures during the day, but at night, a 15 second exposure might take 1 minute or more to complete.
 * DNG RAW mode - indi-allsky processes the DNG RAW data by default, but you may revert to JPEG mode.  DNG mode is recommended if you want to take Dark frames.
