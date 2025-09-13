@@ -14,7 +14,7 @@ Key Settings:
 The libcamera interface utilizes the libcamera command-line interface rpicam-still or libcamera-still to interface with CSI/MIPI connected cameras such as the Raspberry PI HQ Camera.  The libcamera interface supports RAW image capture via the DNG file format.  You may also utilize JPEG capture and the AWB features of libcamera.
 
 ## MQTT - libcamera
-This interface allows you to control exposures on a remote Raspberry Pi with a CSI/MIPI camera.  The script `./misc/mqtt_remote_libcamera.py` can be installed on the remote Raspberry Pi and listens for exposure requests on an MQTT topic.  Once the exposure is completed, the image and metadata are sent back on a different MQTT topic for indi-allsky to process.
+This interface allows you to control exposures on a remote Raspberry Pi with a CSI/MIPI camera via MQTT.  The script `./misc/mqtt_remote_libcamera.py` can be installed on the remote Raspberry Pi and listens for exposure requests on an MQTT topic.  Once the exposure is completed, the image and metadata are sent back on a different MQTT topic for indi-allsky to process.
 
 * `MQTT_HOSTNAME=hostname MQTT_USERNAME=username MQTT_PASSWORD=password ./misc/mqtt_remote_libcamera.py`
 
