@@ -61,6 +61,14 @@ dtoverlay=imx462,clock-frequency=74250000
 #gpu_mem=32
 ```
 
+### IMX327
+Add to `/boot/firmware/config.txt`
+```
+dtoverlay=imx327,clock-frequency=74250000
+# imx327 requires minimum 32MB of GPU memory
+#gpu_mem=32
+```
+
 ### IMX519
 Add to `/boot/firmware/config.txt`
 ```
