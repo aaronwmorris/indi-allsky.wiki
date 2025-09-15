@@ -392,3 +392,39 @@ Available controls:
     AeMeteringMode : [0..3]
     AeExposureMode : [0..3]
 ```
+
+## ov64a40 (Owl sight)
+Found in allsky forums
+
+```
+Available controls:
+    Sharpness : [0.000000..16.000000]
+    AwbEnable : [false..true]
+    Contrast : [0.000000..32.000000]
+    Saturation : [0.000000..32.000000]
+    Brightness : [-1.000000..1.000000]
+    AfWindows : [(0, 0)/0x0..(65535, 65535)/65535x65535]
+    AeFlickerPeriod : [100..1000000]
+    HdrMode : [0..4]
+    ExposureValue : [-8.000000..8.000000]
+    AeExposureMode : [0..3]
+    AfTrigger : [0..1]
+    AeMeteringMode : [0..3]
+    AeFlickerMode : [0..1]
+    AwbMode : [0..7]
+    AnalogueGain : [1.000000..15.992188]
+    LensPosition : [0.000000..32.000000]
+    AfRange : [0..2]
+    StatsOutputEnable : [false..true]
+    AfSpeed : [0..1]
+    AfMetering : [0..1]
+    ColourGains : [0.000000..32.000000]
+    ScalerCrop : [(0, 0)/582x438..(0, 0)/9280x6976]
+    AfMode : [0..2]
+    AeEnable : [false..true]
+    NoiseReductionMode : [0..4]
+    AeConstraintMode : [0..3]
+    FrameDurationLimits : [130559..608453664]
+    ExposureTime : [580..0]
+    AfPause : [0..2]
+```
