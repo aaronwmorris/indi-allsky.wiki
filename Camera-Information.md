@@ -75,6 +75,48 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
     SyncMode : [0..2]
 ```
 
+## imx378
+Reports as imx477
+
+```
+0 : imx477 [4056x3040 12-bit RGGB] (/base/soc/i2c0mux/i2c@1/imx477@1a)
+    Modes: 'SRGGB10_CSI2P' : 1332x990 [120.05 fps - (696, 528)/2664x1980 crop]
+           'SRGGB12_CSI2P' : 2028x1080 [50.03 fps - (0, 440)/4056x2160 crop]
+                             2028x1520 [40.01 fps - (0, 0)/4056x3040 crop]
+                             4056x3040 [10.00 fps - (0, 0)/4056x3040 crop]
+
+    Available controls for 4056x3040 SRGGB12_CSI2P mode:
+    ----------------------------------------------------
+    AeConstraintMode : [0..3]
+    AeEnable : [false..true]
+    AeExposureMode : [0..3]
+    AeFlickerMode : [0..1]
+    AeFlickerPeriod : [100..1000000]
+    AeMeteringMode : [0..3]
+    AnalogueGain : [1.000000..22.260870]
+    AnalogueGainMode : [0..1]
+    AwbEnable : [false..true]
+    AwbMode : [0..7]
+    Brightness : [-1.000000..1.000000]
+    CnnEnableInputTensor : [false..true]
+    ColourCorrectionMatrix : [0.000000..8.000000]
+    ColourGains : [0.000000..32.000000]
+    ColourTemperature : [100..100000]
+    Contrast : [0.000000..32.000000]
+    ExposureTime : [114..694422939]
+    ExposureTimeMode : [0..1]
+    ExposureValue : [-8.000000..8.000000]
+    FrameDurationLimits : [100000..694434742]
+    HdrMode : [0..4]
+    NoiseReductionMode : [0..4]
+    Saturation : [0.000000..32.000000]
+    ScalerCrop : [(0, 0)/64x64..(0, 0)/4056x3040]
+    Sharpness : [0.000000..16.000000]
+    StatsOutputEnable : [false..true]
+    SyncFrames : [1..1000000]
+    SyncMode : [0..2]
+```
+
 ## imx708
 Arducam module
 
