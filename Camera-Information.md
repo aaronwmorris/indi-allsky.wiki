@@ -151,3 +151,34 @@ StatsOutputEnable : [false..true]
 SyncFrames : [1..1000000]
 SyncMode : [0..2]
 ```
+
+## imx296 (gs)
+```
+0 : imx296 [1456x1088 10-bit MONO] (/base/soc/i2c0mux/i2c@1/imx296@1a)
+    Modes: 'R10_CSI2P' : 1456x1088 [60.38 fps - (0, 0)/1456x1088 crop]
+
+    Available controls for 1456x1088 R10_CSI2P mode:
+    ------------------------------------------------
+    AeConstraintMode : [0..3]
+    AeEnable : [false..true]
+    AeExposureMode : [0..3]
+    AeFlickerMode : [0..1]
+    AeFlickerPeriod : [100..1000000]
+    AeMeteringMode : [0..3]
+    AnalogueGain : [1.000000..251.188644]
+    AnalogueGainMode : [0..1]
+    Brightness : [-1.000000..1.000000]
+    CnnEnableInputTensor : [false..true]
+    Contrast : [0.000000..32.000000]
+    ExposureTime : [29..15534385]
+    ExposureTimeMode : [0..1]
+    ExposureValue : [-8.000000..8.000000]
+    FrameDurationLimits : [16562..15534444]
+    HdrMode : [0..4]
+    NoiseReductionMode : [0..4]
+    ScalerCrop : [(0, 0)/64x64..(0, 0)/1456x1088]
+    Sharpness : [0.000000..16.000000]
+    StatsOutputEnable : [false..true]
+    SyncFrames : [1..1000000]
+    SyncMode : [0..2]
+```
