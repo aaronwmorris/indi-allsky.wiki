@@ -31,3 +31,123 @@ indi-allsky works on a wide variety of cameras across several vendors.  Picking 
 | QHY5LII    | QHY        | 1280 x 960  |            |          | No info          | 12      | 3.75   |      |
 | Mars C (imx462) | Player One | 1944 x 1096 |            |          | No info          | 12    | 2.9    | RGGB |
 | T7C        | Daytson    | 1280 x 960  |            |          | No info          | 12      | 3.75   | GRBG |
+
+
+# libcamera
+
+## imx477
+```
+0 : imx477 [4056x3040 12-bit RGGB] (/base/soc/i2c0mux/i2c@1/imx477@1a)
+    Modes: 'SRGGB10_CSI2P' : 1332x990 [120.05 fps - (696, 528)/2664x1980 crop]
+           'SRGGB12_CSI2P' : 2028x1080 [50.03 fps - (0, 440)/4056x2160 crop]
+                             2028x1520 [40.01 fps - (0, 0)/4056x3040 crop]
+                             4056x3040 [10.00 fps - (0, 0)/4056x3040 crop]
+
+    Available controls for 4056x3040 SRGGB12_CSI2P mode:
+    ----------------------------------------------------
+    AeConstraintMode : [0..3]
+    AeEnable : [false..true]
+    AeExposureMode : [0..3]
+    AeFlickerMode : [0..1]
+    AeFlickerPeriod : [100..1000000]
+    AeMeteringMode : [0..3]
+    AnalogueGain : [1.000000..22.260870]
+    AnalogueGainMode : [0..1]
+    AwbEnable : [false..true]
+    AwbMode : [0..7]
+    Brightness : [-1.000000..1.000000]
+    CnnEnableInputTensor : [false..true]
+    ColourCorrectionMatrix : [0.000000..8.000000]
+    ColourGains : [0.000000..32.000000]
+    ColourTemperature : [100..100000]
+    Contrast : [0.000000..32.000000]
+    ExposureTime : [114..694422939]
+    ExposureTimeMode : [0..1]
+    ExposureValue : [-8.000000..8.000000]
+    FrameDurationLimits : [100000..694434742]
+    HdrMode : [0..4]
+    NoiseReductionMode : [0..4]
+    Saturation : [0.000000..32.000000]
+    ScalerCrop : [(0, 0)/64x64..(0, 0)/4056x3040]
+    Sharpness : [0.000000..16.000000]
+    StatsOutputEnable : [false..true]
+    SyncFrames : [1..1000000]
+    SyncMode : [0..2]
+```
+
+## imx462
+```
+0 : imx462 [1920x1080 12-bit RGGB] (/base/soc/i2c0mux/i2c@1/imx290@1a)
+    Modes: 'SRGGB10_CSI2P' : 1280x720 [60.00 fps - (320, 180)/1280x720 crop]
+                             1920x1080 [60.00 fps - (0, 0)/1920x1080 crop]
+           'SRGGB12_CSI2P' : 1280x720 [60.00 fps - (320, 180)/1280x720 crop]
+                             1920x1080 [60.00 fps - (0, 0)/1920x1080 crop]
+
+    Available controls for 1920x1080 SRGGB10_CSI2P mode:
+    ----------------------------------------------------
+    AeConstraintMode : [0..3]
+    AeEnable : [false..true]
+    AeExposureMode : [0..3]
+    AeFlickerMode : [0..1]
+    AeFlickerPeriod : [100..1000000]
+    AeMeteringMode : [0..3]
+    AnalogueGain : [1.000000..29.512093]
+    AnalogueGainMode : [0..1]
+    AwbEnable : [false..true]
+    AwbMode : [0..7]
+    Brightness : [-1.000000..1.000000]
+    CnnEnableInputTensor : [false..true]
+    ColourCorrectionMatrix : [0.000000..8.000000]
+    ColourGains : [0.000000..32.000000]
+    ColourTemperature : [100..100000]
+    Contrast : [0.000000..32.000000]
+    ExposureTime : [14..115686258]
+    ExposureTimeMode : [0..1]
+    ExposureValue : [-8.000000..8.000000]
+    FrameDurationLimits : [16666..115687148]
+    HdrMode : [0..4]
+    NoiseReductionMode : [0..4]
+    Saturation : [0.000000..32.000000]
+    ScalerCrop : [(0, 0)/64x64..(0, 0)/1920x1080]
+    Sharpness : [0.000000..16.000000]
+    StatsOutputEnable : [false..true]
+    SyncFrames : [1..1000000]
+    SyncMode : [0..2]
+```
+
+## imx335
+```
+0 : imx335 [2592x1944 12-bit RGGB] (/base/soc/i2c0mux/i2c@1/imx335@1a)
+Modes: 'SRGGB10_CSI2P' : 2592x1944 [29.99 fps - (0, 0)/2592x1944 crop]
+'SRGGB12_CSI2P' : 2592x1944 [29.99 fps - (0, 0)/2592x1944 crop]
+Available controls for 2592x1944 SRGGB10_CSI2P mode:
+----------------------------------------------------
+AeConstraintMode : [0..3]
+AeEnable : [false..true]
+AeExposureMode : [0..3]
+AeFlickerMode : [0..1]
+AeFlickerPeriod : [100..1000000]
+AeMeteringMode : [0..3]
+AnalogueGain : [1.000000..1000.000000]
+AnalogueGainMode : [0..1]
+AwbEnable : [false..true]
+AwbMode : [0..7]
+Brightness : [-1.000000..1.000000]
+CnnEnableInputTensor : [false..true]
+ColourCorrectionMatrix : [0.000000..8.000000]
+ColourGains : [0.000000..32.000000]
+ColourTemperature : [100..100000]
+Contrast : [0.000000..32.000000]
+ExposureTime : [7..1000190]
+ExposureTimeMode : [0..1]
+ExposureValue : [-8.000000..8.000000]
+FrameDurationLimits : [33340..1000256]
+HdrMode : [0..4]
+NoiseReductionMode : [0..4]
+Saturation : [0.000000..32.000000]
+ScalerCrop : [(0, 0)/64x64..(0, 0)/2592x1944]
+Sharpness : [0.000000..16.000000]
+StatsOutputEnable : [false..true]
+SyncFrames : [1..1000000]
+SyncMode : [0..2]
+```
