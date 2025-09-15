@@ -364,3 +364,31 @@ SyncMode : [0..2]
     SyncFrames : [1..1000000]
     SyncMode : [0..2]
 ```
+
+## imx283
+Found in allsky forums
+
+```
+Available controls:
+    Sharpness : [0.000000..16.000000]
+    AwbEnable : [false..true]
+    Contrast : [0.000000..32.000000]
+    Saturation : [0.000000..32.000000]
+    Brightness : [-1.000000..1.000000]
+    AeFlickerPeriod : [100..1000000]
+    HdrMode : [0..4]
+    ExposureValue : [-8.000000..8.000000]
+    ColourGains : [0.000000..32.000000]
+    StatsOutputEnable : [false..true]
+    ScalerCrop : [(0, 0)/337x228..(0, 0)/5472x3648]
+    ExposureTime : [58..129373756]
+    AeEnable : [false..true]
+    NoiseReductionMode : [0..4]
+    AeConstraintMode : [0..3]
+    FrameDurationLimits : [55577..164960255]
+    AnalogueGain : [1.000000..22.505495]
+    AeFlickerMode : [0..1]
+    AwbMode : [0..7]
+    AeMeteringMode : [0..3]
+    AeExposureMode : [0..3]
+```
