@@ -164,6 +164,56 @@ Arducam module
     SyncMode : [0..2]
 ```
 
+## imx519
+Arducam module
+
+```
+0 : imx519 [4656x3496 10-bit RGGB] (/base/axi/pcie@1000120000/rp1/i2c@88000/imx519@1a)
+    Modes: 'SRGGB10_CSI2P' : 1280x720 [80.01 fps - (1048, 1042)/2560x1440 crop]
+                             1920x1080 [60.05 fps - (408, 674)/3840x2160 crop]
+                             2328x1748 [30.00 fps - (0, 0)/4656x3496 crop]
+                             3840x2160 [18.00 fps - (408, 672)/3840x2160 crop]
+                             4656x3496 [9.00 fps - (0, 0)/4656x3496 crop]
+
+    Available controls for 4656x3496 SRGGB10_CSI2P mode:
+    ----------------------------------------------------
+    AeConstraintMode : [0..3]
+    AeEnable : [false..true]
+    AeExposureMode : [0..3]
+    AeFlickerMode : [0..1]
+    AeFlickerPeriod : [100..1000000]
+    AeMeteringMode : [0..3]
+    AfMetering : [0..1]
+    AfMode : [0..2]
+    AfPause : [0..2]
+    AfRange : [0..2]
+    AfSpeed : [0..1]
+    AfTrigger : [0..1]
+    AfWindows : [(0, 0)/0x0..(65535, 65535)/65535x65535]
+    AnalogueGain : [1.000000..16.000000]
+    AnalogueGainMode : [0..1]
+    AwbEnable : [false..true]
+    AwbMode : [0..7]
+    Brightness : [-1.000000..1.000000]
+    CnnEnableInputTensor : [false..true]
+    ColourGains : [0.000000..32.000000]
+    ColourTemperature : [100..100000]
+    Contrast : [0.000000..32.000000]
+    ExposureTime : [592..248567756]
+    ExposureTimeMode : [0..1]
+    ExposureValue : [-8.000000..8.000000]
+    FrameDurationLimits : [111092..248572499]
+    HdrMode : [0..4]
+    LensPosition : [0.000000..32.000000]
+    NoiseReductionMode : [0..4]
+    Saturation : [0.000000..32.000000]
+    ScalerCrop : [(0, 0)/51x39..(0, 0)/4656x3496]
+    Sharpness : [0.000000..16.000000]
+    StatsOutputEnable : [false..true]
+    SyncFrames : [1..1000000]
+    SyncMode : [0..2]
+```
+
 ## imx335
 ```
 0 : imx335 [2592x1944 12-bit RGGB] (/base/soc/i2c0mux/i2c@1/imx335@1a)
