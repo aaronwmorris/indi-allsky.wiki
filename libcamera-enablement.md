@@ -13,6 +13,7 @@
 | imx327             | imx327   |        | Untested |
 | Camera Module v3   | imx708   | A      |      |
 | GS Camera Module   | imx296   | A      |      |
+| imx335             | imx335   | C      | Max exposure: 1s |
 
 
 ## Instructions
