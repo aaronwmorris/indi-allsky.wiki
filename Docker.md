@@ -32,59 +32,6 @@ Use the `setup_env.sh` script to setup your .env environment file and ssl certif
 ./setup_env.sh
 ```
 
-### Example .env
-* Note: in July 2023, I renamed several variables starting with `INDI_ALLSKY_` to `INDIALLSKY_` for consistency.
-
-```
-INDIALLSKY_INDI_CCD_DRIVER=indi_simulator_ccd
-INDIALLSKY_INDI_GPS_DRIVER=
-
-INDIALLSKY_TIMEZONE=America/New_York
-
-# This folder needs to be shared to the capture, gunicorn, and webserver containers
-INDIALLSKY_IMAGE_FOLDER=/var/www/html/allsky/images
-
-# Set to "true" (without quotes) to take dark frames instead of normal image capture
-INDIALLSKY_DARK_CAPTURE_ENABLE=false
-INDIALLSKY_DARK_CAPTURE_MODE=sigmaclip
-INDIALLSKY_DARK_CAPTURE_BITMAX=16
-INDIALLSKY_DARK_CAPTURE_DAYTIME=--daytime
-
-# Folder for temporary files in capture process.  Uncomment to activate
-#CAPTURE_TMPDIR=/tmp
-
-INDIALLSKY_FLASK_AUTH_ALL_VIEWS=false
-INDIALLSKY_FLASK_SECRET_KEY=0000000000000000000000000000000000000000000000000000000000000000
-INDIALLSKY_FLASK_PASSWORD_KEY=00000000000000000000000000000000000000000000
-
-INDIALLSKY_WEB_USER=username
-INDIALLSKY_WEB_PASS=password
-INDIALLSKY_WEB_NAME=First Last
-INDIALLSKY_WEB_EMAIL=foobar@example.com
-
-INDIALLSKY_MOSQUITTO_USER=username
-INDIALLSKY_MOSQUITTO_PASS=password
-
-# Set to "true" (without quotes) to generate a users API key
-# remember to set back to "false" after first run
-INDIALLSKY_WEB_GENERATE_APIKEY=false
-
-# Only used on the debian build
-INDIALLSKY_INDI_VERSION=v2.0.3
-INDIALLSKY_LIBCAMERA_TAG=HEAD
-INDIALLSKY_RPICAM_APPS_TAG=HEAD
-
-INDIALLSKY_MARIADB_HOST=mariadb.indi.allsky
-INDIALLSKY_MARIADB_PORT=3306
-INDIALLSKY_MARIADB_SSL=false
-INDIALLSKY_MARIADB_CHARSET=utf8mb4
-INDIALLSKY_MARIADB_COLLATION=utf8mb4_unicode_ci
-
-MARIADB_RANDOM_ROOT_PASSWORD=yes
-MARIADB_DATABASE=indi_allsky
-MARIADB_USER=indi_allsky_own
-MARIADB_PASSWORD=randomlygeneratedpassword
-```
 
 ### Update camera driver
 If you have a ZWO camera, change the driver to the following
