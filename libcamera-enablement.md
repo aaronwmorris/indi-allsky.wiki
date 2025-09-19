@@ -125,23 +125,21 @@ dtoverlay=ov64a40
 sudo dtoverlay ov64a40
 ```
 
-#### Low Speed (arducam software?)
+#### Low Speed
 * There is likely no difference between low and high speeds in an all sky system
 
 ```
 camera_auto_detect=0
 
-dtoverlay=ov64a40
-#dtoverlay=ov64a40,link-frequency=360000000
+dtoverlay=ov64a40,link-frequency=360000000
 #gpu_mem=128
 ```
 
-#### High Speed (arducam software?)
+#### High Speed (default)
 ```
 camera_auto_detect=0
 
-dtoverlay=ov64a40
-#dtoverlay=ov64a40,link-frequency=456000000
+dtoverlay=ov64a40,link-frequency=456000000
 #gpu_mem=128
 ```
 
