@@ -57,14 +57,26 @@ dtoverlay=imx708
 ### IMX462
 Add to `/boot/firmware/config.txt`
 ```
+camera_auto_detect=0
+
 dtoverlay=imx462,clock-frequency=74250000
 # imx462 requires minimum 32MB of GPU memory
+#gpu_mem=32
+```
+
+#### Arducam IMX462
+```
+camera_auto_detect=0
+
+dtoverlay=arducam-pivariety
 #gpu_mem=32
 ```
 
 ### IMX327
 Add to `/boot/firmware/config.txt`
 ```
+camera_auto_detect=0
+
 dtoverlay=imx327,clock-frequency=74250000
 # imx327 requires minimum 32MB of GPU memory
 #gpu_mem=32
@@ -73,6 +85,8 @@ dtoverlay=imx327,clock-frequency=74250000
 ### IMX519
 Add to `/boot/firmware/config.txt`
 ```
+camera_auto_detect=0
+
 dtoverlay=imx519
 # imx519 requires minimum 32MB of GPU memory
 #gpu_mem=32
@@ -80,6 +94,8 @@ dtoverlay=imx519
 
 ### IMX296 (Global Shutter)
 ```
+camera_auto_detect=0
+
 dtoverlay=imx296
 # imx296 requires minimum 32MB of GPU memory
 #gpu_mem=32
@@ -87,6 +103,9 @@ dtoverlay=imx296
 
 ### 64mp HawkEye
 ```
+# requires arducam software
+camera_auto_detect=0
+
 dtoverlay=arducam-64mp
 gpu_mem=128
 ```
@@ -94,18 +113,36 @@ gpu_mem=128
 ### 64mp OwlSight
 * There is likely no difference between low and high speeds in an all sky system
 
-Low Speed
 ```
-dtoverlay=ov64a40,link-frequency=360000000
 camera_auto_detect=0
-gpu_mem=128
+#dtoverlay=vc4-kms-v3d,cma-512
+
+
+dtoverlay=ov64a40
+#gpu_mem=128
 ```
 
-High Speed
 ```
-dtoverlay=ov64a40,link-frequency=456000000
+# The overlay will not load automatically for me
+sudo dtoverlay ov64a40
+```
+
+#### Low Speed
+```
 camera_auto_detect=0
-gpu_mem=128
+
+dtoverlay=ov64a40
+#dtoverlay=ov64a40,link-frequency=360000000
+#gpu_mem=128
+```
+
+#### High Speed
+```
+camera_auto_detect=0
+
+dtoverlay=ov64a40
+#dtoverlay=ov64a40,link-frequency=456000000
+#gpu_mem=128
 ```
 
 # Customizations
