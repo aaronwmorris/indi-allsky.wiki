@@ -6,8 +6,8 @@
 | HQ Camera          | imx477   | A      |
 | imx378             | imx378   | A      | Virtually identical to imx477 |
 | imx519             | imx519   | A      |      |
-| HawkEye 64MP       | imx682   | A      | Processing RAW/DNG bin1 data is slow on SBCs.  RAW frames are 122MB. |
-| OwlSight 64MP      | ov64a40  | A      |      |
+| HawkEye 64MP       | imx682   | B      | Processing RAW/DNG bin1 data is slow on SBCs.  RAW frames are 122MB. |
+| OwlSight 64MP      | ov64a40  | B      | Exposure is not linear in bin 2 and 4 |
 | imx290             | imx290   |        | Untested |
 | imx462             | imx462   | A      |  |
 | imx327             | imx327   |        | Untested |
