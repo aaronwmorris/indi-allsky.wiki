@@ -1,19 +1,19 @@
 # Modules
 | Module             | Sensor   | Rating | Notes |
 | ------------------ | -------- | ------ | ----- |
-| Camera Module v1   | ov5647   | B      | Max exposure: 6s |
-| Camera Module v2   | imx219   | B      | Max exposure: 11s |
-| HQ Camera          | imx477   | A      |
+| Camera Module v1   | ov5647   | C      | Max exposure: 6s |
+| Camera Module v2   | imx219   | C      | Max exposure: 11s |
+| HQ Camera          | imx477   | A      |      |
+| Camera Module v3   | imx708   | A      |      |
 | imx378             | imx378   | A      | Virtually identical to imx477 |
 | imx519             | imx519   | A      |      |
 | HawkEye 64MP       | imx682   | B      | Processing RAW/DNG bin1 data is slow on SBCs.  RAW frames are 122MB. |
 | OwlSight 64MP      | ov64a40  | B      | Exposure is not linear in bin 2 and 4 |
 | imx290             | imx290   |        | Untested |
-| imx462             | imx462   | A      |  |
-| imx327             | imx327   |        | Untested |
-| Camera Module v3   | imx708   | A      |      |
+| imx462             | imx462   | A      | Very sensitive to noise in higher gains (+16) |
+| imx327             | imx327   | A      | Very sensitive to noise in higher gains (+16) |
 | GS Camera Module   | imx296   | A      |      |
-| imx335             | imx335   | C      | Max exposure: 1s |
+| imx335             | imx335   | D      | Max exposure: 1s |
 
 
 ## Instructions
