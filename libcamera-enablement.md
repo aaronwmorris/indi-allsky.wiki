@@ -7,7 +7,7 @@
 | imx378             | imx378   | A      | Virtually identical to imx477 |
 | imx519             | imx519   | A      |      |
 | HawkEye 64MP       | imx682   | A      | Processing RAW/DNG bin1 data is slow on SBCs.  RAW frames are 122MB. |
-| OwlSight 64MP      | ov64a40  | ?      |      |
+| OwlSight 64MP      | ov64a40  | A      |      |
 | imx290             | imx290   |        | Untested |
 | imx462             | imx462   | A      |  |
 | imx327             | imx327   |        | Untested |
@@ -111,8 +111,6 @@ gpu_mem=128
 ```
 
 ### 64mp OwlSight
-* There is likely no difference between low and high speeds in an all sky system
-
 ```
 camera_auto_detect=0
 #dtoverlay=vc4-kms-v3d,cma-512
@@ -127,7 +125,9 @@ dtoverlay=ov64a40
 sudo dtoverlay ov64a40
 ```
 
-#### Low Speed
+#### Low Speed (arducam software?)
+* There is likely no difference between low and high speeds in an all sky system
+
 ```
 camera_auto_detect=0
 
@@ -136,7 +136,7 @@ dtoverlay=ov64a40
 #gpu_mem=128
 ```
 
-#### High Speed
+#### High Speed (arducam software?)
 ```
 camera_auto_detect=0
 
