@@ -10,5 +10,8 @@ Some cameras have known problems.  This page is to consolidate this information.
 ## ASI676MC
 [ASI676MC Known Issues](ASI676MC-Known-Issues)
 
-## ASI224MC
+### ASI224MC
 See the ASI676MC known issues.  The ASI224MC appears to have a similar behavior to the ASI676MC where there are occasional purple images.
+
+## Altair
+[Altair Known Issues](Altair-Known-Issues)
