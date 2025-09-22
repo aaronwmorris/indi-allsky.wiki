@@ -20,6 +20,8 @@
 If you elect to use JPEG mode with AWB disabled, an additional configuration will be necessary.
 1.  Disable Color Correction Matrix [CCM]
     * A bug was recently discovered in libcamera that incorrectly applies the CCM to images when AWB is disabled.  The CCM assumes a proper white balance is in place to properly color calibration.
+        * https://github.com/raspberrypi/rpicam-apps/issues/784
+        * https://github.com/aaronwmorris/indi-allsky/issues/1888
     * When SCNR is applied to the RPi HQ Camera jpeg images (with AWB disabled) the resulting image will have a blue bias.
     * As of Sept 2025, rpicam-apps 1.9.0 includes a new flag to disable CCM on the command line and this option is available in indi-allsky.
     * [Legacy] Instructions below
