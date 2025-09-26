@@ -148,6 +148,13 @@ The command used to generate images with libcamera-still may be customized.
 
 https://www.raspberrypi.com/documentation/computers/camera_software.html
 
+## High Conversion Gain [HCG]
+Recent Linux kernels have added support for manually toggling the HCG of cameras that support this feature.  IMX290, IMX462, and IMX327 (maybe)
+
+```
+echo "Y" | sudo tee /sys/module/imx290/parameters/hcg_mode
+```
+
 ## Focusing
 Focusing will only work with camera modules with auto-focuser capability like the camera module 3
 ```
