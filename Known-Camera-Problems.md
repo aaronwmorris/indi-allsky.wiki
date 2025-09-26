@@ -15,3 +15,4 @@ See the ASI676MC known issues.  The ASI224MC appears to have a similar behavior 
 
 ## Altair
 [Altair Known Issues](Altair-Known-Issues)
+Touptek (and related cameras, Ogma, Omegon, etc) might be affected similarly
