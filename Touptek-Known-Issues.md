@@ -1,7 +1,7 @@
-# Altair Camera Known Issues
+# Touptek Camera Known Issues
 
-## Image corruption
-Altair camera are known to start in an odd mode where the image is corrupted into 4 overlapping images with a black bar at the top.
+## Altair Image corruption
+Altair cameras are known to start in an odd mode where the image is corrupted into 4 overlapping images with a black bar at the top.  This can affect other Touptek cameras, too.
 
 * https://github.com/aaronwmorris/indi-allsky/issues/1840
 * https://github.com/aaronwmorris/indi-allsky/discussions/2397
