@@ -70,6 +70,7 @@ https://github.com/aaronwmorris/indi-allsky/wiki/INDI-custom-config#canon-resolu
 * `--no-daytime` - Disable generating daytime dark calibration frames
 * `--reverse` - Take images in reverse order
 * `--bitmax` - Maximum bit depth of camera (default: 16)
+* `--gains` - Specify a list of alternative gains instead of those defined in the config
 
 ## Temperature calibrated darks
 
