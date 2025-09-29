@@ -389,8 +389,8 @@ The configuration format is JSON data.  The final item in any array or dictionar
 {
     "PROPERTIES" : {
         "Adjustments": {
-            "AwbRed" : 1,
-            "AwbBlue" : 1
+            "AwbRed" : 1.0,
+            "AwbBlue" : 1.0
         }
     },
     "SWITCHES": {}
