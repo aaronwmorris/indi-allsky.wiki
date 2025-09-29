@@ -18,9 +18,9 @@ As root, create /etc/systemd/system.conf.d
 sudo mkdir /etc/systemd/system.conf.d
 ```
 
-Create /etc/systemd/system.conf.d/watchdog.conf
+Create /etc/systemd/system.conf.d/indi-allsky-watchdog.conf
 ```bash
-sudo tee /etc/systemd/system.conf.d/watchdog.conf <<EOF
+sudo tee /etc/systemd/system.conf.d/indi-allsky-watchdog.conf <<EOF
 [Manager]
 RuntimeWatchdogSec=10
 ShutdownWatchdogSec=10min 
