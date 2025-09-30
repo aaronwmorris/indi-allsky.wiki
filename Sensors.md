@@ -140,6 +140,7 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | SCD-4x   | Temp  | Untested |
 | HDC302x  | Temp  | Untested |
 | MLX90614 | Sky Temp | Working |
+| MLX90615 | Sky Temp | Untested |
 | MLX90640 | Thermal Camera | Working |
 | TMP36 via ADS1015  | Temp | Working |
 | TMP36 via ADS1115  | Temp | Untested |
@@ -508,6 +509,13 @@ Returns 1 value
 This MLX90614 has an i2c interface.  Default i2c address is `0x5a`
 
 Note:  My module was not detected with i2cdetect, but it still worked.
+
+Returns 2 values:
+* `temperature`
+* `sky_temperature`
+
+### MLX90615 Sky Temperature
+This MLX90615 has an i2c interface.  Default i2c address is `0x5b`
 
 Returns 2 values:
 * `temperature`
