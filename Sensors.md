@@ -140,7 +140,7 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | SCD-4x   | Temp  | Untested |
 | HDC302x  | Temp  | Untested |
 | MLX90614 | Sky Temp | Working |
-| MLX90615 | Sky Temp | Untested |
+| MLX90615 | Sky Temp | Working |
 | MLX90640 | Thermal Camera | Working |
 | TMP36 via ADS1015  | Temp | Working |
 | TMP36 via ADS1115  | Temp | Untested |
