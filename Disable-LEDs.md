@@ -3,6 +3,22 @@
 Create a script in `/usr/local/bin`
 
 ## Raspberry Pi
+Add the following parameters to `/boot/firmware/config.txt`
+
+# Disable the PWR LED
+dtparam=pwr_led_trigger=none
+dtparam=pwr_led_activelow=on
+
+# Disable the Activity LED
+dtparam=act_led_trigger=none
+dtparam=act_led_activelow=off
+
+# Disable ethernet port LEDs
+dtparam=eth_led0=4
+dtparam=eth_led1=4
+```
+
+### Legacy Raspberry Pi
 /usr/local/bin/disable_leds.sh
 ```bash
 sudo tee /usr/local/bin/disable_leds.sh <<EOF
@@ -31,28 +47,6 @@ sudo tee /etc/cron.d/disable_leds <<EOF
 EOF
 
 ```
-
-### Alternative
-Add the following parameters to `/boot/firmware/config.txt`
-
-Disable the PWR LED
-```
-dtparam=pwr_led_trigger=none
-dtparam=pwr_led_activelow=on
-```
-
-Disable the Activity LED
-```
-dtparam=act_led_trigger=none
-dtparam=act_led_activelow=off
-```
-
-Disable ethernet port LEDs
-```
-dtparam=eth_led0=4
-dtparam=eth_led1=4
-```
-
 
 ## Orange Pi
 ```bash
