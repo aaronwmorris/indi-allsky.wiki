@@ -1,7 +1,12 @@
-# General
+# Automatic setup
 
-Create a script in `/usr/local/bin`
+The indi-allsky repository contains a script to automatically perform the correct action to disable the systems LEDs:
 
+```
+./misc/setup_disable_leds.sh
+```
+
+# Manual instructions
 ## Raspberry Pi
 Add the following parameters to `/boot/firmware/config.txt`
 
@@ -36,6 +41,8 @@ dtparam=eth_led1=4
 ```
 
 ### Legacy Raspberry Pi
+Create a script in `/usr/local/bin`
+
 /usr/local/bin/disable_leds.sh
 ```bash
 sudo tee /usr/local/bin/disable_leds.sh <<EOF
