@@ -5,6 +5,7 @@ Create a script in `/usr/local/bin`
 ## Raspberry Pi
 Add the following parameters to `/boot/firmware/config.txt`
 
+```
 # Disable the PWR LED
 dtparam=pwr_led_trigger=none
 dtparam=pwr_led_activelow=on
