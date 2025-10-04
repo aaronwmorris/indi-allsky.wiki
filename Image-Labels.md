@@ -45,7 +45,7 @@ Smoke {smoke_rating:s}
 # color:0,150,0
 Exposure {exposure:0.6f}
 # color:150,50,0
-Gain {gain:d}
+Gain {gain_f:0.2f}
 # color:50,50,150
 Camera {temp:0.1f}°{temp_unit:s}
 # color:150,0,150
