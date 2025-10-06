@@ -41,7 +41,7 @@ dtoverlay=imx477
 ### IMX378
 Add to `/boot/firmware/config.txt`
 ```
-dtoverlay=imx378
+dtoverlay=imx378,cam0
 # imx378 requires minimum 32MB of GPU memory
 #gpu_mem=32
 ```
@@ -49,7 +49,7 @@ dtoverlay=imx378
 ### IMX708
 Add to `/boot/firmware/config.txt`
 ```
-dtoverlay=imx708
+dtoverlay=imx708,cam0
 # imx708 requires minimum 32MB of GPU memory
 #gpu_mem=32
 ```
@@ -59,7 +59,7 @@ Add to `/boot/firmware/config.txt`
 ```
 camera_auto_detect=0
 
-dtoverlay=imx462,clock-frequency=74250000
+dtoverlay=imx462,cam0,clock-frequency=74250000
 # imx462 requires minimum 32MB of GPU memory
 #gpu_mem=32
 ```
@@ -87,7 +87,7 @@ Add to `/boot/firmware/config.txt`
 ```
 camera_auto_detect=0
 
-dtoverlay=imx519
+dtoverlay=imx519,cam0
 # imx519 requires minimum 32MB of GPU memory
 #gpu_mem=32
 ```
@@ -96,7 +96,7 @@ dtoverlay=imx519
 ```
 camera_auto_detect=0
 
-dtoverlay=imx296
+dtoverlay=imx296,cam0
 # imx296 requires minimum 32MB of GPU memory
 #gpu_mem=32
 ```
