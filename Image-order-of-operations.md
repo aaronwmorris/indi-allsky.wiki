@@ -19,6 +19,7 @@
 1. Flip verticle
 1. Flip hoizontal
 1. Crop
+    1.  Image Circle or ROI
 1. White balance
     1. SCNR
     1. Manual WB
@@ -29,7 +30,6 @@
 1. Colorize (if grayscale)
 1. Extract Long Term Keogram data
 1. Image Circle Mask
-    1. Crop to Mask
 1. Realtime Keogram
 1. Fish-eye to Panorama
     1. Flip
