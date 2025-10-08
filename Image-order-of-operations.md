@@ -19,7 +19,7 @@
 1. Flip verticle
 1. Flip hoizontal
 1. Crop
-    1.  Image Circle or ROI
+    *  Image Circle or ROI
 1. White balance
     1. SCNR
     1. Manual WB
