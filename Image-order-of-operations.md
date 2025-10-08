@@ -29,6 +29,7 @@
 1. Colorize (if grayscale)
 1. Extract Long Term Keogram data
 1. Image Circle Mask
+    1. Crop to Mask
 1. Realtime Keogram
 1. Fish-eye to Panorama
     1. Flip
@@ -48,6 +49,9 @@
 1. Execute image post-save hook
 
 # History
+## Oct 2025
+* Add Image Circle Mask crop
+
 ## Jun 2025
 * Add pre- and post-save hooks
 
