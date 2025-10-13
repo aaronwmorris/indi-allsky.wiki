@@ -1,3 +1,9 @@
+# Overview
+As a general rule, I do not recommend using MySQL/MariaDB instead of Sqlite.  Sqlite actually performs quite well and is faster than MariaDB in almost all use-cases for indi-allsky.  Sqlite will also use less memory.
+
+Certain functions like automated database backups do not work with MariaDB.
+
+
 # General
 
 Use these instructions to convert your Sqlite database to MariaDB/MySQL.
