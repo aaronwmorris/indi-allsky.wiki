@@ -17,3 +17,6 @@ See the ASI676MC known issues.  The ASI224MC appears to have a similar behavior 
 [Touptek Known Issues](Touptek-Known-Issues)
 
 Related cameras (Ogma, Omegon, etc) might be affected similarly
+
+## indi_libcamera_ccd
+[indi_libcamera_ccd Known Issues](indi_libcamera_ccd-Known-Issues)
