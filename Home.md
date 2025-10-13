@@ -44,6 +44,7 @@ Welcome to the indi-allsky wiki!
 * [Security Notifications](Security-Notifications)
 
 # Database
+* [Database Design](Database-Design)
 * [Database Migrations](Database-migrations)
 * [Database Conversion](Database-conversion) - Migrate from SQLite to MySQL
 * [Rebuilding the Database](Rebuilding-the-database)
