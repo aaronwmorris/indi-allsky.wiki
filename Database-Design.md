@@ -3,6 +3,8 @@ indi-allsky's database is implemented via Flask & SQLAlchemy.  indi-allsky is ef
 
 https://flask-sqlalchemy.readthedocs.io/
 
+https://www.sqlalchemy.org/
+
 
 ## indi-allsky Database Model
 https://github.com/aaronwmorris/indi-allsky/blob/main/indi_allsky/flask/models.py
