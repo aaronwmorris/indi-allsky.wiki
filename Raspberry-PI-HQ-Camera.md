@@ -12,7 +12,8 @@
 1. Stretching
     * Standard Deviation Cutoff with cutoff of `2.25`
     * or Midtone Transer Function [MTF] - Shadow cutoff `0.03`
-1. [Optional] - Set Camera Bit depth to 16
+1. [Optional] - Set Camera Bit depth
+    * 12 or 16 may be the correct value depending on the version of libcamera
     * DNG RAW mode only
     * The automatic bit depth detection sometimes goes haywire and will detect the wrong bit depth which will result in a dark or completely gray image.
 
