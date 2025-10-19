@@ -34,7 +34,12 @@ In order to accurately calculate the location of aircraft relative to your posit
 ## Testing ADS-B
 Test your RTL-SDR receiver.
 ```
+sudo systemctl stop dump1090-mutability
+
 rtl_adsb
+
+# make sure to restart when finished testing
+sudo systemctl start dump1090-mutability
 ```
 
 This will validate the dump1090 service is operating properly.
