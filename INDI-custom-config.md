@@ -457,6 +457,11 @@ For example:
             "on": [
                 "FORMAT_9"
             ]
+        },
+        "aperture": {
+            "on": [
+                "aperture0"
+            ]
         }
     }
 }
@@ -468,6 +473,8 @@ The capture format should set the camera to RAW mode.  See `./misc/camera_proper
 * Canon 600D: `FORMAT_9`
 * Canon 60D: `FORMAT_8`
 * Canon 6D: `FORMAT_8`
+
+The aperture settings specific to your lens are discoverable via the `./misc/camera_properties.py` script.  The f-stop will likely need to be reduced for daytime operation.
 
 
 ## CCD cooling
