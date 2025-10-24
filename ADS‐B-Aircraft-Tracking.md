@@ -20,7 +20,7 @@ sudo apt-get install dump1090-mutability rtl-sdr
 
 * https://github.com/edgeofspace/dump1090-fa
 
-Unfortunately, Debian 13 Trixie (or Debian 12) support has not been integrated yet.  It is possible to build against the `bullseye` target, but the Makefile has to be manually modified to remove the option that causes compile warnings are treated as errors.
+Unfortunately, Debian 13 Trixie (or Debian 12) support has not been integrated yet.  It is possible to build against the `bullseye` target, but the Makefile has to be manually modified to remove the option that causes compile warnings to be treated as errors.
 
 ```diff
 6c6
