@@ -19,6 +19,7 @@ sudo apt-get install dump1090-mutability rtl-sdr
 :warning: dump1090-mutability has been removed from the Debian trixie repositories.  `dump1090-fa` will have to be used instead.
 
 * https://github.com/edgeofspace/dump1090-fa
+* https://github.com/abcd567a/piaware-ubuntu-debian-amd64 (alternative install method)
 
 Unfortunately, Debian 13 Trixie (or Debian 12) support has not been integrated yet.  It is possible to build against the `bullseye` target, but the Makefile has to be manually modified to remove the option that causes compile warnings to be treated as errors.
 
