@@ -15,6 +15,20 @@ sudo apt-get install dump1090-mutability rtl-sdr
 # Indicate dump1090 should be started automatically at boot
 ```
 
+### Debian 13 Trixie
+:warning: dump1090-mutability has been removed from the Debian trixie repositories.  `dump1090-fa` will have to be used instead.
+
+* https://github.com/edgeofspace/dump1090-fa
+
+Unfortunately, Debian 13 Trixie (or Debian 12) support has not been integrated yet.  It is possible to build against the `bullseye` target, but the Makefile has to be manually modified to remove the option that causes compile warnings are treated as errors.
+
+```diff
+6c6
+< DUMP1090_CFLAGS := -std=c11 -fno-common -Wall -Wmissing-declarations -Werror -W
+---
+> DUMP1090_CFLAGS := -std=c11 -fno-common -Wall -Wmissing-declarations -W
+```
+
 ### Device permissions
 ```
 sudo usermod -a -G plugdev dump1090
