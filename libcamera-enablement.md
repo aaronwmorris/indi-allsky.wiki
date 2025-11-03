@@ -116,7 +116,7 @@ camera_auto_detect=0
 #dtoverlay=vc4-kms-v3d,cma-512
 
 
-dtoverlay=ov64a40
+dtoverlay=ov64a40,cam0
 #gpu_mem=128
 ```
 
