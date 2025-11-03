@@ -83,10 +83,22 @@ source virtualenv/indi-allsky/bin/activate
 | hex            | str          |            | ADS-B hex id |
 | latitude       | float        |            | Geocentric latitude |
 | longitude      | float        |            | Geocentric longitude |
-| elevation      | float        |            | Pressure altitude |
-| altitude       | float        |            | Alias of elevation |
+| elevation      | float        |            | Pressure altitude (km) |
+| elevation_m    | float        | Nov 2025   | Pressure altitude (m) |
+| elevation_ft   | float        | Nov 2025   | Pressure altitude (ft) |
+| elevation_mi   | float        | Nov 2025   | Pressure altitude (mi) |
 | distance       | float        |            | Ground distance (km) |
+| distance_m     | float        | Nov 2025   | Ground distance (m) |
+| distance_ft    | float        | Nov 2025   | Ground distance (ft) |
+| distance_mi    | float        | Nov 2025   | Ground distance (mi) |
 | range          | float        |            | Range to aircraft (km) |
+| range_m        | float        | Nov 2025   | Range to aircraft (m) |
+| range_ft       | float        | Nov 2025   | Range to aircraft (ft) |
+| range_mi       | float        | Nov 2025   | Range to aircraft (mi) |
 | alt            | float        |            | Angular altitude |
 | az             | float        |            | Azimuth |
 | dir            | str          |            | Cardinal direction from observer |
+| altitude       | float        |            | Alias of elevation |
+| altitude_m     | float        | Nov 2025   | Alias of elevation_m |
+| altitude_ft    | float        | Nov 2025   | Alias of elevation_ft |
+| altitude_mi    | float        | Nov 2025   | Alias of elevation_mi |
