@@ -165,6 +165,7 @@ Focusing will only work with camera modules with auto-focuser capability like th
 * A value of `3.0` should focus the ceiling inside a room
 * `0.0` should be "infinity" which is the default
 
+### Definition
 ```
 Moves the lens to a fixed focal distance, normally given in dioptres (units of 1 / distance in metres).
 
