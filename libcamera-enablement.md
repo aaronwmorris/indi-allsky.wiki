@@ -158,8 +158,12 @@ echo "Y" | sudo tee /sys/module/imx290/parameters/hcg_mode
 ## Focusing
 Focusing will only work with camera modules with auto-focuser capability like the camera module 3
 ```
---autofocus-mode manual --lens-position 7.1
+--autofocus-mode manual --lens-position 3.1
 ```
+
+### Focus Notes
+* A value of `3.0` should focus the ceiling inside a room
+* `0.0` should be "infinity" which is the default
 
 ```
 Moves the lens to a fixed focal distance, normally given in dioptres (units of 1 / distance in metres).
