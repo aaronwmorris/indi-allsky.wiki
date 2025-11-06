@@ -342,11 +342,9 @@ The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x
 
 BMP280 does not support humidity measurements.  **Without the humidity measurement, dew point calculations will not be available.**
 
-Returns 4 values:
+Returns 2 values:
 * `temperature`
-* `humidity`
 * `pressure`
-* `dew point`
 
 | Pin | I2C  | SPI  | Note |
 | --- | ---- | ---- | ---- |
