@@ -132,7 +132,8 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | HTU31D   | Temp  | Not tested - Heater untested |
 | AHT10/20 | Temp  | Working |
 | BMP180   | Temp  | Working |
-| BMP/BME280 | Temp  | Working - BMP modules do not report humidity |
+| BMP280   | Temp  | Working - BMP do not report humidity |
+| BME280   | Temp  | Working |
 | BME680   | Temp  | Working |
 | BMP3xx   | Temp  | Untested |
 | Si7021   | Temp  | Working - Heater untested |
@@ -336,7 +337,28 @@ Returns 2 values:
 | SDA | SDA  | Raspi pin 3 (GPIO 2) |
 | 3.3 |      | Not available on 4 pin modules |
 
-### BMP/BME280 Temperature Sensor
+### BMP280 Temperature Sensor
+The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
+
+BMP280 does not support humidity measurements.  **Without the humidity measurement, dew point calculations will not be available.**
+
+Returns 4 values:
+* `temperature`
+* `humidity`
+* `pressure`
+* `dew point`
+
+| Pin | I2C  | SPI  | Note |
+| --- | ---- | ---- | ---- |
+| VCC |      |      | Usually 3.3v |
+| GND |      |      |      |
+| SLC | SLC  | SCLK | I2C - Raspi pin 5 (GPIO 3)<br>SPI - Raspi pin 23 (SCLK) (GPIO 11) |
+| SDA | SDA  | MISO | I2C - Raspi pin 3 (GPIO 2)<br>SPI - Raspi pin 19 (MOSI) (GPIO 10) |
+| CSB |      | CS   | SPI - Any GPIO pin |
+| SDO |      | MOSI | SPI - Raspi pin 21 (MISO) (GPIO 9) |
+
+
+### BME280 Temperature Sensor
 The BME280 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
 
 Returns 4 values:
@@ -354,14 +376,13 @@ Returns 4 values:
 | CSB |      | CS   | SPI - Any GPIO pin |
 | SDO |      | MOSI | SPI - Raspi pin 21 (MISO) (GPIO 9) |
 
-#### BMP280
-BMP280 does not support humidity measurements.  Chip ID `0x58`.  **Without the humidity measurement, dew point calculations will not be available.**
+#### Chip ID 0x58
 
 ```
 RuntimeError: Failed to find BME280! Chip ID 0x58
 ```
 
-If you receive this Exception, you need to edit `virtualenv/indi-allsky/lib/python3.##/site-packages/adafruit_bme280/basic.py` and set `_BME280_CHIPID` to `0x58`
+If you receive this Exception, you have a `BMP280` module (not BME).  You should use the separate BMP280 support, but if you need to use the BME280 module, edit `virtualenv/indi-allsky/lib/python3.##/site-packages/adafruit_bme280/basic.py` and set `_BME280_CHIPID` to `0x58`
 
 ### BME680 Temperature Sensor
 The BME680 can be used in either i2c or SPI modes.  Common I2C addresses are `0x77` and `0x76`.
