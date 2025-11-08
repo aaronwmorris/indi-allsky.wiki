@@ -79,3 +79,22 @@ Aurora: {ovation_max:d}% {aurora_data_status:s}
 | az             | float        |            | Lens Azimuth |
 | camera_name    | str          |            | Camera INDI name |
 | camera_friendly_name | str    |            | Camera friendly name (configured in DB) |
+
+## Image Variables
+These values are populated from image data.  Will only be populated if the capture process is running within the last 15 minute.
+
+| Name           | Type         | Add Date   | Info |
+| -------------- | ------------ | ---------- | ---- |
+| exposure       | float        | Nov 2025   | Exposure in seconds |
+| exp_elapsed    | float        | Nov 2025   | The amount of time it required to receive exposure since it was requested |
+| gain           | float        | Nov 2025   | Gain |
+| binmode        | int          | Nov 2025   | Bin mode |
+| temp           | float        | Nov 2025   | Image sensor temperature |
+| adu            | float        | Nov 2025   | Image adu |
+| sqm            | float        | Nov 2025   | Janky SQM |
+| stars          | int          | Nov 2025   | Star count |
+| detections     | int          | Nov 2025   | Line/Meteor count |
+| process_elapsed | float       | Nov 2025   | Image processing time |
+| dew_heater_status | str       | Nov 2025   | Dew Heater Status |
+| fan_status     | str          | Nov 2025   | Fan Status |
+| wind_dir       | str          | Nov 2025   | Wind direction |
