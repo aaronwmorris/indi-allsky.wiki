@@ -15,7 +15,7 @@ indi-allsky tracks the sync status of images and videos by a flag in the databas
         UPDATE startrailvideo SET sync_id = NULL;
         UPDATE panoramavideo SET sync_id = NULL;
 
-* Image resync
+* Image resync (optional)
 
         UPDATE image SET sync_id = NULL;
         UPDATE panoramaimage SET sync_id = NULL;
