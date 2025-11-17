@@ -1,7 +1,7 @@
 # General
 indi-allsky upgrades are rolling releases.  You should be able to upgrade to the latest release of indi-allsky from any previous release.
 
-*Note: Upgrading INDI is not necessary when upgrading indi-allsky*
+*Note: Upgrading INDI is not necessary (and not recommended) when upgrading indi-allsky*
 
 ## Unattended Upgrade
 indi-allsky now has an unattended upgrade option that can perform a code upgrade with no interaction from the user.
