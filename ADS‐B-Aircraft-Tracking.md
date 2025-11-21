@@ -7,6 +7,24 @@ A software defined radio [SDR] device such as a RTL-SDR `RTL2832U` USB dongle an
 Note:  The SDR does NOT need to run on the all sky camera device.  It can run on a different device and the JSON data will be available via a web server.
 
 ## Software
+
+### V4 RTL-SDR
+```
+sudo apt update
+sudo apt install libusb-1.0-0-dev git cmake build-essential pkg-config
+sudo apt install debhelper
+
+git clone https://github.com/osmocom/rtl-sdr
+cd rtl-sdr-blog
+sudo dpkg-buildpackage -b --no-sign
+cd ..
+
+sudo dpkg -i librtlsdr0_.deb
+sudo dpkg -i librtlsdr-dev_.deb
+sudo dpkg -i rtl-sdr_*.deb
+```
+
+### Debian 12 and older
 `dump1090-mutability` is available in the Debian repositories, but `dump1090-fa` should function just as well.
 
 ```
