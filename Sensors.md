@@ -126,7 +126,7 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | DHT11    | Temp  | Working |
 | DHT21    | Temp  | My sample did not work |
 | DHT22    | Temp  | Working |
-| SHT20    | Temp  | Select `HTU21D` to use SHT20 |
+| SHT20    | Temp  | Select `HTU21D` interface |
 | SHT3x    | Temp  | Working - Heater untested |
 | SHT4x    | Temp  | Working - Heater untested |
 | HTU21D   | Temp  | Working |
