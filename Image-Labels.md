@@ -140,6 +140,7 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | aurora_s_hemi_gw      | int   | Mar 2025   | Hemispheric power - Southern Hemisphere [Gigawatts] |
 | smoke_rating   | str          |            | Smoke rating for your location NOAA *(North America only)* |
 | sun_alt        | float        |            | Sun altitude |
+| sun_up         | str          | Nov 2025   | Sun above horizon |
 | sun_next_rise  | str          | Nov 2024   | Next sunrise time |
 | sun_next_rise_h | float       | Nov 2024   | Next sunrise in hours |
 | sun_next_set   | str          | Nov 2024   | Next sunset time |
