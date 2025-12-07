@@ -22,3 +22,10 @@ sqlite> SELECT id, name, friendlyName, hidden FROM camera;
 
 sqlite> UPDATE camera SET hidden=1 WHERE id=1;
 ```
+
+## Merge Cameras
+Sometimes the camera name will be different if you upgrade the indilib library.  indi-allsky includes a script that will merge the old camera data with the new camera.
+
+```
+./misc/merge_cameras.py
+```
