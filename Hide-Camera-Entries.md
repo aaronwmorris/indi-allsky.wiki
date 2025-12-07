@@ -24,7 +24,9 @@ sqlite> UPDATE camera SET hidden=1 WHERE id=1;
 ```
 
 ## Merge Cameras
-Sometimes the camera name will be different if you upgrade the indilib library.  indi-allsky includes a script that will merge the old camera data with the new camera.
+Sometimes the camera name will chage if you upgrade the indilib library.  This will result in 2 camera entries in the camera dropdown.
+
+indi-allsky includes a script that will merge the old camera data with the new camera leaving a single entry.
 
 ```
 ./misc/merge_cameras.py
