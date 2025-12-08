@@ -118,6 +118,8 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | -------------- | ------------ | ---------- | ---- |
 | timestamp      | datetime     |            | https://docs.python.org/3/library/datetime.html#strftime-and-strptime-format-codes |
 | ts             | datetime     |            | Shortcut for `timestamp` |
+| timestamp_utc  | datetime     | Dec 2025   | Datetime in UTC |
+| ts_utc         | datetime     | Dec 2025   | Shortcut for `timestamp_utc` |
 | exposure       | float        |            | Image exposure |
 | day_date       | date         |            | Day reference for exposure.  Referencing the date when the timelapse set starts. |
 | rational_exp   | str          |            | Rational Exposure eg `1 1/4` (a work in progress) |
