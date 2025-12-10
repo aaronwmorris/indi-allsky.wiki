@@ -1,8 +1,8 @@
 # Modules
 | Module             | Sensor   | Rating | Notes |
 | ------------------ | -------- | ------ | ----- |
-| Camera Module v1   | ov5647   | C      | Max exposure: 6s |
-| Camera Module v2   | imx219   | C      | Max exposure: 11s |
+| Camera Module v1   | ov5647   | C      | Max exposure: 6s or 1s |
+| Camera Module v2   | imx219   | C      | Max exposure: 11s or 1.2s |
 | HQ Camera          | imx477   | A      |      |
 | Camera Module v3   | imx708   | A      |      |
 | imx378             | imx378   | A      | Virtually identical to imx477 |
