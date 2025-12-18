@@ -236,12 +236,14 @@ Bin4 (4mp)
 
 * Client
 
-        vlc tcp/h264://raspberrypi.local:8000
+        cvlc tcp/h264://raspberrypi.local:8000
 
 ### RTSP
 * Raspberry Pi
 
         rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --codec h264 -o - | cvlc -vv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
+
+    * Note:  Needs `rpicam-apps` package
 
 * Client
 
