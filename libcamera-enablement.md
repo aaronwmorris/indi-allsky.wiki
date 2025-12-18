@@ -232,6 +232,8 @@ Bin4 (4mp)
 
         rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --listen --codec h264 -o tcp://0.0.0.0:8000
 
+    * Note:  Needs `rpicam-apps` package
+
 * Client
 
         vlc tcp/h264://raspberrypi.local:8000
