@@ -20,50 +20,48 @@ Due to the large number of packages installed, it is **NOT** recommended to inst
 ## Full Install
 To run an instance of indi-allsky, you need to perform the following actions:
 
+1. (Optional) Setup locales
+
+        sudo dpkg-reconfigure locales
+
 1. Install git
 
         sudo apt-get install git
 
-
-2. Clone the indi-allsky git repository
+1. Clone the indi-allsky git repository
 
         git clone https://github.com/aaronwmorris/indi-allsky.git
 
-
- * Note:  If git prompts for a password, use the following command instead.
+    * Note:  If git prompts for a password, use the following command instead.
         
-        GIT_ASKPASS=false git clone https://github.com/aaronwmorris/indi-allsky.git
+            GIT_ASKPASS=false git clone https://github.com/aaronwmorris/indi-allsky.git
 
-
-3. Navigate to the indi-allky sub-directory
+1. Navigate to the indi-allky sub-directory
 
         cd indi-allsky/
 
-
-4. Run setup.sh to install the indi-allsky system
+1. Run setup.sh to install the indi-allsky system
 
         ./setup.sh
 
-_The setup.sh script will tell you if you are required to build the INDI software (documented below)_
+    * _The setup.sh script will tell you if you are required to build the INDI software (documented below)_
+    * Note 1: If you run into problems with missing commands here, you may need to install additional packages to get started.
 
- * Note 1: If you run into problems with missing commands here, you may need to install additional packages to get started.
+            sudo apt-get install lsb-release libc-bin whiptail
 
-        sudo apt-get install lsb-release libc-bin whiptail
+            # Ubuntu only
+            sudo apt-get install software-properties-common
 
-        # Ubuntu only
-        sudo apt-get install software-properties-common
+    * Note 2:  If you run into a problem where the DBUS user session is not found even after rebooting, make sure you are running setup.sh **WITHOUT** the use of a virtual terminal such as `screen`, `tmux`, or `byobu`.  Some condition, which is not fully understood, may cause problems with the DBUS user session.
 
-Note 2:  If you run into a problem where the DBUS user session is not found even after rebooting, make sure you are running setup.sh **WITHOUT** the use of a virtual terminal such as `screen`, `tmux`, or `byobu`.  Some condition, which is not fully understood, may cause problems with the DBUS user session.
-
-5. Start the software
+1. Start the software
 
         systemctl --user start indi-allsky
 
-_Make sure your camera is plugged in before starting the services_
+    * _Make sure your camera is plugged in before starting the services_
 
-6. Login to the indi-allsky web application
-https://raspberrypi.local/
- * *Note: The web server is configured with a self-signed certificate.*
+1. Login to the indi-allsky web application https://raspberrypi.local/
+   * *Note: The web server is configured with a self-signed certificate.*
 
 
 ## indiserver-only Install
@@ -71,22 +69,19 @@ https://raspberrypi.local/
 
         sudo apt-get install git
 
-
-2. Clone the indi-allsky git repository
+1. Clone the indi-allsky git repository
 
         git clone https://github.com/aaronwmorris/indi-allsky.git
 
-
-3. Navigate to the indi-allky sub-directory
+1. Navigate to the indi-allky sub-directory
 
         cd indi-allsky/
 
-
-4. Run indiserver_only_setup.sh to install the indiserver
+1. Run indiserver_only_setup.sh to install the indiserver
 
         ./misc/indiserver_only_setup.sh
 
-_The setup script will tell you if you are required to build the INDI software (documented below)_
+    * _The setup script will tell you if you are required to build the INDI software (documented below)_
 
 
 ### Manual operation
@@ -94,11 +89,11 @@ _The setup script will tell you if you are required to build the INDI software (
 
         systemctl --user stop indi-allsky
 
-2. Activate the indi-allsky python virtual environment
+1. Activate the indi-allsky python virtual environment
 
         source virtualenv/indi-allsky/bin/activate
 
-3. Start indi-allsky
+1. Start indi-allsky
 
         ./allsky.py run
 
