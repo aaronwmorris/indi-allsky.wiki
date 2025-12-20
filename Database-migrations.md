@@ -18,7 +18,9 @@ The sqlite database is located at `/var/lib/indi-allsky/indi-allsky.sqlite`
 
 `.backup` backups can only be restored on the same type of CPU platform
 
-        sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite ".backup /var/lib/indi-allsky/backup_$(date +%Y%m%d_%H%M%S).sqlite"
+        DB_BACKUP="/var/lib/indi-allsky/backup_$(date +%Y%m%d_%H%M%S).sqlite"
+        sqlite3 "/var/lib/indi-allsky/indi-allsky.sqlite" ".backup $DB_BACKUP"
+        gzip "$DB_BACKUP"
 
 ## Cross-platform backup
 
@@ -34,11 +36,6 @@ The sqlite database is located at `/var/lib/indi-allsky/indi-allsky.sqlite`
 1. Restore a `.backup`
 
         gunzip -c /var/lib/indi-allsky/backup_20211231_010101.sqlite.gz > /var/lib/indi-allsky/indi-allsky.sqlite
-        
-        or 
-        
-        # uncompressed
-        cat /var/lib/indi-allsky/backup_20211231_010101.sqlite > /var/lib/indi-allsky/indi-allsky.sqlite
 
     * Restore a `.dump`
 
