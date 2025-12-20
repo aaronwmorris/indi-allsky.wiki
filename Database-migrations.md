@@ -26,9 +26,8 @@ The sqlite database is located at `/var/lib/indi-allsky/indi-allsky.sqlite`
 # Restore
 
 1. Move the original DB
-```
-mv /var/lib/indi-allsky/indi-allsky.sqlite /var/lib/indi-allsky/indi-allsky.sqlite_$(date +%Y%m%d_%H%M%S)
-```
+
+        mv /var/lib/indi-allsky/indi-allsky.sqlite /var/lib/indi-allsky/indi-allsky.sqlite_$(date +%Y%m%d_%H%M%S)
 
 1. Restore a `.backup`
 
