@@ -16,6 +16,8 @@ If you update indi-allsky, it may be necessary to upgrade the sqlite database sc
 # Backups
 The sqlite database is located at `/var/lib/indi-allsky/indi-allsky.sqlite`
 
+`.backup` backups can only be restored on the same type of CPU platform
+
         sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite ".backup /var/lib/indi-allsky/backup_$(date +%Y%m%d_%H%M%S).sqlite"
 
 ## Cross-platform backup
