@@ -3,22 +3,25 @@
 If you update indi-allsky, it may be necessary to upgrade the sqlite database schema.  The python library [Alembic](https://alembic.sqlalchemy.org/) is used to manage the database models in code.
 
 1. Activate python virtual environment
-```
-source virtualenv/indi-allsky/bin/activate
-```
+
+        source virtualenv/indi-allsky/bin/activate
+
 1. [Backup](#backups) the database
 1. Run the database migration.
-```
-flask db revision --autogenerate
-flask db upgrade head
-```
+
+        flask db revision --autogenerate
+        flask db upgrade head
+
 
 # Backups
 The sqlite database is located at `/var/lib/indi-allsky/indi-allsky.sqlite`
 
-```
-sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite .dump | gzip -c > /var/lib/indi-allsky/backup_$(date +%Y%m%d_%H%M%S).sql.gz
-```
+        sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite ".backup /var/lib/indi-allsky/backup_$(date +%Y%m%d_%H%M%S).sqlite"
+
+## Cross-platform backup
+
+        sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite .dump | gzip -c > /var/lib/indi-allsky/backup_$(date +%Y%m%d_%H%M%S).sql.gz
+
 
 # Restore
 
@@ -26,10 +29,20 @@ sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite .dump | gzip -c > /var/lib/indi-
 ```
 mv /var/lib/indi-allsky/indi-allsky.sqlite /var/lib/indi-allsky/indi-allsky.sqlite_$(date +%Y%m%d_%H%M%S)
 ```
-1. Restore a backup
-```
-gunzip -c /var/lib/indi-allsky/backup_20211231_010101.sql.gz | sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
-```
+
+1. Restore a `.backup`
+
+        gunzip -c /var/lib/indi-allsky/backup_20211231_010101.sqlite.gz > /var/lib/indi-allsky/indi-allsky.sqlite
+        
+        or 
+        
+        # uncompressed
+        cat /var/lib/indi-allsky/backup_20211231_010101.sqlite > /var/lib/indi-allsky/indi-allsky.sqlite
+
+    * Restore a `.dump`
+
+            gunzip -c /var/lib/indi-allsky/backup_20211231_010101.sql.gz | sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite
+
 
 # Fixing broken migrations
 If your database has gotten out of sync with the database migrations, use this method to get things in sync.
