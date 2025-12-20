@@ -19,6 +19,9 @@ Database backups can be automatically uploaded to a remote FTP/SFTP server using
 DB_BACKUP="backup_indi-allsky_sqlite_$(date +%Y%m%d_%H%M%S).sqlite"
 sqlite3 "/var/lib/indi-allsky/indi-allsky.sqlite" ".backup $DB_BACKUP"
 gzip "$DB_BACKUP"
+
+# Restore (backup API)
+gunzip -c backup_indi-allsky_sqlite_00000000.sqlite.gz > /var/lib/indi-allsky/indi-allsky.sqlite
 ```
 *Note: You can backup the binary sqlite database file itself, but it is **NOT** portable between platforms (eg ARM -> Intel)*
 
