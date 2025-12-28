@@ -1,5 +1,7 @@
 # General
-indi-allsky produces a json file every time an exposure is taken at `/var/lib/indi-allsky/indi_allsky_status.json`.  This file can be consumed by the telegraf agent and added to a remote InfluxDB server.
+indi-allsky produces a json file every time an exposure is taken.  This file can be consumed by the telegraf agent and added to a remote InfluxDB server.
+
+        /var/lib/indi-allsky/indi_allsky_status.json 
 
 ## Setup
 Copy the file `examples/telegraf/indi_file.conf` to `/etc/telegraf/telegraf.d` and restart your telegraf daemon.
