@@ -3,6 +3,7 @@ Welcome to the indi-allsky wiki!
 # Setup
 * [Getting Started](Getting-Started)
 * [Frequently Asked Questions](FAQ)
+* [General Recommended Settings](General-Recommended-Settings)
 * [Known Camera Problems](Known-Camera-Problems)
 * [Upgrading indi-allsky](Updating-indi-allsky)
 * [Password Management](Web-Interface-Password)
