@@ -19,9 +19,13 @@ These settings are general recommendations for camera settings.
 * Disable LEDs (available in setup) to eliminate reflections in your enclosure
 * Enable Hardware Watchdog (available in setup) to automatically reboot your system if it locks up
 * Use a dew heater to eliminate dew on your dome
-   * 1-2 watts is generally sufficient in most climates
-   * The heat emitted by the CPU might be sufficient to remove dew assuming there is unobstructed airflow between the main chamber of your enclosure and the dome.
-* Raspberry Pi 5 - An official 5V-5A power supply is strongly recommended.  Failure to do this can result in system instability.
+    * 1-2 watts is generally sufficient in most climates
+    * The heat emitted by the CPU might be sufficient to remove dew assuming there is unobstructed airflow between the main chamber of your enclosure and the dome.
+* Use an Ethernet connection instead of Wi-Fi
+    * PoE is a great way to combine power and connectivity
+* If using Wi-Fi, disable Power Saving (available in Tools -> Network)
+* Raspberry Pi 5 - An official 5V-5A power (27W) supply is strongly recommended.  Failure to do this can result in system instability.
+    * or PoE+ 802.3at [30W] (PoE 802.3af 15W is not sufficient for Pi5)
 
 
 ## Raspberry Pi HQ Camera
