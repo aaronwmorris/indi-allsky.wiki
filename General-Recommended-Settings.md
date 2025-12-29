@@ -24,7 +24,7 @@ These settings are general recommendations for camera settings.
 * Use an Ethernet connection instead of Wi-Fi
     * PoE is a great way to combine power and connectivity
 * If using Wi-Fi, disable Power Saving (available in Tools -> Network)
-* Raspberry Pi 5 - An official 5V-5A power (27W) supply is strongly recommended.  Failure to do this can result in system instability.
+* Raspberry Pi 5 - An official 5V-5A 27W power supply is strongly recommended.  Failure to do this can result in system instability.
     * or PoE+ 802.3at [30W] (PoE 802.3af 15W is not sufficient for Pi5)
 
 
