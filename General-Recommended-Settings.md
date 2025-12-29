@@ -12,6 +12,15 @@ These settings are general recommendations for camera settings.
 1. Use the Image Processor to test different image processing settings
     * Requires FITS (RAW) files to test
 
+## Single Board Computer (ie Rasberry Pi)
+* Use a CPU heatsink
+* Use a CPU Fan to cool your system
+* Disable LEDs (available in setup) to eliminate reflections in your enclosure
+* Enable Hardware Watchdog (available in setup) to automatically reboot your system if it locks up
+* Use a dew heater to eliminate dew on your dome
+   * 1-2 watts is generally sufficient in most climates
+   * The heat emitted by the CPU might be sufficient to remove dew assuming there is unobstructed airflow between the main chamber of your enclosure and the dome.
+
 
 ## Raspberry Pi HQ Camera
 https://github.com/aaronwmorris/indi-allsky/wiki/Raspberry-PI-HQ-Camera
