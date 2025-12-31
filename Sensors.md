@@ -158,6 +158,7 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | INA219   | Current | Working |
 | INA228   | Current | Working |
 | INA23x   | Current | Untested |
+| INA260   | Current | Untested |
 | INA3221  | Current | Untested |
 | AS3935   | Lightning | Working (beta) |
 
@@ -639,6 +640,15 @@ Returns 4 values:
 * `current`
 * `watts`
 * `die temperature`
+
+
+### INA260 Current Sensor
+The INA260 has an i2c interface.  Common I2C addresses are `0x40` (default), `0x41`, `0x42`, and `0x43`
+
+Returns 3 values:
+* `voltage`
+* `current`
+* `watts`
 
 
 ### INA3221 Current Sensor
