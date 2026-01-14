@@ -1,5 +1,10 @@
 # Indi Allsky Docker support
 
+## Docker setup
+Install docker from the docker instructions.
+
+https://docs.docker.com/engine/install/
+
 ## docker compose v2
 Please ensure you have the latest docker packages installed from the Docker site.  The docker build for indi-allsky requires docker compose v2.
 
