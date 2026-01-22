@@ -22,8 +22,8 @@
     *  Image Circle or ROI
 1. White balance
     1. SCNR
-    1. Manual WB
     1. MTF WB
+    1. Manual WB
     1. Auto WB
 1. Saturation
 1. Gamma Correction
