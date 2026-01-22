@@ -23,6 +23,7 @@
 1. White balance
     1. SCNR
     1. Manual WB
+    1. MTF WB
     1. Auto WB
 1. Saturation
 1. Gamma Correction
@@ -49,6 +50,9 @@
 1. Execute image post-save hook
 
 # History
+## Jan 2026
+* Add MTF WB
+
 ## Oct 2025
 * Add Image Circle Mask crop
 
