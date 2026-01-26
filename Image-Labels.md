@@ -13,7 +13,7 @@ This is the default template
 # color:150,0,0
 {timestamp:%Y.%m.%d %H:%M:%S}
 # color:100,100,0
-Lat {latitude:0.0f} Long {longitude:0.0f}
+Lat {latitude:+0.0f} Long {longitude:+0.0f}
 # color:150,150,150
 Tiangong {tiangong_up:s} [{tiangong_next_h:0.1f}h/{tiangong_next_alt:0.0f}°]
 Hubble {hst_up:s} [{hst_next_h:0.1f}h/{hst_next_alt:0.0f}°]
@@ -52,7 +52,7 @@ Camera {temp:0.1f}°{temp_unit:s}
 Stretch {stretch:s}
 Stacking {stack_method:s}
 # color:200,200,200 (default color)
-# additional labels will be added here
+# additional labels (Moon Mode) will be added here
 ```
 
 _Note: Leave enough room for additional labels after your last entry.  indi-allsky will add additional labels such as moon mode and eclipse info at the end.  It is best to return to the upper left or right so that space is available._
