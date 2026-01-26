@@ -10,7 +10,7 @@ Each line of the template is wrapped in `<div></div>` tags and will be rendered 
 This is the default template
 ```
 Status: {status:s}
-Lat: {latitude:0.1f}/Long: {longitude:0.1f}
+Lat: {latitude:+0.1f}/Long: {longitude:+0.1f}
 Mode: {mode:s}
 Next change: {mode_next_change:s} [{mode_next_change_h:0.1f}h]
 Sun: {sun_alt:0.1f}&deg; {sun_dir:s}
