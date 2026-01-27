@@ -9,11 +9,6 @@ Install docker from the docker repositories.
 
 https://docs.docker.com/engine/install/
 
-## docker compose v2
-Please ensure you have the latest docker packages installed from the Docker site.  The docker build for indi-allsky requires docker compose v2.
-
-:warning: Do **NOT** use the `docker-compose` syntax (with the dash) which implies docker compose v1.  Docker compose v2 uses `docker compose`.
-
 
 ### Platforms
 * x86_64
@@ -55,7 +50,7 @@ INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
 ```
 
 
-### Build containers
+## Build containers
 ```
 docker compose build
 ```
@@ -65,6 +60,11 @@ If you experience dependency problems with the build, it may be necessary to man
 docker compose build indi.base
 ```
 
+### docker compose v2
+:warning: Do **NOT** use the `docker-compose` syntax (with the dash) which implies docker compose v1.  Docker compose v2 uses `docker compose`.
+
+
+## Camera drivers
 ### INDI
 In most cases, INDI (core and 3rd-party) will probably have to be installed on the host running the indiserver container.  The indiserver does **not** need to run on the host, but the host needs to create the device nodes and load the firmware so the indiserver container may connect to the devices.  With privileged containers, only the devices that exist when the container is started are created within the container.
 
@@ -72,7 +72,7 @@ In most cases, INDI (core and 3rd-party) will probably have to be installed on t
 The capture container needs to be `privileged` to permit access to the camera device for libcamera.  A `udev` related folder needs to be mapped to the container, too.  These settings are available, but commented out, in the docker-compose.yaml.
 
 
-### Run containers
+## Run containers
 ```
 docker compose up
 
@@ -84,7 +84,8 @@ Notes
 * There are delays up to 120s for services to completely start
 * Your camera must be plugged in prior to starting the indiserver_indi_allsky container
 
-### Stop containers
+
+## Stop containers
 ```
 docker compose down
 ```
