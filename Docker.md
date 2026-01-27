@@ -32,7 +32,7 @@ sudo usermod -a -G docker username
 ```
 
 
-## Host setup
+## indi-allsky setup
 ### Code checkout
 The indi-allsky code will need to be checked out on your docker host in order to build the container images.
 
