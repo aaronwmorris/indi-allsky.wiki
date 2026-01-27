@@ -34,6 +34,22 @@ There are 60 (0-59) slots for system temperatures.
 * 1-9 are reserved for future use  
 * Slots 10-59 are for all sensor values returned by `psutil.sensors_temperatures()`.  Raspberry Pi 1-4 will have a single sensor value (CPU temp), Pi5 has 2 temperatures (CPU Temp, GPU Temp).  Generic PCs can have many temperatures returned.  The order of the temperature values is not controllable, **the first is NOT always the CPU temperature**.  The order and label for the temperatures can be seen on the System page.   
 
+#### System Temp Slot Overlay variables
+```
+{sensor_temp_1:0.1f}
+{sensor_temp_2:0.1f}
+{sensor_temp_3:0.1f}
+{sensor_temp_4:0.1f}
+{sensor_temp_5:0.1f}
+{sensor_temp_6:0.1f}
+{sensor_temp_7:0.1f}
+{sensor_temp_8:0.1f}
+{sensor_temp_9:0.1f}
+{sensor_temp_10:0.1f}
+...
+{sensor_temp_59:0.1f}
+```
+
 
 ### User Slots
 There are 60 (0-59) sensor slots for user data.
@@ -49,6 +65,21 @@ There are 60 (0-59) sensor slots for user data.
 * 8-9 are reserved for future use
 * Slots 10-59 are available to be assigned for sensors.
 
+#### User Slot Overlay variables
+```
+{sensor_user_1:0.1f}
+{sensor_user_2:0.1f}
+{sensor_user_3:0.1f}
+{sensor_user_4:0.1f}
+{sensor_user_5:0.1f}
+{sensor_user_6:0.1f}
+{sensor_user_7:0.1f}
+{sensor_user_8:0.1f}
+{sensor_user_9:0.1f}
+{sensor_user_10:0.1f}
+...
+{sensor_user_59:0.1f}
+```
 
 ## Testing sensors
 There is a test script will will execute the same code that indi-allsky utilizes so you do not have to start the program to validate their behavior.
