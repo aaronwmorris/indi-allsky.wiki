@@ -1,13 +1,7 @@
 # Overview
 indi-allsky has full support for operating in a docker containerized environment.  Each component (ie process) is broken out to a separate container, per docker best practices.  (The container list is below)
 
-
-## Docker setup
-Install docker from the docker repositories.
-
-:triangular_flag_on_post: The version of docker that is distributed with Debian and Ubuntu are too old to properly build the containers, therefore it will be necessary to install the latest version of docker from the main docker repositories.
-
-https://docs.docker.com/engine/install/
+If you do not already have a docker host setup, it will be necessary to install and setup docker.
 
 
 ### Platforms
@@ -18,6 +12,24 @@ https://docs.docker.com/engine/install/
 * arm64
     * Linux
     * Mac - Apple Silicon (Mac M1+)
+
+
+## Docker setup
+Install docker from the docker repositories.
+
+:triangular_flag_on_post: The version of docker that is distributed with Debian and Ubuntu are too old to properly build the containers, therefore it will be necessary to install the latest version of docker from the main docker repositories.
+
+https://docs.docker.com/engine/install/
+
+
+### Non-privileged user
+You can setup a non-privileged user on your docker host to manage your environment.
+
+```
+sudo usermod -a -G docker username
+
+# Logout and login again for change take effect
+```
 
 
 ## Host setup
