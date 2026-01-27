@@ -60,7 +60,6 @@ If you experience dependency problems with the build, it may be necessary to man
 docker compose build indi.base
 ```
 
-### docker compose v2
 :warning: Do **NOT** use the `docker-compose` syntax (with the dash) which implies docker compose v1.  Docker compose v2 uses `docker compose`.
 
 
