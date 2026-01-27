@@ -3,7 +3,7 @@ indi-allsky has full support for operating in a docker containerized environment
 
 
 ## Docker setup
-Install docker from the docker instructions.  :heavy_exclamation_mark: The version of docker that is distributed with Debian and Ubuntu are too old to properly build the containers, therefore it will be necessary to install the latest version of docker from the main docker repositories.
+Install docker from the docker instructions.  :triangular_flag_on_post: The version of docker that is distributed with Debian and Ubuntu are too old to properly build the containers, therefore it will be necessary to install the latest version of docker from the main docker repositories.
 
 https://docs.docker.com/engine/install/
 
