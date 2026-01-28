@@ -338,6 +338,8 @@ A sensor value from an MQTT Broker may be queried.  The `Pin` field is used for 
 
 The payload for the topics must be a value that can be converted to a float.
 
+The Labels for the MQTT, `Topic 1`, `Topic 2`, etc, are statically defined within the sensor code.  If you want to alter these names, the `METADATA` code will have to be changed.  https://github.com/aaronwmorris/indi-allsky/blob/main/indi_allsky/devices/sensors/mqttBrokerSensor.py
+
 Returns 5 float values
 
 ### DS18x20 Dallas Temperature Sensor
