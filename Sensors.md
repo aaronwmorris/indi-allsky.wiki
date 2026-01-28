@@ -334,13 +334,13 @@ Ecowitt requires three values to access their API:
 
 
 ### MQTT Broker Sensor ###
-A sensor value from an MQTT Broker may be queried.  The `Pin` field is used for the topic subscription.  Up to 5 topics may be subscribed by providing a comma separated list.  eg `topic1,base/topic2`
+A sensor value from an MQTT Broker may be queried.  The `Pin` field is used for the topic subscription.  Up to 10 topics may be subscribed by providing a comma separated list.  eg `topic1,base/topic2`
 
 The payload for the topics must be a value that can be converted to a float.
 
 The Labels for the MQTT, `Topic 1`, `Topic 2`, etc, are statically defined within the sensor code.  If you want to alter these names, the `METADATA` code will have to be changed.  https://github.com/aaronwmorris/indi-allsky/blob/main/indi_allsky/devices/sensors/mqttBrokerSensor.py
 
-Returns 5 float values
+Returns 10 float values
 
 ### DS18x20 Dallas Temperature Sensor
 This sensor is a 1-Wire interface type device.  On Raspberry Pi, the default 1-Wire pin is GPIO4 (pin 7).  The Pin in the indi-allsky config is not used.
