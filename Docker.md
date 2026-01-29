@@ -61,6 +61,11 @@ If you have a ZWO camera, change the driver to the following
 INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
 ```
 
+### (Optional) libcamera docker setup
+* Uncomment the libcamera build script in `Dockerfile.indi_base_debian13`
+* Uncomment `privileged` flag for capture container in `docker-compose.yaml`
+* Uncomment udev volume mapping for capture container in `docker-compose.yaml`
+
 
 ## Build containers
 ```
