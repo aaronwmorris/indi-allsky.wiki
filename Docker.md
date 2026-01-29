@@ -62,6 +62,7 @@ INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
 ```
 
 ### (Optional) libcamera docker setup
+* The CSI/MIPI camera must be setup and available in the docker host before starting the containers
 * Uncomment the libcamera build script in `Dockerfile.indi_base_debian13`
 * Uncomment `privileged` flag for capture container in `docker-compose.yaml`
 * Uncomment udev volume mapping for capture container in `docker-compose.yaml`
@@ -86,6 +87,8 @@ In most cases, INDI (core and 3rd-party) will probably have to be installed on t
 
 ### libcamera
 The capture container needs to be `privileged` to permit access to the camera device for libcamera.  A `udev` related folder needs to be mapped to the container, too.  These settings are available, but commented out, in the docker-compose.yaml.
+
+The CSI/MIPI camera must be setup and available in the docker host before starting the containers.  With privileged containers, only the devices that exist when the container is started are created within the container.
 
 
 ## Run containers
