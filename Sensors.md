@@ -22,10 +22,10 @@ pip install --upgrade rpi.lgpio
 ## Sensor Units
 Sensor values may be reported in either Celcius or Fahrenheit depending on the setting for `Temperature Display` on the Camera tab under configuration.
 
-## Slots
-Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  **Each sensor module supports a different number of sensors.**  Some sensors only support a single type, others support multiple eg temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on the sensor type.
+## Slots/Probes
+Data is shared between the indi-allsky processes using a [multiprocessing Array](https://docs.python.org/3/library/multiprocessing.html#multiprocessing.Array).  **Each sensor module supports a different number of sensor probes.**  Some sensors only support a single probe, others support multiple eg temperature, humidity, pressure, etc.  The code will populate multiple slots of data based on each sensor probe.
 
-**All slots are floating point values.**
+**All data from probes are floating point values.**
 
 ### System Temperature Slots
 There are 60 (0-59) slots for system temperatures.  
@@ -80,6 +80,20 @@ There are 60 (0-59) sensor slots for user data.
 ...
 {sensor_user_59:0.1f}
 ```
+
+## Chart Titles
+Chart titles may be customized by updating the title template
+
+Default: `{name:s} - {label:s} - {probe:s}`
+
+### Title Variables
+
+| Name           | Type         | Info |
+| -------------- | ------------ | ---- |
+| name           | str          | Sensor Name |
+| title          | str          | Sensor Title |
+| probe          | str          | Probe Name |
+
 
 ## Testing sensors
 There is a test script will will execute the same code that indi-allsky utilizes so you do not have to start the program to validate their behavior.
