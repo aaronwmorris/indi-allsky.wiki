@@ -6,13 +6,15 @@ indi-allsky has a significant set of library requirements.  Not every package th
 | --------------------- | --------------- | ------- |
 | Single board computer | Raspberry Pi 4+<br>Any SBC with 2+GB of RAM | Raspberry Pi 3 |
 | Mini PC               | Any modern Intel/AMD processor<br>Most Virtualization Platforms | |
-| OS                    | Ubuntu 24.04 Noble or Debian 12 Bookworm | Ubuntu 22.04/Debian 11 |
+| OS                    | Ubuntu 24.04 Noble or Debian 13 Bookworm | Ubuntu 22.04/Debian 12 |
 | CPUs                  | 2+              | 1       |
 | RAM                   | 2+              | 1       |
 | Storage               | 256GB           | 64GB    |
 
-### 32-bit Debian 12 (bookworm) & 11 (bullseye)
+
+### 32-bit builds (x86 & armhf)
 **WARNING**: Many python modules need to be compiled from source.  This can take several hours to complete.  Recommend the 64-bit release.
+
 
 ## Warning
 Due to the large number of packages installed, it is **NOT** recommended to install indi-allsky on a production system that has other purposes.  indi-allsky will not damage your system, but if you uninstall indi-allsky it can be difficult to remove all of the dependencies and you may be left with 3-5GB of additional packages that you do not need.  All of the packages are regular system packages, so they will still be managed and patched through the system package manager (apt).
