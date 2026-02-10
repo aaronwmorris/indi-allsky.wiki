@@ -9,7 +9,7 @@ TBD
 | ZWO ASI662MC           | 195        |      |
 | ZWO ASI462MC           | 90         |      |
 | ZWO ASI585MC           | 195        |      |
-| ZWO ASI120MC/MM        |            |      |
+| ZWO ASI120MC/MM        | 29         |      |
 | ZWO ASI220MC           | 68         |      |
 | ZWO ASI224MC           | 135        |      |
 | ZWO ASI290MC/MM        | 110        |      |
