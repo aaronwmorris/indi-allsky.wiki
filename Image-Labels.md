@@ -220,6 +220,8 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | dew_heater_status | str       | May 2024   | Dew Heater Status |
 | fan_status     | str          | June 2024  | Fan Status |
 | wind_dir       | str          | June 2024  | Wind direction |
+| camera_sqm_raw_mag | float    | Feb 2026   | Camera SQM Raw Magnitude |
+| camera_sqm_raw_adu | float    | Feb 2026   | Camera SQM Raw ADU |
 | sensor_user_0  | float        | May 2024   | Camera Temperature |
 | sensor_user_1  | float        | May 2024   | Dew Heater Duty Cycle |
 | sensor_user_2  | float        | May 2024   | Dew Point |
@@ -227,8 +229,8 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | sensor_user_4  | float        | May 2024   | Fan Duty Cycle |
 | sensor_user_5  | float        | June 2024  | Heat Index |
 | sensor_user_6  | float        | June 2024  | Wind direction (degrees) |
-| sensor_user_7  | float        | June 2024  | SQM Magnitude |
-| sensor_user_8  | float        |            | Reserved |
+| sensor_user_7  | float        | June 2024  | Device SQM Magnitude |
+| sensor_user_8  | float        | Feb 2026   | Camera SQM Magnitude |
 | sensor_user_9  | float        |            | Reserved |
 | sensor_user_10<br>sensor_user_11<br>...<br>sensor_user_59  | float        | May 2024   | Temperature, Humidity, etc data |
 
