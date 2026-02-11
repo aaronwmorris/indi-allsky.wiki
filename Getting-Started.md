@@ -20,30 +20,6 @@ indi-allsky has a significant set of library requirements.  Not every package th
 Due to the large number of packages installed, it is **NOT** recommended to install indi-allsky on a production system that has other purposes.  indi-allsky will not damage your system, but if you uninstall indi-allsky it can be difficult to remove all of the dependencies and you may be left with 3-5GB of additional packages that you do not need.  All of the packages are regular system packages, so they will still be managed and patched through the system package manager (apt).
 
 
-## INDI requirements
-indi-allsky requires a modern version of the INDI library (2.0.0+) to operate.  This will have to be installed from a custom repository or built from source.  Pre-compiled binaries are currently only available for the Ubuntu x86_64 and arm64 distribution.  The setup.sh script will automatically setup the INDI PPA repository for you under Ubuntu.
-
-
-### Compiling INDI
-indi-allsky includes a script for compiling INDI from source.  The script is completely self-contained and automated.
-
-`./misc/build_indi.sh`
-
-The script requires an Internet connection to download packages and the source from GitHub.
-
-| System             | Time           | Notes |
-| ------------------ | -------------- | ----- |
-| Modern PC          | 10-20 minutes  |       |
-| Raspberry Pi 5     | 10-20 minutes  | Active cooling |
-| Raspberry Pi 4 4GB | 40 minutes     | Requires more time if you do not have a fan/heatsink |
-| Raspberry Pi 3 1GB | 3-4 hours      |       |
-
-#### libcamera only build
-If you plan on using a libcamera supported camera module, you only need to compile the core INDI library (without the 3rd party libraries and drivers).  **This can reduce your compile time by 50%**
-
-**WARNING**: If you do this, the 3rd party indiserver drivers for ZWO, Player One, Touptek, etc will **NOT** be built.
-
-
 ## Full Install
 To run an instance of indi-allsky, you need to perform the following actions:
 
@@ -89,6 +65,30 @@ To run an instance of indi-allsky, you need to perform the following actions:
 
 1. Login to the indi-allsky web application https://raspberrypi.local/
    * *Note: The web server is configured with a self-signed certificate.*
+
+
+## INDI requirements
+indi-allsky requires a modern version of the INDI library (2.0.0+) to operate.  This will have to be installed from a custom repository or built from source.  Pre-compiled binaries are currently only available for the Ubuntu x86_64 and arm64 distribution.  The setup.sh script will automatically setup the INDI PPA repository for you under Ubuntu.
+
+
+### Compiling INDI
+indi-allsky includes a script for compiling INDI from source.  The script is completely self-contained and automated.
+
+`./misc/build_indi.sh`
+
+The script requires an Internet connection to download packages and the source from GitHub.
+
+| System             | Time           | Notes |
+| ------------------ | -------------- | ----- |
+| Modern PC          | 10-20 minutes  |       |
+| Raspberry Pi 5     | 10-20 minutes  | Active cooling |
+| Raspberry Pi 4 4GB | 40 minutes     | Requires more time if you do not have a fan/heatsink |
+| Raspberry Pi 3 1GB | 3-4 hours      |       |
+
+#### libcamera only build
+If you plan on using a libcamera supported camera module, you only need to compile the core INDI library (without the 3rd party libraries and drivers).  **This can reduce your compile time by 50%**
+
+**WARNING**: If you do this, the 3rd party indiserver drivers for ZWO, Player One, Touptek, etc will **NOT** be built.
 
 
 ## indiserver-only Install
