@@ -61,8 +61,9 @@ There are 60 (0-59) sensor slots for user data.
 * 4 is the fan state (duty cycle)
 * 5 is the heat index
 * 6 is the wind direction in degrees
-* 7 is sqm
-* 8-9 are reserved for future use
+* 7 is device sqm
+* 8 is camera sqm
+* 9 is reserved for future use
 * Slots 10-59 are available to be assigned for sensors.
 
 #### User Slot Overlay variables
