@@ -99,6 +99,8 @@ These values are populated from image data.  Will only be populated if the captu
 | fan_status     | str          | Nov 2025   | Fan Status |
 | wind_dir       | str          | Nov 2025   | Wind direction |
 | sensor_temp_0<br>sensor_temp_1<br>...<br>sensor_temp_59 | float | Nov 2025 | System temperatures as reported by psutil |
+| camera_sqm_raw_mag | float    | Feb 2026   | Camera SQM Raw Magnitude |
+| camera_sqm_raw_adu | float    | Feb 2026   | Camera SQM Raw ADU |
 | sensor_user_0  | float        | Nov 2025   | Camera Temperature |
 | sensor_user_1  | float        | Nov 2025   | Dew Heater Duty Cycle |
 | sensor_user_2  | float        | Nov 2025   | Dew Point |
@@ -106,8 +108,8 @@ These values are populated from image data.  Will only be populated if the captu
 | sensor_user_4  | float        | Nov 2025   | Fan Duty Cycle |
 | sensor_user_5  | float        | Nov 2025   | Heat Index |
 | sensor_user_6  | float        | Nov 2025   | Wind direction (degrees) |
-| sensor_user_7  | float        | Nov 2025   | SQM Magnitude |
-| sensor_user_8  | float        |            | Reserved |
+| sensor_user_7  | float        | Nov 2025   | Device SQM Magnitude |
+| sensor_user_8  | float        | Feb 2026   | Camera SQM Magnitude |
 | sensor_user_9  | float        |            | Reserved |
 | sensor_user_10<br>sensor_user_11<br>...<br>sensor_user_59 | float | May 2024 | Temperature, Humidity, etc data |
 
