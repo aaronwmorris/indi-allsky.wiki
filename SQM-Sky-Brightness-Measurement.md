@@ -5,6 +5,8 @@ Every SQM measurement will be taken at the same exposure, gain, and binning sett
 
 The default period for SQM measurements is every 15 minutes (900 seconds) and is adjustable.
 
+Dark frames are utilized to subtract the floor of the camera noise from the signal.
+
 ## Raw Magnitude
 The average ADU measurement [Analog-to-Digital Unit] of the central part of the image is taken and a "raw magnitude" calculated using the following formula:
 
