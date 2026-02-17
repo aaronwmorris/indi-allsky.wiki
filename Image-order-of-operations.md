@@ -51,7 +51,11 @@
 1. Save image
 1. Execute image post-save hook
 
+
 # History
+## Feb 2026
+* Add remote image overlay
+
 ## Jan 2026
 * Add MTF WB
 
