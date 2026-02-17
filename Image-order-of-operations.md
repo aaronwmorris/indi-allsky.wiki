@@ -39,8 +39,10 @@
 1. Logo overlay
 1. Scale image
 1. Image border
-1. Moon overlay
-1. Lightgraph overlay
+1. Overlays
+    1. Moon overlay
+    1. Lightgraph overlay
+    1. Remote Image overlay
 1. Label image
     1. Orbs
     1. Cardinal Directions
