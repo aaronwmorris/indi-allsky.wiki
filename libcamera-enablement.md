@@ -230,23 +230,23 @@ Bin4 (4mp)
 ### tcp
 * Raspberry Pi
 
-        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --listen --codec h264 -o tcp://0.0.0.0:8000
+      rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --listen --codec h264 -o tcp://0.0.0.0:8000
 
     * Note:  Needs `rpicam-apps` package
 
 * Client
 
-        cvlc tcp/h264://raspberrypi.local:8000
+      cvlc tcp/h264://raspberrypi.local:8000
 
 ### RTSP
 * Raspberry Pi
 
-        rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --codec h264 -o - | cvlc -vv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
+      rpicam-vid --timeout 0 --inline --nopreview --camera 0 --gain 16 --framerate 15 --codec h264 -o - | cvlc -vv stream:///dev/stdin --sout '#rtp{sdp=rtsp://:8554/stream}' :demux=h264
 
     * Note:  Needs `rpicam-apps` package
 
 * Client
 
-        # I could got get VLC to open the RTSP stream
-        ffplay rtsp://raspberrypi.local:8554/stream
+      ffplay rtsp://raspberrypi.local:8554/stream
 
+    * Note: I could got get VLC to open the RTSP stream
