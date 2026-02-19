@@ -36,6 +36,7 @@
     1. Flip
     1. Label
     1. Save panorama image
+1. Generate image for circular display
 1. Logo overlay
 1. Scale image
 1. Image border
