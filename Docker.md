@@ -56,7 +56,7 @@ Use the `setup_env.sh` script to setup your .env environment file and ssl certif
 
 
 ### Update camera driver
-If you have a ZWO camera, change the driver to the following
+If you have a ZWO camera, edit the `.env` file to change the driver to the following
 ```
 INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
 ```
