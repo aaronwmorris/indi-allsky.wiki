@@ -1,9 +1,14 @@
+# Overview
+Each indi-3rdpary release may contain new camera drivers/firmwares which can enhance (or break) functionality
+
+
+## Releases
 | INDI Release | Date         | ZWO ASI | ToupTek            | SvBony | PlayerOne | QHY         |
 | ------------ | ------------ | ------- | ------------------ | ------ | --------- | ----------- |
-| v2.1.9       |              |         |                    |        |           |             |
-| v2.1.8.2     |              |         |                    |        |           |             | 
-| v2.1.8.1     |              |         |                    |        |           | v2.9 ?      |
-| v2.1.8       |              | v1.4.1  | 59.30594.20260120  |        | v3.10.0   |             |
+| v2.1.9       | Feb 13, 2026 |         |                    |        |           |             |
+| v2.1.8.2     | Feb 8, 2026  |         |                    |        |           |             | 
+| v2.1.8.1     | Feb 4, 2026  |         |                    |        |           | v2.9 ?      |
+| v2.1.8       | Jan 31, 2026 | v1.4.1  | 59.30594.20260120  |        | v3.10.0   |             |
 | v2.1.7.1     | Dec 2, 2025  | update mentioned |           |        |           |             |
 | v2.1.7       | Dec 1, 2025  | v1.4.0  |                    |        | v3.9.1    | v2025.10.29 |
 | v2.1.6.2     | Oct 13, 2025 |         |                    |        |           |             |
