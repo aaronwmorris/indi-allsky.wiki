@@ -46,7 +46,7 @@ The indi-allsky code will need to be checked out on your docker host in order to
 
 
 ### Setup
-Use the `setup_env.sh` script to setup your .env environment file and ssl certificates
+Use the `setup_env.sh` script to setup your `.env` environment file and ssl certificates
 
 1. Navigate to the indi-allky sub-directory
 
