@@ -1,6 +1,8 @@
 # Overview
 Each indi-3rdpary release may contain new camera drivers/firmwares which can enhance (or break) functionality
 
+## Repository
+https://github.com/indilib/indi-3rdparty
 
 ## Releases
 | INDI Release | Date         | ZWO ASI | ToupTek            | SvBony | PlayerOne | QHY         |
@@ -25,3 +27,6 @@ Each indi-3rdpary release may contain new camera drivers/firmwares which can enh
 | v2.0.9       | Aug 2, 2024  | v1.3.4 (revert) |            | 1.12.8 | v3.6.3    | v24.7.29    |
 | v2.0.8       | Jun 1, 2024  | v1.3.5  | 55.25633.20240519  | 1.12.6 | v3.6.2    |             |
 | v2.0.7       | Apr 1, 2024  | v1.3.4  | 55.24621.20240204  |        |           | v24.4.1     |
+
+### Note
+It is possible to compile different versions of the base indilib library and 3rdparty drivers.  This allows flexibility to only recompile the 3rdparty driver to change SDK/firmwares.
