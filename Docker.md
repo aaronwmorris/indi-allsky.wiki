@@ -56,10 +56,19 @@ Use the `setup_env.sh` script to setup your `.env` environment file and ssl cert
 
 
 ### Update camera driver
-If you have a ZWO camera, edit the `.env` file to change the driver to the following
+If you have a ZWO/ToupTek/PlayerOne/etc camera, edit the `.env` file to change the driver to the following
 ```
 INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
+#INDIALLSKY_INDI_CCD_DRIVER=indi_toupcam_ccd
+#INDIALLSKY_INDI_CCD_DRIVER=indi_altaircam_ccd
+#INDIALLSKY_INDI_CCD_DRIVER=indi_ogmacam_ccd_ccd
+#INDIALLSKY_INDI_CCD_DRIVER=indi_omegonprocam_ccd
+#INDIALLSKY_INDI_CCD_DRIVER=indi_playerone_ccd
 ```
+
+#### QHY
+QHY cameras will not work inside docker due to the way the camera is initialized.  QHY cameras are initially presented as a USB `Cypress WestBridge` device--this is the firmware loader device.  When the firmware is loaded, the Cypress WestBridge device disappears and a new USB camera device becomes available.  Docker privileged containers only pass-through devices that exist _at the time the container is started_.
+
 
 ### (Optional) libcamera docker setup
 * The CSI/MIPI camera must be setup and available in the docker host before starting the containers
