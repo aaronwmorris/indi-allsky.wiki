@@ -7,6 +7,10 @@ The default period for SQM measurements is every 15 minutes (900 seconds) and is
 
 Dark frames are utilized to subtract the floor of the camera noise from the signal.
 
+## Camera RAW mode
+It is strongly encouraged that your camera be in RAW mode/16-bit mode to provide the greatest dynamic range.  8-bit [RGB24] mode will still provide measurements, but the debayering process for color images alters the ADU values.
+
+If an RGB image is encountered, only the green channel is used for brightness measurements.
 
 ## Exposure
 The exposure from your camera should be at least 1.0s to ensure linearity of the sensor.  It is recommended that your ADU values be greater than 200 for your darkest measurements, as well.  ADU measurements should not exceed the 50% range for your sensor.
@@ -15,6 +19,7 @@ The exposure from your camera should be at least 1.0s to ensure linearity of the
 * 14-bit camera - 8191 (16383 / 2)
 * 12-bit camera - 2047 (4095 / 2)
 * 10-bit camera - 511 (1023 / 2)
+* 8-bit camera  - 127 (255 / 2)
 
 
 ## Raw Magnitude
