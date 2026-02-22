@@ -43,3 +43,5 @@ For example, at unity gain... If 100 photons generates one electron volt of sign
 | ZWO ASI290MC/MM        | 110        |      |
 | ZWO ASI174             | 179        |      |
 | ZWO ASI385MC           | 135        |      |
+
+* Note: Binning might alter the unity gain point for the camera.  Effects of binning to unity gain are not well documented.
