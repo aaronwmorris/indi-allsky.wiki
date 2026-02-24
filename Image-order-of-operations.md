@@ -27,6 +27,7 @@
     1. Auto WB
 1. Saturation
 1. Gamma Correction
+1. Sharpen
 1. Contrast enhance (CLAHE)
 1. Colorize (if grayscale)
 1. Extract Long Term Keogram data
@@ -56,6 +57,7 @@
 # History
 ## Feb 2026
 * Add remote image overlay
+* Add sharpen
 
 ## Jan 2026
 * Add MTF WB
