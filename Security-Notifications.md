@@ -27,7 +27,8 @@ The following distributions are recommended if you want to be fully security har
 The following distributions cannot have all Python vulnerabilities fully resolved and should **NOT** be made Internet facing.  Hosting on a home network or behind a firewall should be relatively safe, though.
 * Debian 10
     * Raspberry Pi OS (buster)
-    * Astroberry 2.0.4
+    * Astroberry Server 2.0
+        * _Note: Astroberry 3.0 is based on trixie and is supported_
 * Ubuntu 18.04
 
 
