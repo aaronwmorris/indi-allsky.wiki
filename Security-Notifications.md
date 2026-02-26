@@ -6,6 +6,7 @@ This page is dedicated to providing notice for security issues that affect indi-
 The following distributions are recommended if you want to be fully security hardened:
 * Debian 13
     * Raspberry Pi OS (trixie)
+    * Astroberry 3.0
 * Debian 12
     * Raspberry Pi OS (bookworm)
 * Ubuntu 24.04
