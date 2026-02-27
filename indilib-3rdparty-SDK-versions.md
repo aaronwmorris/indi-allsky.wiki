@@ -7,6 +7,7 @@ https://github.com/indilib/indi-3rdparty
 ## Releases
 | INDI Release | Date         | ZWO ASI | ToupTek            | SvBony | PlayerOne | QHY         |
 | ------------ | ------------ | ------- | ------------------ | ------ | --------- | ----------- |
+| v2.1.9.1     | Feb 22, 2026 |         |                    |        |           |             |
 | v2.1.9       | Feb 13, 2026 |         |                    |        |           |             |
 | v2.1.8.2     | Feb 8, 2026  |         |                    |        |           |             | 
 | v2.1.8.1     | Feb 4, 2026  |         |                    |        |           | v26.2.1     |
