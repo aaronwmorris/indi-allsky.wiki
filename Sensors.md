@@ -206,6 +206,8 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | INA23x   | Current | Untested |
 | INA260   | Current | Untested |
 | INA3221  | Current | Untested |
+| SGP40    | VOC Air Quality | Untested |
+| ICM20x   | IMU | Untested
 | AS3935   | Lightning | Working (beta) |
 
 
@@ -661,6 +663,15 @@ Returns 4 values:
 * `temperature`
 
 
+### ICM20x IMU Sensor
+The ICM20x has an i2c interface.  Default I2C address is `0x68`
+
+Returns 3 values:
+* `X uT`
+* `Y uT`
+* `Z uT`
+
+
 ### INA219 Current Sensor
 The INA219 has an i2c interface.  Common I2C addresses are `0x40` (default), `0x41`, `0x42`, and `0x43`
 
@@ -712,6 +723,13 @@ Returns 9 values:
 * `channel 3 voltage`
 * `channel 3 current`
 * `channel 3 watts`
+
+
+### SGP40 VOC Air Quality Sensor
+The SGP40 has an i2c interface.  Default I2C address is `0x59`
+
+Returns 1 value:
+* `gas (raw)`
 
 
 ### AS3935 Lightning Sensor
