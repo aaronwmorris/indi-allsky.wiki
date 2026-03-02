@@ -728,6 +728,8 @@ Returns 9 values:
 ### SGP40 VOC Air Quality Sensor
 The SGP40 has an i2c interface.  Default I2C address is `0x59`
 
+Note: Gas readings are not temperature/humidity compensated.  There is no way to pass temp/humidity data to the module.
+
 Returns 1 value:
 * `gas (raw)`
 
