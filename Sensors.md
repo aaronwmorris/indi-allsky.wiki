@@ -207,7 +207,8 @@ Note:  The pin designated as 1-Wire cannot be used as a GPIO pin while this over
 | INA260   | Current | Untested |
 | INA3221  | Current | Untested |
 | SGP40    | VOC Air Quality | Untested |
-| ICM20x   | IMU | Untested
+| ICM20x   | IMU | Untested |
+| MPU6050  | IMU | Working |
 | AS3935   | Lightning | Working (beta) |
 
 
@@ -667,9 +668,16 @@ Returns 4 values:
 The ICM20x has an i2c interface.  Default I2C address is `0x68`
 
 Returns 3 values:
-* `X uT`
-* `Y uT`
-* `Z uT`
+* `X μT`
+* `Y μT`
+* `Z μT`
+
+
+### MPU6050 IMU Sensor
+The MPU6050 has an i2c interface.  Default I2C address is `0x68`
+
+Returns 1 value:
+* `temp`
 
 
 ### INA219 Current Sensor
