@@ -775,6 +775,13 @@ Returns 4 values:
 
 
 ### Test Data Generator
-This simulates a sensor with 4 data points.  For development systems.
+This simulates a sensor with 7 data points.  For development systems.
 
-Returns 4 values
+Returns 7 values
+* `add`
+* `subtract`
+* `fibonacci`
+* `random`
+* `sine wave (20-50)`
+* `20`
+* `30`
