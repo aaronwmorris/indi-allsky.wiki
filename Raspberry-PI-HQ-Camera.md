@@ -1,6 +1,7 @@
 ## Recommended settings
 1. Use DNG RAW mode
 1. Use 16-22 gain at night
+1. Max exposure should be 30-60s.  The HQ Camera is less sensitive than dedicated astronomy cameras and needs additional exposure time to compensate.
 1. Disable libcamera Auto-White Balance [AWB] at night
     * libcamera performs AWB by taking multiple (up to 5) exposures at a given level to calculate the proper white balance.  This means a 60 second exposure can take up to 300 seconds (5 minutes!) to complete.  A significant amount of time is lost between exposures.
     * The libcamera AWB is very good at correcting the color balance, therefore disabling AWB will require additional settings to try to achieve similar results.
@@ -8,7 +9,7 @@
     * When you enable RAW [DNG] mode, the data is RAW sensor data where no processing has been applied.
     * Modern color image sensors have a color bayer matrix with two green pixels for every red and blue which will result in a overall green bias in the image.
     * The SCNR algorithm creates a synthetic green channel and does a decent job at removing the green bias.
-1. Set gamma correction to `2.0`
+1. Set gamma correction between `1.5` and `2.0`
 1. Stretching
     * Standard Deviation Cutoff with cutoff of `2.25`
     * or Midtone Transer Function [MTF] - Shadow cutoff `0.03`
