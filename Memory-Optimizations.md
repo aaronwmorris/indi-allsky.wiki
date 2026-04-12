@@ -13,6 +13,18 @@ sudo sysctl --system
 The swappiness setting may have to be commented out in ```/etc/sysctl.conf```
 
 ## Increase Swap space
+
+### Trixie
+* Edit `/etc/rpi/swap.conf`
+```
+[Main]
+Mechanism=swapfile
+
+[File]
+FixedSizeMiB=2048
+```
+
+### Bookworm
 * Edit `/etc/dphys-swapfile`
 * Set `CONF_SWAPSIZE=512` to increase to 512MB
 ```bash
