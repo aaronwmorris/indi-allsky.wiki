@@ -2,17 +2,22 @@
 indi-allsky has a significant set of library requirements.  Not every package that is installed is needed in all cases, however, they are installed as a precaution.  In some cases where pre-compiled Python wheels are not available for a platform, the Python pip tool may attempt to compile python modules from source.
 
 ## Recommendations
-| Component             | Recommendation  | Minimum |
-| --------------------- | --------------- | ------- |
-| Single board computer | Raspberry Pi 4+<br>Any SBC with 2+GB of RAM | Raspberry Pi 3 |
-| Mini PC               | Any modern Intel/AMD processor<br>Most Virtualization Platforms | |
-| OS                    | Ubuntu 24.04 Noble or Debian 13 Bookworm | Ubuntu 22.04/Debian 12 |
-| CPUs                  | 2+              | 1       |
-| RAM                   | 2+              | 1       |
-| Storage               | 256GB           | 64GB    |
+| Component             | Recommendation  | Minimum | Note |
+| --------------------- | --------------- | ------- | ---- |
+| Single board computer | Raspberry Pi 4+<br>Any SBC with 2+GB of RAM | Raspberry Pi 3 | |
+| Mini PC               | Any modern Intel/AMD processor<br>Most Virtualization Platforms | | |
+| Platform              | 64-bit          | 64-bit  | :x: 32-bit builds will not finish as of April 2026 |
+| OS                    | Ubuntu 24.04 Noble or Debian 13 Bookworm | Ubuntu 22.04/Debian 12 | |
+| CPUs                  | 2+              | 1       | |
+| RAM                   | 2+              | 1       | |
+| Storage               | 256GB           | 64GB    | |
 
 
 ### 32-bit builds (x86 & armhf)
+:x: As of April 2026, 32-bit builds will not longer complete due to Python module requirements. :x:
+
+Current not working due to having to compile python module `dask-image` which requires `dask[array,dataframe]` which requires `pyarrow`. pyarrow will not compile without Apache Arrow libs (not available on 32-bit platforms)
+
 **WARNING**: Many python modules need to be compiled from source.  This can take several hours to complete.  Recommend the 64-bit release.
 
 
