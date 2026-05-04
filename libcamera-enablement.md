@@ -64,6 +64,16 @@ dtoverlay=imx462,cam0,clock-frequency=74250000
 #gpu_mem=32
 ```
 
+#### IMX462 Legacy
+Some imx462 cameras need to use the imx290 overlay.
+```
+camera_auto_detect=0
+
+dtoverlay=imx290,cam0,clock-frequency=74250000
+# imx462 requires minimum 32MB of GPU memory
+#gpu_mem=32
+```
+
 #### Arducam IMX462
 ```
 camera_auto_detect=0
