@@ -16,7 +16,7 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 ## ZWO Gain
 Most modern ZWO cameras configure gain in steps of 1/10th of a dB.  A gain of 200 equals 20.0dB of gain.
 
-### ZWO ASI 120 and 224
+### ZWO ASI 120
 **NEEDS VERIFICATION** These are legacy cameras which do not necessarily follow the standard above.  Gain is expressed in a value of 0 to 100.  Actual unit correlation is unknown.
 
 
