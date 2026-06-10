@@ -23,7 +23,7 @@ Most modern ZWO cameras configure gain in steps of 1/10th of a dB.  A gain of 20
 ## libcamera gain
 Hard information about gain for libcamera is hard to find.  I believe the modern libcamera versions gain is expressed as 1/100th of ISO.  Gain 1.0 equals ISO 100.
 
-## libcamera legacy
+### libcamera legacy
 There are old references to gain to ISO conversion, which I believe to no longer be the standard.
 
 ```
