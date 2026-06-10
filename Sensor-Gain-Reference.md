@@ -38,3 +38,14 @@ ag_for_iso100 is
 
 Digital Gain is almost always 1.0, therefore gain 2.317 is ISO 100 for the HQ Camera.
 ```
+
+## QHY gain
+QHY expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
+
+
+## ToupTek gain
+ToupTek gain can be converted to dB using the following formula:
+
+```
+dB = 20 * log(Gain / 100)
+```
