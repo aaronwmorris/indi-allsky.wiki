@@ -60,3 +60,8 @@ If you have multiple indi-allsky systems uploading to YouTube, you should create
 Some users will have their videos marked as `locked as private` preventing the videos from ever being set as Public.  There is no workaround for this.
 
 https://github.com/tokland/youtube-upload/issues/306
+
+### Note on Youtube Shorts
+Please note that any video uploaded in a square aspect ratio (1:1) that is under three minutes long is automatically classified and uploaded by YouTube as a Short. If your all-sky camera sensor is square, the video will appear in your channel's Shorts section.
+
+To prevent this, you can add an Image Border by navigating to the `Config > Image` menu to convert your video into a wider horizontal aspect ratio.
