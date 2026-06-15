@@ -11,7 +11,11 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 * `Digital Gain` - Software gain amplification
 
 ## Analog vs Digital Gain
-
+| Sensor   | Max Analog Gain | ZWO Model | ZWO ASI |
+| -------- | --------------- | --------- | ------- |
+| AR0130CS |                 | ASI120    |         |
+| IMX224   |                 | ASI224    |         |
+| IMX676   | 30db            | ASI676    | 300     |
 
 ## ZWO Gain
 Most modern ZWO cameras configure gain in steps of 1/10th of a dB.  A gain of 200 equals 20.0dB of gain.
