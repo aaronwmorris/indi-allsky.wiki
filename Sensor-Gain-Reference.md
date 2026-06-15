@@ -15,7 +15,19 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 | -------- | --------------- | --------- | ------- |
 | AR0130CS |                 | ASI120    |         |
 | IMX224   |                 | ASI224    |         |
+| IMX290   |                 | ASI290    |         |
+| IMX385   |                 | ASI385    |         |
+| IMX178   |                 | ASI178    |         |
+| IMX183   |                 | ASI183    |         |
+| IMX533   |                 | ASI533    |         |
+| IMX462   |                 | ASI462    |         |
+| IMX678   |                 | ASI678    |         |
+| IMX662   |                 | ASI662    |         |
+| IMX715   |                 | ASI715    |         |
+| IMX485   |                 | ASI485    |         |
+| IMX585   |                 | ASI585    |         |
 | IMX676   | 30db            | ASI676    | 300     |
+
 
 ## ZWO Gain
 Most modern ZWO cameras configure gain in steps of 1/10th of a dB.  A gain of 200 equals 20.0dB of gain.
