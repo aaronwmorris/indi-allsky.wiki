@@ -42,6 +42,12 @@ $$
 dB = \frac{Gain}{10}
 $$
 
+Reverse
+
+$$
+Gain = 10 * dB
+$$
+
 ### ZWO ASI 120
 **NEEDS VERIFICATION** These are legacy cameras which do not necessarily follow the standard above.  Gain is expressed in a value of 0 to 100.  Actual unit correlation is unknown.
 
@@ -73,7 +79,7 @@ QHY expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
 ToupTek gain can be converted to dB using the following formula:
 
 $$
-db = 20 * \log_{10}\left(\frac{Gain}{100}\right)
+dB = 20 * \log_{10}\left(\frac{Gain}{100}\right)
 $$
 
 Reverse
