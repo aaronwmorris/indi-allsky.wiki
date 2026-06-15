@@ -11,7 +11,7 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 * `Digital Gain` - Software gain amplification
 
 ## Analog vs Digital Gain
-| Sensor   | Max Analog Gain | libcamera      | libcamera |
+| Sensor   | Max Analog Gain | Model          | libcamera |
 | -------- | --------------- | -------------- | --------- |
 | IMX447   | 27.0 dB         | RPi HQ Camera  | 22.26     |
 | IMX708   |                 |                |           |
