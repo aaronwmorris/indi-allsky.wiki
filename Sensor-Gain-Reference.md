@@ -45,7 +45,7 @@ $$
 Reverse
 
 $$
-Gain = 10 * dB
+Gain = 10 \cdot dB
 $$
 
 ### ZWO ASI 120
@@ -79,11 +79,11 @@ QHY expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
 ToupTek gain can be converted to dB using the following formula:
 
 $$
-dB = 20 * \log_{10}\left(\frac{Gain}{100}\right)
+dB = 20 \cdot log_{10}\left(\frac{Gain}{100}\right) 
 $$
 
 Reverse
 
 $$
-Gain = 100 * 10^{\left(\frac{dB}{20}\right)}
+Gain = 100 \cdot 10^{\left(\frac{dB}{20}\right)}
 $$
