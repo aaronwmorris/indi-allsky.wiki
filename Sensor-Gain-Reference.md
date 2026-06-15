@@ -66,5 +66,10 @@ QHY expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
 ToupTek gain can be converted to dB using the following formula:
 
 ```
-dB = 20 * log(Gain / 100)
+dB = 20 * math.log10(Gain / 100)
+```
+
+Reverse
+```
+Gain = 100 * (10 ** (dB / 20))
 ```
