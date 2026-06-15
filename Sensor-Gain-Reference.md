@@ -13,6 +13,11 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 ## Analog vs Digital Gain
 | Sensor   | Max Analog Gain | ZWO Model | ZWO ASI |
 | -------- | --------------- | --------- | ------- |
+| IMX447   |                 | n/a       | -       |
+| IMX708   |                 | n/a       | -       |
+| IMX676   | 30.0 dB         | ASI676    | 300     |
+| IMX678   | 30.3 dB         | ASI678    | 303     |
+| IMX662   | 30.3 dB         | ASI662    | 303     |
 | AR0130CS |                 | ASI120    |         |
 | IMX224   |                 | ASI224    |         |
 | IMX290   | 30.0 dB         | ASI290    | 300     |
@@ -21,12 +26,10 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 | IMX183   | 27.0 dB         | ASI183    | 270     |
 | IMX533   | 36.0 dB         | ASI533    | 360     |
 | IMX462   | 29.4 dB         | ASI462    | 294     |
-| IMX678   | 30.3 dB         | ASI678    | 303     |
-| IMX662   | 30.3 dB         | ASI662    | 303     |
 | IMX715   | 30.3 dB         | ASI715    | 303     |
 | IMX485   |                 | ASI485    |         |
 | IMX585   |                 | ASI585    |         |
-| IMX676   | 30.0 dB         | ASI676    | 300     |
+
 
 
 ## ZWO Gain
