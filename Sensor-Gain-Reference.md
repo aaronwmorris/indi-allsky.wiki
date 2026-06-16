@@ -32,7 +32,7 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 | IMX585   |                 | ASI585    |         |
 | IMX183   | 27.0 dB         | ASI183    | 270     |
 | IMX533   | 36.0 dB         | ASI533    | 360     |
-| IMX294   |                 | ASI294MC  |         |
+| IMX294   | 27.0 dB         | ASI294MC  | 270     |
 | IMX492   |                 | ASI294MM  |         |
 | MN34230  |                 | ASI1600   |         |
 | IMX571   | 36.0 dB         | ASI2600   | 360     |
