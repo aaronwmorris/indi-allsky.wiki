@@ -41,9 +41,6 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 | IMX571   | 36.0 dB         | ASI2600   | 360     | ATR2600       | 6309    |
 
 
-
-
-
 ## ZWO Gain
 Most modern ZWO cameras configure gain in steps of 1/10th of a dB.  A gain of 200 equals 20.0dB of gain.
 
@@ -59,6 +56,10 @@ $$
 
 ### ZWO ASI 120
 **NEEDS VERIFICATION** These are legacy cameras which do not necessarily follow the standard above.  Gain is expressed in a value of 0 to 100.  Actual unit correlation is unknown.
+
+
+## PlayerOne Astronomy
+Same as ZWO ASI
 
 
 ## libcamera gain
@@ -92,10 +93,6 @@ ag_for_iso100 is
 Digital Gain is almost always 1.0, therefore gain 2.317 is ISO 100 for the HQ Camera.
 ```
 
-## QHY gain
-QHY expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
-
-
 ## ToupTek gain
 ToupTek gain can be converted to dB using the following formula:
 
@@ -108,6 +105,12 @@ Reverse
 $$
 Gain = 100 \cdot 10^{\left(\frac{dB}{20}\right)}
 $$
+
+
+## QHY gain
+Older QHY cameras expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
+
+Newer QHY cameras express gain in ISO (like ToupTek)
 
 
 ## Gain calculations
