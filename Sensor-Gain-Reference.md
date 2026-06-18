@@ -64,6 +64,8 @@ $$
 ## libcamera gain
 Hard information about gain for libcamera is hard to find.  I believe the modern libcamera versions gain is expressed as 1/100th of ISO.  Gain 1.0 equals ISO 100.
 
+Making the assumption that ISO 100 = 0dB of gain
+
 $$
 dB = 20 \cdot log_{10}\left(Gain\right) 
 $$
