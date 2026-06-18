@@ -21,15 +21,15 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 ### Astronomy Cameras
 | Sensor   | Max Analog Gain | ZWO Model | ZWO ASI | ToupTek Model | ToupTek |
 | -------- | --------------- | --------- | ------- | ------------- | ------- |
-| IMX676   | 30.0 dB         | ASI676    | 300     |               | 3162    |
-| IMX678   | 30.3 dB         | ASI678    | 303     |               | 3273    |
-| IMX662   | 30.3 dB         | ASI662    | 303     |               | 3273    |
+| IMX676   | 30.0 dB         | ASI676    | 300     | AE676         | 3162    |
+| IMX678   | 30.3 dB         | ASI678    | 303     | G3M678        | 3273    |
+| IMX662   | 30.3 dB         | ASI662    | 303     | G3M662        | 3273    |
 | AR0130CS |                 | ASI120    |         |               |         |
-| IMX224   |                 | ASI224    |         |               |         |
-| IMX290   | 30.0 dB         | ASI290    | 300     |               | 3162    |
+| IMX224   |                 | ASI224    |         | G3M224        |         |
+| IMX290   | 30.0 dB         | ASI290    | 300     | GPCMOS02000KPA | 3162   |
 | IMX385   | 30.0 dB         | ASI385    | 300     |               | 3162    |
 | IMX178   | 27.0 dB ??      | ASI178    | 270     |               | 2238    |
-| IMX462   | 29.4 dB         | ASI462    | 294     |               | 2951    |
+| IMX462   | 29.4 dB         | ASI462    | 294     | GPM462        | 2951    |
 | IMX715   | 30.3 dB         | ASI715    | 303     |               | 3273    |
 | IMX485   |                 | ASI485    |         |               |         |
 | IMX585   |                 | ASI585    |         |               |         |
