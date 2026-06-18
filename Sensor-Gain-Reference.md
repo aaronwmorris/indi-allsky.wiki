@@ -42,7 +42,7 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 
 ## Vendor Reference
 ### ZWO Gain
-Most modern ZWO cameras configure gain in steps of 1/10th of a dB.  A gain of 200 equals 20.0dB of gain.
+Most modern ZWO cameras configure gain in steps of 1/10th of a dB with a range of 0 to 600.  A gain of 200 equals 20.0dB of gain.
 
 $$
 dB = \frac{Gain}{10}
@@ -63,7 +63,7 @@ Same as ZWO ASI
 
 
 ### libcamera gain
-Hard information about gain for libcamera is hard to find.  I believe the modern libcamera versions gain is expressed as 1/100th of ISO.  Gain 1.0 equals ISO 100.
+Hard information about gain for libcamera is hard to find.  I believe the modern libcamera versions gain is expressed as 1/100th of ISO.  The normal range of analog gain is 1 to 16 or 22.26.  Gain 1.0 equals ISO 100.
 
 Making the assumption that ISO 100 = 0dB of gain
 
@@ -94,7 +94,7 @@ Digital Gain is almost always 1.0, therefore gain 2.317 is ISO 100 for the HQ Ca
 ```
 
 ### ToupTek gain
-ToupTek gain can be converted to dB using the following formula:
+ToupTek expresses gain with a value of 100 to 10000 which is basically an ISO value.  Gain can be converted to dB using the following formula:
 
 $$
 dB = 20 \cdot log_{10}\left(\frac{Gain}{100}\right) 
