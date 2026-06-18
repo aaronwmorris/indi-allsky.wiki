@@ -96,3 +96,17 @@ Reverse
 $$
 Gain = 100 \cdot 10^{\left(\frac{dB}{20}\right)}
 $$
+
+
+## Gain calculations
+Note:  All gain values represented in decibels `dB`
+
+### Maintain brightness when adjusting exposure
+$$
+NewGain = CurrentGain + \left(20 \cdot log_{10}\left(\frac{CurrentExposure}{NewExposure}\right)\right)
+$$
+
+### Maintain brightess when adjusting gain
+$$
+NewExposure = CurrentExposure \cdot 10^\left(\frac{CurrentGain - NewGain}{20}\right)
+$$
