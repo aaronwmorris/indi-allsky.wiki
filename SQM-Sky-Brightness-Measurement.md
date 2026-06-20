@@ -49,7 +49,7 @@ For example, at unity gain... If 100 photons generates one electron volt of sign
 ### Camera Unity Gains
 | Camera                 | Unity Gain | Note |
 | ---------------------- | ---------- | ---- |
-| Raspberry Pi HQ Camera | 6.4        | According to AI |
+| Raspberry Pi HQ Camera | 6.4<br>2.13 (6.57 dB) | According to AI |
 | ZWO ASI676MC/MM        | 82         |      |
 | ZWO ASI678MC           | 85         |      |
 | ZWO ASI662MC           | 195        |      |
