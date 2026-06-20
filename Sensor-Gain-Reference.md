@@ -121,7 +121,7 @@ $$
 NewGain = CurrentGain + \left(20 \cdot log_{10}\left(\frac{CurrentExposure}{NewExposure}\right)\right)
 $$
 
-### Increase gain instead of exposure
+### Alter gain instead of exposure
 $$
 NewGain = CurrentGain + \left(20 \cdot log_{10}\left(\frac{NewExposure}{CurrentExposure}\right)\right)
 $$
@@ -131,7 +131,7 @@ $$
 NewExposure = CurrentExposure \cdot 10^\left(\frac{CurrentGain - NewGain}{20}\right)
 $$
 
-### Increase exposure instead of gain
+### Alter exposure instead of gain
 $$
 NewExposure = CurrentExposure \cdot 10^\left(\frac{NewGain - CurrentGain}{20}\right)
 $$
