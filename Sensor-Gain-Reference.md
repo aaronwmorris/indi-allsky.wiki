@@ -25,7 +25,7 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 
 
 ## Analog Gain Limits
-Image sensors can natively amplify the light signal by applying analog gain.  This is a hardware function to increase the signal levels while still controlling noise.  It is possible to configure the sensor gain beyond the analog gain limits, but after a given gain, only digital gain is applied.  It is much preferred to stay within the limits of analog gain which provides true hardware signal amplification without amplifying [some] sources of noise.  Digital gain amplifies both signal and noise at the same rate and has no benefit to the final data.
+Image sensors can natively amplify the light signal by applying gain.  Analog gain is a hardware function to increase the signal levels while still controlling noise levels.  It is possible to configure the sensor gain beyond the analog gain limits, but after a given gain level, only digital gain is applied.  It is much preferred to stay within the limits of analog gain which provides true hardware signal amplification without amplifying [some] sources of noise.  Digital gain amplifies both signal and noise at the same rate and has no benefit to the final data.
 
 
 ### libcamera
