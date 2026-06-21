@@ -4,13 +4,13 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 ## Terms
 * `Decibel` or `dB` - Logarithmic unit of measurement used to express signal amplification  
 * `ISO` - Exponential unit of measurement in camera sensors to express signal amplification
-* `ADU` - Analog-to-Digital unit
+* `ADU` - Analog-to-Digital unit - The conversion of the sensors/pixels analog reading to a digital value
 * `e⁻/ADU` - Indicates the number of photo-electrons required to equal 1 ADU
 * `Unity Gain` - The gain setting for a sensor where 1 photo-electron (e⁻/ADU) is converted to 1 ADU
 * `Analog Gain` - Native hardware gain amplification
 * `Digital Gain` - Software gain amplification
 
-## Analog vs Digital Gain
+## Analog Gain Limits
 
 ### libcamera
 | Sensor   | Max Analog Gain | libcamera Model   | Value |
