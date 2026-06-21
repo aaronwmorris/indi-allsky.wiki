@@ -10,7 +10,23 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
 * `Analog Gain` - Native hardware gain amplification
 * `Digital Gain` - Software gain amplification
 
+
+## ISO vs decibels [dB]
+* ISO is a more human friendly method of expressing sensitivity to light.  If you want to double the brightness of a scene, you may either `double the exposure` or `double the ISO`.  Halving the brightness can be achieved by halving the ISO.  The following ISO changes will result in a doubling brightness:
+  * ISO 100 -> ISO 200
+  * ISO 200 -> ISO 400
+  * ISO 400 -> ISO 800
+  * etc
+
+* decibels are a logarithmic expression of sensitivity to light.  Doubling the brightness of a scene can be achieved by doubling the exposure or `increasing the dB by 6.02`.  Halving the brightness can be achieved by reducing the dB by 6.02.  The following dB changes will result in a doubling of brightness:
+  * 0 db -> 6.02 dB
+  * 5 db -> 11.02 dB
+  * 14.5 dB -> 20.52 dB
+
+
 ## Analog Gain Limits
+Image sensors can natively amplify the light signal by applying analog gain.  This is a hardware function to increase the signal levels while still controlling noise.  It is possible to configure the sensor gain beyond the analog gain limits, but after a given gain, only digital gain is applied.  It is much preferred to stay within the limits of analog gain which provides true hardware signal amplification without amplifying [some] sources of noise.  Digital gain amplifies both signal and noise at the same rate and has no benefit to the final data.
+
 
 ### libcamera
 | Sensor   | Max Analog Gain | libcamera Model   | Value |
