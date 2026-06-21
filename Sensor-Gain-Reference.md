@@ -70,7 +70,7 @@ $$
 Gain = 10 \cdot dB
 $$
 
-#### ZWO ASI 120
+#### ZWO ASI120
 **NEEDS VERIFICATION** These are legacy cameras which do not necessarily follow the standard above.  Gain is expressed in a value of 0 to 100.  Actual unit correlation is unknown.
 
 
