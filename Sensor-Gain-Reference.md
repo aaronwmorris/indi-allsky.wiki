@@ -1,8 +1,8 @@
 # Overview
 Gain on a camera is defined as the pre-amplification of the light signal/photons before being converted to a digital value.  Altering gain is a way of increasing or decreasing dynamic range.  Increasing gain (for night time) generally _decreases_ dynamic range to provide better visual representation of the data being received by the camera sensor.  
 
-## Terms
-* `Decibel` or `dB` - Logarithmic unit of measurement used to express signal amplification  
+## Gain Terms
+* `Decibel` or `dB` - Logarithmic unit of measurement used to express signal amplification
 * `ISO` - Exponential unit of measurement in camera sensors to express signal amplification
 * `ADU` - Analog-to-Digital unit - The conversion of the sensors/pixels analog reading to a digital value
 * `e⁻/ADU` - Indicates the number of photo-electrons required to equal 1 ADU
