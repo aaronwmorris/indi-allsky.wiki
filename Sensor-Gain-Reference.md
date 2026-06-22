@@ -33,6 +33,7 @@ Image sensors can natively amplify the light signal by applying gain.  Analog ga
 | -------- | --------------- | ----------------- | ----- |
 | IMX447   | 27.0 dB         | RPi HQ Camera     | 22.26 |
 | IMX708   | 24.0 dB         | Raspi Camera v3   | 16.0  |
+| IMX296   | 24.0 dB         | Raspi Global Shutter | 16.0 |
 | IMX462   | 29.4 dB         | IMX462            | 29.51 |
 
 ### Astronomy Cameras
