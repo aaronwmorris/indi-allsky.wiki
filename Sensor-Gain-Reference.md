@@ -132,7 +132,7 @@ Newer QHY cameras express gain in ISO (like ToupTek)
 
 
 ## Gain calculations
-Note:  All gain values represented in decibels `dB`
+Note:  All gain values calculated with decibels `dB`
 
 ### Maintain brightness when adjusting exposure
 $$
