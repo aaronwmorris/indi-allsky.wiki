@@ -126,9 +126,9 @@ $$
 
 
 ### QHY gain
-Older QHY cameras expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
+Some QHY cameras expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
 
-Newer QHY cameras express gain in ISO (like ToupTek) _NEEDS VERIFICATION_
+Other QHY cameras express gain with a range of 0-4000.  Unit correlation is unknown. _NEEDS VERIFICATION_
 
 
 ## Gain calculations
