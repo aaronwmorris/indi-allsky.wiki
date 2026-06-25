@@ -73,7 +73,7 @@ Gain = 10 \cdot dB
 $$
 
 #### ZWO ASI120
-**NEEDS VERIFICATION** These are legacy cameras which do not necessarily follow the standard above.  Gain is expressed in a value of 0 to 100.  Actual unit correlation is unknown.
+These are legacy cameras which do not necessarily follow the standard above.  Gain is expressed in a value of 0 to 100.  Actual unit correlation is unknown. _NEEDS VERIFICATION_
 
 
 ### PlayerOne Astronomy
@@ -128,7 +128,7 @@ $$
 ### QHY gain
 Older QHY cameras expresses gain directly in dB.  A gain of 3.0 is equal to 3dB of gain.
 
-Newer QHY cameras express gain in ISO (like ToupTek)
+Newer QHY cameras express gain in ISO (like ToupTek) _NEEDS VERIFICATION_
 
 
 ## Gain calculations
