@@ -13,6 +13,7 @@ The following distributions are recommended if you want to be fully security har
     * Stellarmate OS 1.8.x (beta)
 * Ubuntu 22.04
     * Stellarmate OS 1.8.x
+* Arch Linux
 
 
 ## Not recommended (but may work)
