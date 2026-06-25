@@ -356,9 +356,23 @@ A sensor value from an MQTT Broker may be queried.  The `Pin` field is used for 
 
 The payload for the topics must be a value that can be converted to a float.
 
-The Labels for the MQTT, `Topic 1`, `Topic 2`, etc, are statically defined within the sensor code.  If you want to alter these names, the `METADATA` code will have to be changed.  https://github.com/aaronwmorris/indi-allsky/blob/main/indi_allsky/devices/sensors/mqttBrokerSensor.py
+A sensor value from an MQTT Broker may be queried. The Pin field is used for the topic subscription. Up to 10 topics may be subscribed to by providing a comma-separated list (e.g., topic1, base/topic2).
+
+The payload for the topics must be a value that can be converted to a float.
+
+By default, the labels for the charts and overlays (Topic 1, Topic 2, etc.) are statically defined within the sensor code. If you want to hardcode these names, the METADATA code will have to be changed ([mqttBrokerSensor.py](https://github.com/aaronwmorris/indi-allsky/blob/main/indi_allsky/devices/sensors/mqttBrokerSensor.py)).
+
+#### Dynamic Labels ####
+Alternatively, the sensor will now automatically attempt to derive human-readable labels directly from your configured topic names:
+
+Standard topics will extract the final element of the path (e.g., weather/roof/wind_speed automatically becomes Wind Speed).
+
+Convention paths like ESPHome or Home Assistant (ending in /state) will extract the preceding sensor name (e.g., esphome/sensor/outside_temp/state becomes Outside Temp).
+
+Unparseable topics or unfilled slots will gracefully fall back to the static Topic N format.
 
 Returns 10 float values
+
 
 ### DS18x20 Dallas Temperature Sensor
 This sensor is a 1-Wire interface type device.  On Raspberry Pi, the default 1-Wire pin is GPIO4 (pin 7).  The Pin in the indi-allsky config is not used.
