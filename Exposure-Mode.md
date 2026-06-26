@@ -1,9 +1,6 @@
 # Overview
 The Exposure Mode function allows you to customize the exposure behavior of your all sky system.  Image brightness can be controlled by adjusting the exposure or gain settings for the camera.
 
-## Camera Gain
-https://github.com/aaronwmorris/indi-allsky/wiki/Camera-Gain-Reference
-
 ## Basic
 Basic exposure mode utilizes a fixed gain at each Camera Mode of Day, Night, and Moon Mode.  In this mode, the camera is set to a fixed gain and only exposure is utilized to maintain the brightness of the scene.  The camera mode is determined by the angular altitude of the sun (day vs night) and the moon (night vs moon mode).
 
@@ -24,4 +21,7 @@ The Legacy Auto-Gain algorithm was developed as an initial attempt to implement 
 
 The legacy mode only worked as expected with cameras that express gain using dB natively.  Cameras that use ISO as a reference did not function well with this algorithm.
 
-When I initially developed this algorithm, I did not understand gain worked objectively and as a result, this algorithm was a poor feature.
+When I initially developed this algorithm, I did not understand how gain worked objectively and as a result, this algorithm was a poor implementation.  It is not recommended for use.
+
+## Camera Gain Reference
+https://github.com/aaronwmorris/indi-allsky/wiki/Camera-Gain-Reference
