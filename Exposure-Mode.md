@@ -5,8 +5,8 @@ The Exposure Mode function allows you to customize the exposure behavior of your
 Basic exposure mode utilizes a fixed gain at each Camera Mode of Day, Night, and Moon Mode.  In this mode, the camera is set to a fixed gain and only exposure is utilized to maintain the brightness of the scene.  The camera mode is determined by the angular altitude of the sun (day vs night) and the moon (night vs moon mode).
 
 The default settings are:
-* Day - Sun is more than -6.0 degrees below the horizon
-* Night - Sun is less than -6.0 degrees below the horizon
+* Day - Sun is greater than -6.0 degrees from the horizon
+* Night - Sun is less than -6.0 degrees from the horizon
   * Moon Mode - The camera has to be in night mode, and the moon is more than 33% illuminated and above 0 degrees of the horizon
 
 
