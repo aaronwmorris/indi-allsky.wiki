@@ -23,3 +23,25 @@
     "github_username"
   ],
 ```
+
+## Google
+```json
+  "LOCAL_AUTH_ENABLE" : true,
+  "OIDC_ENABLE" : true,
+  "OIDC_PROVIDER_NAME" : "Google",
+  "OIDC_CLIENT_ID" : "xxxxxxxxxxxx-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com",
+  "OIDC_CLIENT_SECRET" : "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+  "OIDC_DISCOVERY_ENDPOINT" : "https://accounts.google.com/.well-known/openid-configuration",
+  "OIDC_USERINFO_ENDPOINT" : "",
+  "OIDC_USERNAME_ATTRIBUTE" : "email",
+  "OIDC_SCOPES" : "openid email profile",
+  "OIDC_PKCE" : true,
+  "OIDC_GROUP_ADMIN" : "",
+  "OIDC_LOGO_URL" : "",
+  "OIDC_ADMIN_USERS" : [
+    "example@gmail.com"
+  ],
+  "OIDC_ALLOWED_USERS" : [
+    "example@gmail.com"
+  ],
+```
