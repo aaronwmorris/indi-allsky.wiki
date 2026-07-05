@@ -17,9 +17,9 @@
   "OIDC_GROUP_ADMIN" : "",
   "OIDC_LOGO_URL" : "",
   "OIDC_ADMIN_USERS" : [
-    "username"
+    "github_username"
   ],
   "OIDC_ALLOWED_USERS" : [
-    "username"
+    "github_username"
   ],
 ```
