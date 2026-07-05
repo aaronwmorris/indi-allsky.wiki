@@ -11,6 +11,7 @@
   "OIDC_CLIENT_SECRET" : "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
   "OIDC_DISCOVERY_ENDPOINT" : "https://github.com/login/oauth/.well-known/openid-configuration",
   "OIDC_USERINFO_ENDPOINT" : "https://api.github.com/user",
+  "OIDC_USERNAME_FIELD" : "login"
   "OIDC_SCOPES" : "openid email profile",
   "OIDC_PKCE" : true,
   "OIDC_GROUP_ADMIN" : "",
