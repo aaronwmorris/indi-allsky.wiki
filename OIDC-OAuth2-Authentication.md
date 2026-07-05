@@ -14,8 +14,8 @@
   "OIDC_USERNAME_ATTRIBUTE" : "login",
   "OIDC_SCOPES" : "openid email profile",
   "OIDC_PKCE" : true,
-  "OIDC_GROUP_ADMIN" : "",
   "OIDC_LOGO_URL" : "",
+  "OIDC_ADMIN_GROUPS" : [],
   "OIDC_ADMIN_USERS" : [
     "github_username"
   ],
@@ -36,8 +36,8 @@
   "OIDC_USERNAME_ATTRIBUTE" : "email",
   "OIDC_SCOPES" : "openid email profile",
   "OIDC_PKCE" : true,
-  "OIDC_GROUP_ADMIN" : "",
   "OIDC_LOGO_URL" : "",
+  "OIDC_ADMIN_GROUPS" : [],
   "OIDC_ADMIN_USERS" : [
     "example@gmail.com"
   ],
