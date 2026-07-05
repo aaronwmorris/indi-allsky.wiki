@@ -2,6 +2,7 @@
 * `https://example.org/indi-allsky/login/oidc/callback`
 
 ## GitHub
+GitHub requires a manual `userinfo` endpoint since it is not advertised in the discovery endpoint.  The username attribute can be either `login` or `email`
 
 ```json
   "LOCAL_AUTH_ENABLE" : true,
