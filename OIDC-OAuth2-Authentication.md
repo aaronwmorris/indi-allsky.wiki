@@ -1,0 +1,22 @@
+## GitHub
+
+```json
+  "LOCAL_AUTH_ENABLE" : true,
+  "OIDC_ENABLE" : true,
+  "OIDC_PROVIDER_NAME" : "GitHub",
+  "OIDC_CLIENT_ID" : "xxxxxxxxxxxxxxxxxxxx",
+  "OIDC_CLIENT_SECRET" : "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+  "OIDC_DISCOVERY_ENDPOINT" : "https://github.com/login/oauth/.well-known/openid-configuration",
+  "OIDC_USERINFO_ENDPOINT" : "https://api.github.com/user",
+  "OIDC_SCOPES_" : "",
+  "OIDC_SCOPES" : "",
+  "OIDC_PKCE" : true,
+  "OIDC_GROUP_ADMIN" : "",
+  "OIDC_LOGO_URL" : "",
+  "OIDC_ADMIN_USERS" : [
+    "username"
+  ],
+  "OIDC_ALLOWED_USERS" : [
+    "username"
+  ],
+```
