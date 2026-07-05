@@ -1,6 +1,22 @@
 ## Redirect URI
 * `https://example.org/indi-allsky/login/oidc/callback`
 
+## Config Variables
+
+
+* `OIDC_CLIENT_ID` - OIDC Client ID provided by IdP
+* `OIDC_CLIENT_SECRET` - OIDC Client Secret provided by IdP
+* `OIDC_DISCOVERY_ENDPOINT` - Discovery endpoint for IdP
+* `OIDC_USERINFO_ENDPOINT` - [Optional] User Info endpoint for IdP - This is only required for IdP that do not provide the endpoint in the discovery endpoint (eg GitHub)
+* `OIDC_USERNAME_ATTRIBUTE` - The attribute to be used to define the username in indi-allsky.  Common values are `email` or `login`
+* `OIDC_SCOPES` - Requested scopes for OIDC authentication
+* `OIDC_PKCE` - (Boolean) Enables Proof Key for Code Exchange
+* `OIDC_LOGO_URL` - URL for IdP logo
+* `OIDC_ADMIN_GROUPS` - List of OIDC managed groups to be assigned admin access in indi-allsky
+* `OIDC_ADMIN_USERS` - [Optional] List of users to be assigned admin access.  Can be used when the IdP does not provide group functions.
+* `OIDC_ALLOWED_USERS` - [Optional] List of users to allowed access.  Can be used when the IdP does not provide group functions.
+
+
 ## GitHub
 GitHub requires a manual `userinfo` endpoint since it is not advertised in the discovery endpoint.  The username attribute can be either `login` or `email`
 
