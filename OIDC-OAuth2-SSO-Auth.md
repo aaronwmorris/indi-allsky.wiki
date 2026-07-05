@@ -1,5 +1,5 @@
 ## Redirect URI
-* `https://example.org/indi-allsky/login/oidc/callback`
+* `https://example.org/indi-allsky/oidc/callback`
 
 ## Config Variables
 
