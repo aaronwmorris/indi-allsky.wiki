@@ -1,3 +1,6 @@
+## Redirect URI
+* https://example.org/indi-allsky/login/oidc/callback
+
 ## GitHub
 
 ```json
