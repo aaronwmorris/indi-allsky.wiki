@@ -53,7 +53,7 @@ GitHub requires a manual `userinfo` endpoint since it is not advertised in the d
   "OIDC_DISCOVERY_ENDPOINT" : "https://accounts.google.com/.well-known/openid-configuration",
   "OIDC_USERINFO_ENDPOINT" : "",
   "OIDC_USERNAME_ATTRIBUTE" : "email",
-  "OIDC_SCOPES" : "openid email profile offline_access",
+  "OIDC_SCOPES" : "openid email profile",
   "OIDC_PKCE" : true,
   "OIDC_LOGO_URL" : "",
   "OIDC_ADMIN_GROUPS" : [],
