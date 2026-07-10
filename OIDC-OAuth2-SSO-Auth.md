@@ -34,6 +34,7 @@ GitHub requires a manual `userinfo` endpoint since it is not advertised in the d
   "OIDC_SCOPES" : "openid email profile offline_access",
   "OIDC_PKCE" : true,
   "OIDC_LOGO_URL" : "",
+  "OIDC_ALLOWED_GROUPS" : [],
   "OIDC_ADMIN_GROUPS" : [],
   "OIDC_ADMIN_USERS" : [
     "github_username"
@@ -56,6 +57,7 @@ GitHub requires a manual `userinfo` endpoint since it is not advertised in the d
   "OIDC_SCOPES" : "openid email profile",
   "OIDC_PKCE" : true,
   "OIDC_LOGO_URL" : "",
+  "OIDC_ALLOWED_GROUPS" : [],
   "OIDC_ADMIN_GROUPS" : [],
   "OIDC_ADMIN_USERS" : [
     "example@gmail.com"
