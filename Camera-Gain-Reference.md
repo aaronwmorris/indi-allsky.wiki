@@ -95,21 +95,6 @@ $$
 Gain = 10^{\left(\frac{dB}{20}\right)}
 $$
 
-#### libcamera legacy
-There are old references to gain to ISO conversion, which I believe to no longer be the standard.
-
-```
-Algorithm: ISO = (AnalogGain * DigitalGain * 100) / ag_for_iso100
-
-The information I found is that the baseline ISO 100 is a special value ag_for_iso100 which is unique to each sensor model.
-
-ag_for_iso100 is
-
-    1.84 for v2 camera
-    2.317 for HQ camera
-
-Digital Gain is almost always 1.0, therefore gain 2.317 is ISO 100 for the HQ Camera.
-```
 
 ### ToupTek gain
 ToupTek expresses gain with a value of 100 to 10000 which is basically an ISO value.  Gain can be converted to dB using the following formula:
