@@ -34,7 +34,7 @@ To run an instance of indi-allsky, you need to perform the following actions:
 
 1. Install git
 
-
+       sudo apt-get update
        sudo apt-get install git
 
 1. Clone the indi-allsky git repository
