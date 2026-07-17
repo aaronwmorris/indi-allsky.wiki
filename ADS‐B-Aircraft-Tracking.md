@@ -11,9 +11,9 @@ Note:  The SDR does NOT need to run on the all sky camera device.  It can run on
 ### FlightAware/PiAware
 
 #### Debian 13 Trixie
-* Installation instructions: https://www.flightaware.com/adsb/piaware/install
+Installation instructions: https://www.flightaware.com/adsb/piaware/install
 
-      sudo apt-get install dump1090-fa
+    sudo apt-get install dump1090-fa rtl-sdr
 
 
 ### Device permissions
