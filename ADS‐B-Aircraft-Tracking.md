@@ -8,45 +8,13 @@ Note:  The SDR does NOT need to run on the all sky camera device.  It can run on
 
 ## Software
 
-### V4 RTL-SDR
-```
-sudo apt update
-sudo apt install libusb-1.0-0-dev git cmake build-essential pkg-config
-sudo apt install debhelper
+### FlightAware/PiAware
 
-git clone https://github.com/osmocom/rtl-sdr
-cd rtl-sdr-blog
-sudo dpkg-buildpackage -b --no-sign
-cd ..
+#### Debian 13 Trixie
+* Installation instructions: https://www.flightaware.com/adsb/piaware/install
 
-sudo dpkg -i librtlsdr0_.deb
-sudo dpkg -i librtlsdr-dev_.deb
-sudo dpkg -i rtl-sdr_*.deb
-```
+      sudo apt-get install dump1090-fa
 
-### Debian 12 and older
-`dump1090-mutability` is available in the Debian repositories, but `dump1090-fa` should function just as well.
-
-```
-sudo apt-get install dump1090-mutability rtl-sdr
-
-# Indicate dump1090 should be started automatically at boot
-```
-
-### Debian 13 Trixie
-:warning: dump1090-mutability has been removed from the Debian trixie repositories.  `dump1090-fa` will have to be used instead.
-
-* https://github.com/edgeofspace/dump1090-fa
-* https://github.com/abcd567a/piaware-ubuntu-debian-amd64 (alternative install method)
-
-Unfortunately, Debian 13 Trixie (or Debian 12) support has not been integrated yet.  It is possible to build against the `bullseye` target, but the Makefile has to be manually modified to remove the option that causes compile warnings to be treated as errors.
-
-```diff
-6c6
-< DUMP1090_CFLAGS := -std=c11 -fno-common -Wall -Wmissing-declarations -Werror -W
----
-> DUMP1090_CFLAGS := -std=c11 -fno-common -Wall -Wmissing-declarations -W
-```
 
 ### Device permissions
 ```
@@ -59,7 +27,7 @@ If you operate the SDR on the same system as your allsky camera, you will need t
 sudo systemctl disable lighttpd
 ```
 
-dump1090-mutability installs lighttpd for the web server component, but Apache is already use for indi-allsky.  The Apache config for indi-allsky has some commented configuration to enable serving the aircraft.json file.  `/etc/apache2/sites-enabled/indi-allsky.conf`
+dump1090-fa installs lighttpd for the web server component, but Apache is already use for indi-allsky.  The Apache config for indi-allsky has some commented configuration to enable serving the aircraft.json file.  `/etc/apache2/sites-enabled/indi-allsky.conf`
 
 ## Location Precision
 In order to accurately calculate the location of aircraft relative to your position, your latitude and longitude need to be defined with **at least 2 digits of precision**.  Three digits of precision is recommended.
@@ -67,17 +35,17 @@ In order to accurately calculate the location of aircraft relative to your posit
 ## Testing ADS-B
 Test your RTL-SDR receiver.
 ```
-sudo systemctl stop dump1090-mutability
+sudo systemctl stop dump1090-fa
 
 rtl_adsb
 
 # make sure to restart when finished testing
-sudo systemctl start dump1090-mutability
+sudo systemctl start dump1090-fa
 ```
 
 This will validate the dump1090 service is operating properly.
 ```
-view1090-mutability
+view1090-fa
 ```
 
 There is a test script will will execute the same code that indi-allsky utilizes so you do not have to start the program to validate the behavior.
@@ -89,8 +57,9 @@ source virtualenv/indi-allsky/bin/activate
 ```
 
 ## aircraft.json URL variations
-* http://hostname/dump1090/data/aircraft.json
 * http://hostname/skyaware/data/aircraft.json
+* http://hostname/dump1090/data/aircraft.json
+
 
 ## Label Variables
 | Name           | Type         | Add Date   | Info |
@@ -120,3 +89,62 @@ source virtualenv/indi-allsky/bin/activate
 | altitude_m     | float        | Nov 2025   | Alias of elevation_m |
 | altitude_ft    | float        | Nov 2025   | Alias of elevation_ft |
 | altitude_mi    | float        | Nov 2025   | Alias of elevation_mi |
+
+
+## Legacy
+### V4 RTL-SDR
+```
+sudo apt update
+sudo apt install libusb-1.0-0-dev git cmake build-essential pkg-config
+sudo apt install debhelper
+
+git clone https://github.com/osmocom/rtl-sdr
+cd rtl-sdr-blog
+sudo dpkg-buildpackage -b --no-sign
+cd ..
+
+sudo dpkg -i librtlsdr0_.deb
+sudo dpkg -i librtlsdr-dev_.deb
+sudo dpkg -i rtl-sdr_*.deb
+```
+
+### Debian 13 Trixie
+:warning: dump1090-mutability has been removed from the Debian trixie repositories.  `dump1090-fa` will have to be used instead.
+
+* https://github.com/edgeofspace/dump1090-fa
+* https://github.com/abcd567a/piaware-ubuntu-debian-amd64 (alternative install method)
+
+Unfortunately, Debian 13 Trixie (or Debian 12) support has not been integrated yet.  It is possible to build against the `bullseye` target, but the Makefile has to be manually modified to remove the option that causes compile warnings to be treated as errors.
+
+```diff
+6c6
+< DUMP1090_CFLAGS := -std=c11 -fno-common -Wall -Wmissing-declarations -Werror -W
+---
+> DUMP1090_CFLAGS := -std=c11 -fno-common -Wall -Wmissing-declarations -W
+```
+
+
+### Debian 12 and older
+`dump1090-mutability` is available in the Debian repositories, but `dump1090-fa` should function just as well.
+
+```
+sudo apt-get install dump1090-mutability rtl-sdr
+
+# Indicate dump1090 should be started automatically at boot
+```
+
+### Testing ADS-B
+Test your RTL-SDR receiver.
+```
+sudo systemctl stop dump1090-mutability
+
+rtl_adsb
+
+# make sure to restart when finished testing
+sudo systemctl start dump1090-mutability
+```
+
+This will validate the dump1090 service is operating properly.
+```
+view1090-mutability
+```
