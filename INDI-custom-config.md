@@ -213,6 +213,33 @@ The configuration format is JSON data.  The final item in any array or dictionar
     }
 }
 ```
+### Touptek AE676c
+```json
+{
+    "PROPERTIES": {},
+    "SWITCHES": {
+        "CCD_RESOLUTION": {
+            "on": [
+                "3536 x 3536"
+            ]
+        },
+        "TC_CONVERSION_GAIN": {
+            "on": [
+                "GAIN_HIGH"
+            ],
+            "off": [
+                "GAIN_LOW"
+            ]
+        },
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "INDI_RAW"
+            ]
+        }
+    }
+}
+```
+
 
 ### IUC26000KPA
 
