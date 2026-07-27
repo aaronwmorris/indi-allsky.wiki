@@ -22,7 +22,34 @@ Setting the to RAW mode will correct this issue.
 ```
 
 ## Default resolution
-Altair cameras usually start in a low resolution mode.  Additional config parameters are needed for higher resolutions.
+Touptek/Altair cameras usually start in a low resolution mode.  Additional config parameters are needed for higher resolutions.
+
+### Touptek AE676c
+```json
+{
+    "PROPERTIES": {},
+    "SWITCHES": {
+        "CCD_RESOLUTION": {
+            "on": [
+                "3536 x 3536"
+            ]
+        },
+        "TC_CONVERSION_GAIN": {
+            "on": [
+                "GAIN_HIGH"
+            ],
+            "off": [
+                "GAIN_LOW"
+            ]
+        },
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "INDI_RAW"
+            ]
+        }
+    }
+}
+```
 
 ### Altair GPCAM3 678
 ```json
