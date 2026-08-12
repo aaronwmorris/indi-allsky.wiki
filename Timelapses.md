@@ -100,7 +100,7 @@ If the processor expands the size of the image, it will require more memory.  Re
 ## Debugging
 ffmpeg provides very little feedback if there is a problem generating a timelapse.  Problems can range from a bad command line option, running out of space or memory, or bad image files.
 
-If you have trouble with generating the timelapse with ffmpeg, indi-allsky includes an option in the configuration to generate a debug report from ffmpeg.
+If you have trouble with generating the timelapse with ffmpeg, indi-allsky includes an option in the configuration to generate a debug report from ffmpeg on the `Timelapse` tab.
 
 When the debug report is enabled, a file is generated in allsky user's home directory that includes detailed debugging information about the command execution.
 
