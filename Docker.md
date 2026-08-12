@@ -69,6 +69,8 @@ INDIALLSKY_INDI_CCD_DRIVER=indi_asi_ccd
 #### QHY
 QHY cameras will not work inside docker due to the way the camera is initialized.  QHY cameras are initially presented as a USB `Cypress WestBridge` device--this is the firmware loader device.  When the firmware is loaded, the Cypress WestBridge device disappears and a new USB camera device becomes available.  Docker privileged containers only pass-through devices that exist _at the time the container is started_.
 
+Starting the `indiserver` container twice may allow QHY to function in a containerized environment.  Once to load the firmware, a second time to map the new device to the indiserver container.
+
 
 ### (Optional) libcamera docker setup
 * The CSI/MIPI camera must be setup and available in the docker host before starting the containers
