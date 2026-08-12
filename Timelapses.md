@@ -105,6 +105,6 @@ If you have trouble with generating the timelapse with ffmpeg, indi-allsky inclu
 When the debug report is enabled, a file is generated in allsky user's home directory that includes detailed debugging information about the command execution.
 
 ```
-$ ls -l /home/allsky/ffmpeg-report*
--rw-rw-r-- 1 allsky allsky 508220 Aug 12 13:53 ffmpeg-report-20260812-135203.log
+$ ls /home/allsky/ffmpeg-report*
+ffmpeg-report-20260812-135203.log
 ```
