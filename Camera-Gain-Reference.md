@@ -18,7 +18,7 @@ Gain on a camera is defined as the pre-amplification of the light signal/photons
   * ISO 400 -> ISO 800
   * etc
 
-* decibels are a logarithmic expression of sensitivity to light.  Doubling the brightness of a scene can be achieved by doubling the exposure or `increasing the dB by 6.02`.  Halving the brightness can be achieved by reducing the dB by 6.02.  The following dB changes will result in a doubling of brightness:
+* decibels are a logarithmic expression of sensitivity to light.  Doubling the brightness of a scene can be achieved by `doubling the exposure` or `increasing the dB by 6.02`.  Halving the brightness can be achieved by reducing the dB by 6.02.  The following dB changes will result in a doubling of brightness:
   * 0 db -> 6.02 dB
   * 5 db -> 11.02 dB
   * 14.5 dB -> 20.52 dB
