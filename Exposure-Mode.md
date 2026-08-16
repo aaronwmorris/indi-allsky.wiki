@@ -16,7 +16,7 @@ Auto-Gain with Exposure Priority uses both gain and exposure to maintain the bri
 This algorithm natively manages the camera's gain based on how the gain setting relates to gain in decibels [dB].  For this reason, it is necessary to select the proper sub-mode for the algorithm.
 
 There are 4 sub-modes for Exposure Priority Auto-Gain:
-* `1/10 dB` - This is for cameras that express gain via 0.1 dB increments.  Specifically ZWO ASI cameras.
+* `1/10 dB` - This is for cameras that express gain via 0.1 dB increments.  Specifically ZWO ASI and PlayerOne Astronomy cameras.
 * `1/100 ISO` - libcamera configures gain in increments of 1/100 of ISO.  Nominal gains are 1 to 16 or 22.26.
 * `Native ISO` - This mode is for cameras that express gain directly in ISO like ToupTek, Altair, Omegon, OGMA, RisingCam, etc.
 * `Native dB` - Some QHY models configure gain directly in dB units.
