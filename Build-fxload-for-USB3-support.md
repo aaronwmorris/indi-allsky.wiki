@@ -1,5 +1,5 @@
 # General
-fxload under Debian 10 and 11 does not support USB3 (fx3) targets.  A newer version of fxload needs to be compiled from source.
+fxload under Debian does not support USB3 (fx3) targets.  A newer version of fxload needs to be compiled from source.
 
 This primarily affects QHY USB3 cameras.
 
