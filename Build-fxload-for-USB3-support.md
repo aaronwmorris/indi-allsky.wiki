@@ -36,7 +36,7 @@ This primarily affects QHY USB3 cameras.
 ## Find the QHY firmware loader device
 The device is normally a `Cypress WestBridge` device
 
-   $ lsusb
+    $ lsusb
     Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
     Bus 001 Device 003: ID 1618:0485 Cypress WestBridge    <---- THIS IS THE FIRMWARE LOADER
     Bus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub
