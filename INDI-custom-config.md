@@ -462,6 +462,32 @@ For example:
 }
 ```
 
+
+# Alpaca
+```json
+{
+    "SWITCHES": {
+        "CCD_CAPTURE_FORMAT": {
+            "on": [
+                "RAW_16"
+            ]
+        }
+    },
+    "PROPERTIES": {
+        "DEVICE_NUMBER": {
+            "DEVICE_NUMBER": 0
+        }
+    },
+    "TEXT": {
+        "SERVER_ADDRESS": {
+            "HOST": "192.168.1.60",
+            "PORT": "11111"
+        }
+    }
+}
+```
+
+
 # DSLR
 ## Canon resolution and RAW mode
 
