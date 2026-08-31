@@ -1,48 +1,53 @@
 # General
+
 Start a sqlite session with the following command
+
 ```bash
 sqlite3 -table -header /var/lib/indi-allsky/indi-allsky.sqlite
 ```
 
 ## Hide cameras
-Use this to hide cameras from web interface.
-```
-sqlite> SELECT id, name, friendlyName, hidden FROM camera;
-+----+------------------+--------------+--------+
-| id |       name       | friendlyName | hidden |
-+----+------------------+--------------+--------+
-| 1  | CCD Simulator    |              | 0      |
-| 2  | ZWO CCD ASI290MM |              | 0      |
-+----+------------------+--------------+--------+
 
-sqlite> UPDATE camera SET hidden=1 WHERE id=1;
-```
+Use this to hide cameras from web interface.
+
+    sqlite> SELECT id, name, friendlyName, hidden FROM camera;
+    +----+------------------+--------------+--------+
+    | id |       name       | friendlyName | hidden |
+    +----+------------------+--------------+--------+
+    | 1  | CCD Simulator    |              | 0      |
+    | 2  | ZWO CCD ASI290MM |              | 0      |
+    +----+------------------+--------------+--------+
+
+    sqlite> UPDATE camera SET hidden=1 WHERE id=1;
 
 ## Use Non-Local Images S3 with SyncAPI
-If you are uploading images to S3, you can configure the web interface to serve images from S3 on the **REMOTE** SyncAPI server.  (This is not necessary on the local server)
-```
-sqlite> SELECT id, name, friendlyName, web_nonlocal_images, web_local_images_admin FROM camera;
-+----+------------------+--------------+---------------------+------------------------+
-| id |       name       | friendlyName | web_nonlocal_images | web_local_images_admin |
-+----+------------------+--------------+---------------------+------------------------+
-| 1  | CCD Simulator    |              | 0                   | 0                      |
-| 2  | ZWO CCD ASI290MM |              | 0                   | 0                      |
-+----+------------------+--------------+---------------------+------------------------+
 
-sqlite> UPDATE camera SET web_nonlocal_images=1 WHERE id=1;
-```
+If you are uploading images to S3, you can configure the web interface to serve images from S3 on the **REMOTE** SyncAPI server.  (This is not necessary on the local server)
+
+    sqlite> SELECT id, name, friendlyName, web_nonlocal_images, web_local_images_admin FROM camera;
+    +----+------------------+--------------+---------------------+------------------------+
+    | id |       name       | friendlyName | web_nonlocal_images | web_local_images_admin |
+    +----+------------------+--------------+---------------------+------------------------+
+    | 1  | CCD Simulator    |              | 0                   | 0                      |
+    | 2  | ZWO CCD ASI290MM |              | 0                   | 0                      |
+    +----+------------------+--------------+---------------------+------------------------+
+
+    sqlite> UPDATE camera SET web_nonlocal_images=1 WHERE id=1;
 
 ### (Optional) Admin local images
+
 If you want to serve local images on admin networks (but serve S3 from non-admin networks) when uploading to S3
-```
-sqlite> UPDATE camera SET web_nonlocal_images=1 WHERE id=1;
-sqlite> UPDATE camera SET web_local_images_admin=1 WHERE id=1;
-```
+
+    sqlite> UPDATE camera SET web_nonlocal_images=1 WHERE id=1;
+    sqlite> UPDATE camera SET web_local_images_admin=1 WHERE id=1;
 
 ## Queries
+
 ### Example of chart data
-   * Averaging stars by 5 entries
-   * Showing SQM deltas from previous entry
+
+*   Averaging stars by 5 entries
+*   Showing SQM deltas from previous entry
+
 ```sql
 SELECT
     i.exposure,

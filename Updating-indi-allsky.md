@@ -1,108 +1,111 @@
 # General
+
 indi-allsky upgrades are rolling releases.  You should be able to upgrade to the latest release of indi-allsky from any previous release.
 
 *Note: Upgrading INDI is not necessary (and not recommended) when upgrading indi-allsky*
 
 ## Unattended Upgrade
+
 indi-allsky now has an unattended upgrade option that can perform a code upgrade with no interaction from the user.
 
-Navigate to `System` -> `Utilities` [tab] and select `Upgrade indi-allsky`.  The upgrade may require up to 5 minutes to complete.  During the upgrade, the indi-allsky capture process will be shutdown and restarted (if it was running) once the upgrade is complete.  A notification will be shown in the web interface once the upgrade has completed.
+Navigate to `System` -> `Utilities` \[tab] and select `Upgrade indi-allsky`.  The upgrade may require up to 5 minutes to complete.  During the upgrade, the indi-allsky capture process will be shutdown and restarted (if it was running) once the upgrade is complete.  A notification will be shown in the web interface once the upgrade has completed.
 
 The unattended upgrade runs as an out-of-band systemd service unit which allows it to function outside the indi-allsky system processes.
 
-* Notes
-    * The unattended upgrade will only function when a non-authenticated GitHub checkout has been used (`https://`).
-    * The upgrade will only proceed if you are on the `main` branch.
-    * Any code modifications prevent the unattended upgrade from running.
+*   Notes
+    *   The unattended upgrade will only function when a non-authenticated GitHub checkout has been used (`https://`).
+    *   The upgrade will only proceed if you are on the `main` branch.
+    *   Any code modifications prevent the unattended upgrade from running.
 
 ### Debugging unattended upgrades
+
 Use the following command to show messages related to the upgrade process
 
-```
-journalctl --user-unit=upgrade-indi-allsky
-```
+    journalctl --user-unit=upgrade-indi-allsky
 
 ### Manual Unattended Upgrade
+
 You may run the unattended upgrade manually if the GitHub checkout requires an SSH key for authentication or you just want to monitor the process.
 
-```
-./misc/unattended_upgrade.sh
-```
+    ./misc/unattended_upgrade.sh
 
 ## Normal upgrade
-1. Navigate to the current git clone
 
-        cd indi-allsky
+1.  Navigate to the current git clone
 
-1. Stop indi-allsky & gunicorn
+         cd indi-allsky
 
-        systemctl --user stop indi-allsky
+2.  Stop indi-allsky & gunicorn
 
-1. Pull the latest changes via git
+         systemctl --user stop indi-allsky
 
-        git pull origin main
+3.  Pull the latest changes via git
 
-1. Re-run setup.sh to configure system.  _This step is not always required, the indi-allsky service will usually indicate when it is necessary._
+         git pull origin main
 
-        ./setup.sh
+4.  Re-run setup.sh to configure system.  *This step is not always required, the indi-allsky service will usually indicate when it is necessary.*
 
-     * If you get a message about repositories not being valid, you may have to re-enable NTP time sync
+         ./setup.sh
 
-             sudo timedatectl set-ntp true
+    *   If you get a message about repositories not being valid, you may have to re-enable NTP time sync
 
-1. Restart indi-allsky
+              sudo timedatectl set-ntp true
 
-        systemctl --user start indi-allsky
+5.  Restart indi-allsky
 
+         systemctl --user start indi-allsky
 
 ## Manual upgrade
+
 Note:  This does not upgrade Python modules.  If you have problems with modules, recommend using the setup.sh script.
 
-1. Navigate to the current git clone
+1.  Navigate to the current git clone
 
-        cd indi-allsky
+         cd indi-allsky
 
-1. Stop indi-allsky & gunicorn
+2.  Stop indi-allsky & gunicorn
 
-        systemctl --user stop indi-allsky
-        systemctl --user stop gunicorn-indi-allsky
+         systemctl --user stop indi-allsky
+         systemctl --user stop gunicorn-indi-allsky
 
-1. Pull the latest changes via git
+3.  Pull the latest changes via git
 
-        git pull origin main
+         git pull origin main
 
-1. Upgrade the database schema
+4.  Upgrade the database schema
 
-        flask db revision --autogenerate
-        flask db upgrade head
+         flask db revision --autogenerate
+         flask db upgrade head
 
-1. Increment the config version level
+5.  Increment the config version level
 
-        ./config.py edit
-        (save the config with no changes)
+         ./config.py edit
+         (save the config with no changes)
 
-1. Restart indi-allsky
+6.  Restart indi-allsky
 
-        systemctl --user start indi-allsky
+         systemctl --user start indi-allsky
 
 ## Web-only upgrade
-1. Navigate to the current git clone
 
-        cd indi-allsky
+1.  Navigate to the current git clone
 
-1. Pull the latest changes via git
+         cd indi-allsky
 
-        git pull origin main
+2.  Pull the latest changes via git
 
-1. Re-run web_only_setup.sh to configure system
+         git pull origin main
 
-        ./misc/web_only_setup.sh
+3.  Re-run web\_only\_setup.sh to configure system
+
+         ./misc/web_only_setup.sh
 
 ## Docker upgrade path
 
 https://github.com/aaronwmorris/indi-allsky/wiki/Docker#updating-indi-allsky
 
 # Rename master branch to main
+
 The master branch was renamed to `main` on Feb 17, 2023.  The following commands may be used to rename the branch on your local clone.
 
     git branch -m master main

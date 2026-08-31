@@ -1,10 +1,13 @@
 # Overview
+
 Each indi-3rdpary release may contain new camera drivers/firmwares which can enhance (or break) functionality
 
 ## Repository
+
 https://github.com/indilib/indi-3rdparty
 
 ## Releases
+
 | INDI Release | Date         | ZWO ASI | ToupTek            | SvBony | PlayerOne | QHY         |
 | ------------ | ------------ | ------- | ------------------ | ------ | --------- | ----------- |
 | v2.2.4       | Aug 1, 2026  |         |                    |        |           | v26.7.21    |
@@ -17,7 +20,7 @@ https://github.com/indilib/indi-3rdparty
 | v2.2.0       | Apr 1, 2026  |         | 59.31026.20260322  |        |           |             |
 | v2.1.9.1     | Feb 22, 2026 |         |                    |        |           |             |
 | v2.1.9       | Feb 13, 2026 |         |                    |        |           |             |
-| v2.1.8.2     | Feb 8, 2026  |         |                    |        |           |             | 
+| v2.1.8.2     | Feb 8, 2026  |         |                    |        |           |             |
 | v2.1.8.1     | Feb 4, 2026  |         |                    |        |           | v26.2.1     |
 | v2.1.8       | Jan 31, 2026 | v1.4.1  | 59.30594.20260120  |        | v3.10.0   |             |
 | v2.1.7.1     | Dec 2, 2025  | update mentioned |           |        |           |             |
@@ -38,5 +41,6 @@ https://github.com/indilib/indi-3rdparty
 | v2.0.7       | Apr 1, 2024  | v1.3.4  | 55.24621.20240204  |        |           | v24.4.1     |
 
 ### Notes
-* ToupTek encompasses ToupTek, Altair, Omegon Pro, OGMA, some Svbony cameras, and some Meade cameras
-* It is possible to compile different versions of the base indilib library and 3rdparty drivers.  This allows flexibility to only recompile the 3rdparty driver to change SDK/firmwares.
+
+*   ToupTek encompasses ToupTek, Altair, Omegon Pro, OGMA, some Svbony cameras, and some Meade cameras
+*   It is possible to compile different versions of the base indilib library and 3rdparty drivers.  This allows flexibility to only recompile the 3rdparty driver to change SDK/firmwares.

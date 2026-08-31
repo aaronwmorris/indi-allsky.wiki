@@ -1,27 +1,28 @@
 # General
+
 indi-allsky has the built-in capability to publish data from your all sky camera to an MQTT broker service.
 
 You can find the settings related to the MQTT service in the configuration form.
 
 ## Home Assistant Auto-Discovery
+
 Included is a script to publish the auto-discovery topics for Home Assistant.  The script only requires a few seconds to run and only needs to be run once.  Images and other sensors related to your allsky camera will automatically populate on your dashboard.
 
 First, setup the MQTT integration in Home Assistant.  After the integration is enabled, run the script below.  **If you run the script before the integration is setup, no entities will be displayed.** Just re-run the script again.
 
-```
-source virtualenv/indi-allsky/bin/activate
+    source virtualenv/indi-allsky/bin/activate
 
-./misc/home_assistant_auto_discovery.py
-```
+    ./misc/home_assistant_auto_discovery.py
 
 ## Topics
+
 The default base topic is `indi-allsky/`.  This can be overridden in the config section.
 | Topic                  | Type      | Data |
 | ---------------------- | --------- | ---- |
 | indi-allsky/latest     | bytearray | Latest binary image |
 | indi-allsky/sqm        | float     | SQM value |
 | indi-allsky/stars      | int       | Number of stars detected |
-| indi-allsky/exp_date   | str       | Exposure date and time |
+| indi-allsky/exp\_date   | str       | Exposure date and time |
 | indi-allsky/exposure   | float     | Last camera exposure |
 | indi-allsky/bin        | int       | Camera bin value |
 | indi-allsky/temp       | float     | Last camera temperature reading |
@@ -33,10 +34,10 @@ The default base topic is `indi-allsky/`.  This can be overridden in the config 
 | indi-allsky/night      | bool      | True if indi-allsky is in night mode |
 | indi-allsky/latitude   | float     | Latitude |
 | indi-allsky/longitude  | float     | Longitude |
-| indi-allsky/sidereal_time | str    | Sidereal time |
+| indi-allsky/sidereal\_time | str    | Sidereal time |
 | indi-allsky/kpindex       | float  | Global Kp-index |
-| indi-allsky/ovation_max   | int    | Max Aurora Ovation score for location |
-| indi-allsky/smoke_rating  | str    | Smoke Rating |
+| indi-allsky/ovation\_max   | int    | Max Aurora Ovation score for location |
+| indi-allsky/smoke\_rating  | str    | Smoke Rating |
 | indi-allsky/aircraft      | int    | Count of visible Aircraft (ADS-B) |
 | indi-allsky/cpu/user      | float  | User CPU Usage (percent) |
 | indi-allsky/cpu/system    | float  | System CPU Usage |
@@ -52,24 +53,25 @@ The default base topic is `indi-allsky/`.  This can be overridden in the config 
 
 | Topic                  | Type      | Data |
 | ---------------------- | --------- | ---- |
-| indi-allsky/sensor_temp_0 | float  | Camera temperature |
-| indi-allsky/sensor_temp_1<br>indi-allsky/sensor_temp_2<br>...<br>indi-allsky/sensor_temp_9 | float  | Reserved |
-| indi-allsky/sensor_temp_10<br>indi-allsky/sensor_temp_11<br>...<br>indi-allsky/sensor_temp_29 | float  | System Temperature Data |
+| indi-allsky/sensor\_temp\_0 | float  | Camera temperature |
+| indi-allsky/sensor\_temp\_1<br>indi-allsky/sensor\_temp\_2<br>...<br>indi-allsky/sensor\_temp\_9 | float  | Reserved |
+| indi-allsky/sensor\_temp\_10<br>indi-allsky/sensor\_temp\_11<br>...<br>indi-allsky/sensor\_temp\_29 | float  | System Temperature Data |
 
 | Topic                  | Type      | Data |
 | ---------------------- | --------- | ---- |
-| indi-allsky/sensor_user_0 | float  | Camera temperature |
-| indi-allsky/sensor_user_1 | float  | Dew Heater Duty Cycle |
-| indi-allsky/sensor_user_2 | float  | Dew Point |
-| indi-allsky/sensor_user_3 | float  | Frost Point |
-| indi-allsky/sensor_user_4 | float  | Fan Duty Cycle |
-| indi-allsky/sensor_user_5 | float  | Heat Index |
-| indi-allsky/sensor_user_6 | float  | Wind direction (degrees) |
-| indi-allsky/sensor_user_7 | float  | SQM Magnitude |
-| indi-allsky/sensor_user_8<br>indi-allsky/sensor_user_9<br> | float  | Reserved |
-| indi-allsky/sensor_user_10<br>indi-allsky/sensor_user_11<br>...<br>indi-allsky/sensor_user_29 | float  | User sensor data |
+| indi-allsky/sensor\_user\_0 | float  | Camera temperature |
+| indi-allsky/sensor\_user\_1 | float  | Dew Heater Duty Cycle |
+| indi-allsky/sensor\_user\_2 | float  | Dew Point |
+| indi-allsky/sensor\_user\_3 | float  | Frost Point |
+| indi-allsky/sensor\_user\_4 | float  | Fan Duty Cycle |
+| indi-allsky/sensor\_user\_5 | float  | Heat Index |
+| indi-allsky/sensor\_user\_6 | float  | Wind direction (degrees) |
+| indi-allsky/sensor\_user\_7 | float  | SQM Magnitude |
+| indi-allsky/sensor\_user\_8<br>indi-allsky/sensor\_user\_9<br> | float  | Reserved |
+| indi-allsky/sensor\_user\_10<br>indi-allsky/sensor\_user\_11<br>...<br>indi-allsky/sensor\_user\_29 | float  | User sensor data |
 
 ## Local broker
+
 Included in the repository is a script that an quickly deploy a Mosquitto MQTT broker to your system.
 
 The script is at `./misc/setup_mosquitto.sh`.  The script will ask for a password for the `indi-allsky` mqtt user.
@@ -83,16 +85,16 @@ Mosquitto will be setup with the following ports:
 | 8081 | websockets with encryption |
 
 ## MQTT clients
+
 You can use a mqtt client such as `MQTT Dash` on Android to subscribe to a local mosquitto server and view the data published in real-time.
 https://play.google.com/store/apps/details?id=net.routix.mqttdash
 
-[[https://github.com/aaronwmorris/indi-allsky/blob/master/content/screenshot_mqtt_dash.jpg | width=300px]]
+\[\[https://github.com/aaronwmorris/indi-allsky/blob/master/content/screenshot\_mqtt\_dash.jpg | width=300px]]
 
 ### CLI
+
 You may subscribe to topics from the CLI to debug the information being passed.
 
-```
-mosquitto_sub -d -V mqttv5 -h localhost -p 1883 -u mqtt_username -P password123 -t 'indi-allsky/exposure'
-```
+    mosquitto_sub -d -V mqttv5 -h localhost -p 1883 -u mqtt_username -P password123 -t 'indi-allsky/exposure'
 
 Certificate validation will likely fail for `mosquitto_sub`, therefore it is easier to subscribe to the non-TLS port.

@@ -1,10 +1,13 @@
 # Overview
+
 INDI provides a common interface for configuring astronomy equipment, but each device and vendor has custom options that can be configured via the custom INDI options.
 
 ## Format
+
 The configuration format is JSON data.  The final item in any array or dictionary should **NOT** have a trailing comma.
 
 ## INDI Debugging
+
 ```json
 {
     "PROPERTIES" : {},
@@ -28,8 +31,11 @@ The configuration format is JSON data.  The final item in any array or dictionar
     }
 }
 ```
+
 # ZWO
+
 ## ZWO 16-bit mode
+
 ```json
 {
     "PROPERTIES" : {},
@@ -41,7 +47,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
     }
 }
 ```
+
 ## ZWO Offset
+
 ```json
 {
     "PROPERTIES" : {
@@ -54,6 +62,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## ZWO USB Bandwidth
+
 ```json
 {
     "PROPERTIES" : {
@@ -64,8 +73,10 @@ The configuration format is JSON data.  The final item in any array or dictionar
     "SWITCHES" : {}
 }
 ```
+
 ## Fix ASI120 black bands
-* https://bbs.zwoastro.com/d/11923-firmware-bug-asi120mm-mini
+
+*   https://bbs.zwoastro.com/d/11923-firmware-bug-asi120mm-mini
 
 ```json
 {
@@ -88,7 +99,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 # Svbony
+
 ## Svbony sv305 16-bit mode (INDI 2.0.4)
+
 ```json
 {
     "PROPERTIES" : {},
@@ -102,6 +115,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Svbony sv305 16-bit mode (INDI 2.0.3)
+
 ```json
 {
     "PROPERTIES" : {},
@@ -115,6 +129,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Svbony sv305 16-bit mode (old)
+
 ```json
 {
     "PROPERTIES" : {},
@@ -128,7 +143,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 # PlayerOne Astronomy
+
 ## PlayerOne 16-bit mode
+
 ```json
 {
     "PROPERTIES" : {},
@@ -140,7 +157,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
     }
 }
 ```
+
 ## PlayerOne Offset
+
 ```json
 {
     "PROPERTIES" : {
@@ -151,7 +170,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
     "SWITCHES" : {}
 }
 ```
+
 ## PlayerOne USB Bandwidth
+
 ```json
 {
     "PROPERTIES" : {
@@ -166,6 +187,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 # Touptek
 
 ## Touptek High Conversion Gain mode (new)
+
 ```json
 {
     "PROPERTIES" : {},
@@ -183,6 +205,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Touptek High Conversion Gain mode (old)
+
 ```json
 {
     "PROPERTIES" : {
@@ -201,6 +224,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Touptek & Altair raw mode
+
 ```json
 {
     "PROPERTIES": {},
@@ -213,7 +237,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
     }
 }
 ```
+
 ### Touptek AE676c
+
 ```json
 {
     "PROPERTIES": {},
@@ -240,10 +266,10 @@ The configuration format is JSON data.  The final item in any array or dictionar
 }
 ```
 
-
 ### IUC26000KPA
 
 #### Night (HCG)
+
 ```json
 {
     "PROPERTIES": {
@@ -272,6 +298,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 #### Day (LCG)
+
 ```json
 {
     "PROPERTIES": {
@@ -300,6 +327,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ### Altair GPCAM3 678
+
 ```json
 {
     "PROPERTIES": {},
@@ -327,6 +355,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Altair Hypercam 178C
+
 ```json
 {
     "PROPERTIES": {
@@ -348,7 +377,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
     }
 }
 ```
+
 ## Altair 290C resolution
+
 ```json
 {
     "PROPERTIES": {},
@@ -368,6 +399,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Altair 224C resolution
+
 ```json
 {
     "PROPERTIES": {},
@@ -385,7 +417,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
     }
 }
 ```
+
 ## Altair Offset
+
 ```json
 {
     "PROPERTIES" : {
@@ -398,7 +432,9 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 # QHY
+
 ## QHY Offset
+
 ```json
 {
     "PROPERTIES" : {
@@ -410,8 +446,10 @@ The configuration format is JSON data.  The final item in any array or dictionar
 }
 ```
 
-# indi_libcamera_ccd
+# indi\_libcamera\_ccd
+
 ## Disable AWB
+
 ```json
 {
     "PROPERTIES" : {
@@ -425,6 +463,7 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Enable JPEG mode
+
 ```json
 {
     "SWITCHES": {
@@ -439,14 +478,18 @@ The configuration format is JSON data.  The final item in any array or dictionar
 ```
 
 ## Multiple cameras
+
 If you have multiple MIPI CSI connected cameras, each will be presented as different cameras in the indi connection.  You will need to manually specify the camera name in the `CAMERA_NAME` field if you want a specific camera.  Otherwise, indi-allsky just picks the first camera it detects (which might be random).
 
 For example:
-* `LibCamera imx477-0`
-* `LibCamera imx708-1`
 
-# indi_pylibcamera
+*   `LibCamera imx477-0`
+*   `LibCamera imx708-1`
+
+# indi\_pylibcamera
+
 ## Enable AWB
+
 ```json
 {
     "SWITCHES": {
@@ -462,8 +505,8 @@ For example:
 }
 ```
 
-
 # Alpaca
+
 ```json
 {
     "SWITCHES": {
@@ -487,8 +530,8 @@ For example:
 }
 ```
 
-
 # DSLR
+
 ## Canon resolution and RAW mode
 
 **Please ensure your camera is set to Manual/Bulb mode**
@@ -519,19 +562,22 @@ For example:
     }
 }
 ```
+
 The capture format should set the camera to RAW mode.  See `./misc/camera_properties.py` to determine the correct FORMAT for your model.
-* Canon 1300D: `FORMAT_9`
-* Canon 450D: `FORMAT_7`
-* Canon 5D: `FORMAT_7`
-* Canon 600D: `FORMAT_9`
-* Canon 60D: `FORMAT_8`
-* Canon 6D: `FORMAT_8`
+
+*   Canon 1300D: `FORMAT_9`
+*   Canon 450D: `FORMAT_7`
+*   Canon 5D: `FORMAT_7`
+*   Canon 600D: `FORMAT_9`
+*   Canon 60D: `FORMAT_8`
+*   Canon 6D: `FORMAT_8`
 
 The aperture settings specific to your lens are discoverable via the `./misc/camera_properties.py` script.  The f-stop will likely need to be reduced for daytime operation.  `aperture0` should be wide open.
 
-
 ## CCD cooling
+
 indi-allsky has native support for controlling temperature, however, you can still control the rate of temperature change
+
 ```json
 {
     "PROPERTIES" : {
@@ -545,7 +591,9 @@ indi-allsky has native support for controlling temperature, however, you can sti
 ```
 
 # Webcam
-## indi_webcam_ccd resolution
+
+## indi\_webcam\_ccd resolution
+
 ```json
 {
     "PROPERTIES" : {},
@@ -557,7 +605,8 @@ indi-allsky has native support for controlling temperature, however, you can sti
 }
 ```
 
-## indi_v4l2_ccd resolution
+## indi\_v4l2\_ccd resolution
+
 ```json
 {
     "PROPERTIES": {},
@@ -570,7 +619,8 @@ indi-allsky has native support for controlling temperature, however, you can sti
 ```
 
 ## Webcam - IP Camera - Reolink
-_Note: It is not recommended to use indi_webcam_ccd to download images from an IP Webcam.  Please use the pyCurl Camera instead._
+
+*Note: It is not recommended to use indi\_webcam\_ccd to download images from an IP Webcam.  Please use the pyCurl Camera instead.*
 
 ```json
 {
@@ -593,7 +643,9 @@ _Note: It is not recommended to use indi_webcam_ccd to download images from an I
 ```
 
 # Simulator
+
 ## CCD Simulator - color, custom config
+
 ```json
 {
     "PROPERTIES": {

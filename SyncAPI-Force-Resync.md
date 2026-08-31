@@ -1,26 +1,28 @@
 # Overview
+
 indi-allsky tracks the sync status of images and videos by a flag in the database.  It is possible to reset this flag to indicate no files are synced and then re-sync all of your timelapses.
 
 ## Reset sync status
-* Start SQLite session
 
-        sqlite3 -table -header /var/lib/indi-allsky/indi-allsky.sqlite
+*   Start SQLite session
 
-* Remove the sync status of timelapses, keograms, and star trails.
+          sqlite3 -table -header /var/lib/indi-allsky/indi-allsky.sqlite
 
-        UPDATE video SET sync_id = NULL;
-        UPDATE minivideo SET sync_id = NULL;
-        UPDATE keogram SET sync_id = NULL;
-        UPDATE startrail SET sync_id = NULL;
-        UPDATE startrailvideo SET sync_id = NULL;
-        UPDATE panoramavideo SET sync_id = NULL;
+*   Remove the sync status of timelapses, keograms, and star trails.
 
-* Image resync (optional)
+          UPDATE video SET sync_id = NULL;
+          UPDATE minivideo SET sync_id = NULL;
+          UPDATE keogram SET sync_id = NULL;
+          UPDATE startrail SET sync_id = NULL;
+          UPDATE startrailvideo SET sync_id = NULL;
+          UPDATE panoramavideo SET sync_id = NULL;
 
-        UPDATE image SET sync_id = NULL;
-        UPDATE panoramaimage SET sync_id = NULL;
+*   Image resync (optional)
 
-* Resync
+          UPDATE image SET sync_id = NULL;
+          UPDATE panoramaimage SET sync_id = NULL;
 
-        # exit sqlite
-        ./misc/upload_sync.py sync
+*   Resync
+
+          # exit sqlite
+          ./misc/upload_sync.py sync

@@ -1,9 +1,11 @@
 # Overview
+
 The Action API allows you to control the behavior of indi-allsky via HTTP POST requests.
 
 Most actions are asynchronous, therefore, when the HTTP request is finished, that does NOT mean the action has fully completed.  The action may require 1-3 minutes to complete.
 
 ## Data format
+
 Data must be posted in JSON format with the username and password attributes
 
 ```json
@@ -14,6 +16,7 @@ Data must be posted in JSON format with the username and password attributes
 ```
 
 ### curl example
+
 ```bash
 curl \
   --insecure \
@@ -25,6 +28,7 @@ curl \
 ```
 
 ## Endpoints
+
 | Endpoint | Description |
 | -------- | ----------- |
 | /indi-allsky/action/pause     | Pauses image capture |

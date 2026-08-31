@@ -1,12 +1,15 @@
 # Overview
+
 indi-allsky has the ability to produce a long term keogram, sometimes referred to a "year long keogram".
 
-The algorithm is agnostic to the length of the exposures and missing data is gracefully handled. 
+The algorithm is agnostic to the length of the exposures and missing data is gracefully handled.
 
 ## SyncAPI support
+
 The long term keogram data is included with the SyncAPI so it is available on the remote instance.
 
 ## Generating
+
 | Parameter | Usage |
 | --------- | ----- |
 | Start     | This is the starting point of the generated keogram |
@@ -16,8 +19,7 @@ The long term keogram data is included with the SyncAPI so it is available on th
 | Hour Offset | This can be used to shift the graph left or right.  The timestamps are UTC, but the date calculations are in the local timezone of the system.  If you use the SyncAPI, there can be an offset between these two.|
 
 ### MySQL/MariaDB
+
 On my longer running all sky cameras which used MariaDB, I noticed the Long Term Keogram Generator would fail with an exception of a filesystem being out of space.  My investigation indicates either SQLAlchemy or MariaDB might be using temporary space in the `/tmp` filesystem and if there is not enough space available in `/tmp` the generator would fail.
 
-```
-raise get_mysql_exception(#012mysql.connector.errors.DatabaseError: 3 (HY000): Error writing file '/tmp/#sql/fd=104' (Errcode: 28 "No space left on device")
-```
+    raise get_mysql_exception(#012mysql.connector.errors.DatabaseError: 3 (HY000): Error writing file '/tmp/#sql/fd=104' (Errcode: 28 "No space left on device")

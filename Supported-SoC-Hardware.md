@@ -1,4 +1,5 @@
 # Tested Hardware
+
 | Board               | Manufacturer            | CPU           | Distributions    | Notes |
 | ------------------- | ----------------------- | ------------- | ---------------- | ----- |
 | Raspberry Pi 4      | Raspberry Pi Foundation | Broadcom ARM  | Raspbian 10 & 11<br />Ubuntu Mate (20.04) | 32 and 64 bit modes work |
@@ -9,8 +10,9 @@
 | Orange Pi Zero 2    | OrangePi                | Allwinner ARM | Armbian 22.05    | |
 | Orange Pi PC Plus   | OrangePi                | Allwinner ARM | Armbian 22.05    | Required 2GB swapfile to build all python modules |
 
-* Note:  My previous notes about PlayerOne Astronomy was likely just due to a driver problem (regardless of the SoC).  https://github.com/indilib/indi-3rdparty/issues/591
+*   Note:  My previous notes about PlayerOne Astronomy was likely just due to a driver problem (regardless of the SoC).  https://github.com/indilib/indi-3rdparty/issues/591
 
 # DO NOT BUY
-* Geniatech SoCs
-    * The hardware looks decent, but the boards appear to have Android installed to the eMMC and it is extremely difficult to get the boards to boot to the TF Card slot.
+
+*   Geniatech SoCs
+    *   The hardware looks decent, but the boards appear to have Android installed to the eMMC and it is extremely difficult to get the boards to boot to the TF Card slot.

@@ -11,5 +11,4 @@
 | Camera Module 3 AF 75°  | 75°   | 4.74mm       | f/1.8       | 2.63mm                |              |              |
 | 64mp Hawkeye AF         | 84°   | 5.1mm        | f/1.8       | 2.83mm                |              |              |
 
-
 *Note: The manufacturer's stated FoV depends on the camera it is mounted.*

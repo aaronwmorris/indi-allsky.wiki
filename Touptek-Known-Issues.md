@@ -1,10 +1,11 @@
 # Touptek Camera Known Issues
 
 ## Altair Image corruption
+
 Altair cameras are known to start in an odd mode where the image is corrupted into 4 overlapping images with a black bar at the top.  This can affect other Touptek cameras, too.
 
-* https://github.com/aaronwmorris/indi-allsky/issues/1840
-* https://github.com/aaronwmorris/indi-allsky/discussions/2397
+*   https://github.com/aaronwmorris/indi-allsky/issues/1840
+*   https://github.com/aaronwmorris/indi-allsky/discussions/2397
 
 Setting the to RAW mode will correct this issue.
 
@@ -22,9 +23,11 @@ Setting the to RAW mode will correct this issue.
 ```
 
 ## Default resolution
+
 Touptek/Altair cameras usually start in a low resolution mode.  Additional config parameters are needed for higher resolutions.
 
 ### Touptek AE676c
+
 ```json
 {
     "PROPERTIES": {},
@@ -52,6 +55,7 @@ Touptek/Altair cameras usually start in a low resolution mode.  Additional confi
 ```
 
 ### Altair GPCAM3 678
+
 ```json
 {
     "PROPERTIES": {},
@@ -79,6 +83,7 @@ Touptek/Altair cameras usually start in a low resolution mode.  Additional confi
 ```
 
 ### Altair Hypercam 178C
+
 ```json
 {
     "PROPERTIES": {
@@ -100,7 +105,9 @@ Touptek/Altair cameras usually start in a low resolution mode.  Additional confi
     }
 }
 ```
+
 ### Altair 290C resolution
+
 ```json
 {
     "PROPERTIES": {},
@@ -120,6 +127,7 @@ Touptek/Altair cameras usually start in a low resolution mode.  Additional confi
 ```
 
 ### Altair 224C resolution
+
 ```json
 {
     "PROPERTIES": {},
