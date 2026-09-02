@@ -48,6 +48,9 @@ You may use the config.py utility to manipulate the configuration from the comma
 | ADU\_ROI             | \[]          | (array) Region of interest to calculate ADU (x1, y1, x2, y2) - Note: ROI calculated using bin 1 coordinates, scaled for bin value |
 | DETECT\_STARS        | true        | (bool) Enable star detection |
 | DETECT\_STARS\_THOLD  | 0.6         | (float) Star detection threshold |
+| DETECT\_STARS\_METHOD | template    | (str) Star detection method: template or sep |
+| DETECT\_STARS\_SEP\_THOLD | 5.0      | (float) SEP detection threshold, in sigma above the local background noise |
+| DETECT\_STARS\_SEP\_MAX\_RADIUS | 20  | (int) SEP maximum source semi-major axis in pixels, rejects blooming and artifacts |
 | DETECT\_METEORS      | false       | (bool) Enable meteor detection |
 | DETECT\_MASK         |             | (str) Image file to use for detection mask |
 | DETECT\_DRAW         | false       | (bool) Draw detected objects on original image |
