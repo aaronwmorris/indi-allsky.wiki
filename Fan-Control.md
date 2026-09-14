@@ -18,11 +18,13 @@ https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
 ## Testing Fans
 
-The following test script can be used to test your fan for proper wiring and operation:
+The following test command can be used to test your fan for proper wiring and operation:
 
-    source virtualenv/indi-allsky/bin/activate
+```bash
+indi-allsky-ctl test-devices fan
+```
 
-    ./misc/device_test.py fan
+*(Or from a git checkout: `source virtualenv/indi-allsky/bin/activate && ./misc/device_test.py fan`).*
 
 ## Fan - Standard
 

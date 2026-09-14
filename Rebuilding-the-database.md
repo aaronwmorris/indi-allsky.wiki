@@ -22,11 +22,15 @@ Another alternative is to run a `.dump`
 
     sqlite3 indi-allsky.sqlite "PRAGMA integrity_check;"
 
-## MySQL/MariaDB Integrity Check
+## MySQL/MariaDB Integrity Check & Table Optimization
 
-    sudo mysqlcheck -u root indi_allsky --analyze
+```bash
+sudo mysqlcheck -u root indi_allsky --analyze
+sudo mysqlcheck -u root indi_allsky --repair
 
-    sudo mysqlcheck -u root indi_allsky --repair
+# Reclaim unused table space via indi-allsky-ctl:
+sudo indi-allsky-ctl optimize-mysql
+```
 
 ## Rebuild
 
@@ -80,11 +84,13 @@ The import process will try to reimport all images, dark frames, timelapse video
 
 10. Recreate thumbnails
 
-         ./misc/create_thumbnails.py
+         sudo indi-allsky-ctl rebuild-thumbnails
+         # Or from git checkout: ./misc/create_thumbnails.py
 
 11. Import dark frames
 
-         ./misc/import_darks_frames.py
+         sudo indi-allsky-ctl import-darks
+         # Or from git checkout: ./misc/import_darks_frames.py
 
 12. Restart web services
 

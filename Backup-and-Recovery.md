@@ -20,13 +20,18 @@ Database backups can be automatically uploaded to a remote FTP/SFTP server using
 
 #### Manual Backup with Backup API
 
-    # Backup (backup API)
-    DB_BACKUP="backup_indi-allsky_sqlite_$(date +%Y%m%d_%H%M%S).sqlite"
-    sqlite3 "/var/lib/indi-allsky/indi-allsky.sqlite" ".backup $DB_BACKUP"
-    gzip "$DB_BACKUP"
+```bash
+# Via indi-allsky-ctl (Debian packages):
+sudo indi-allsky-ctl backup-db
 
-    # Restore (backup API)
-    gunzip -c backup_indi-allsky_sqlite_00000000.sqlite.gz > /var/lib/indi-allsky/indi-allsky.sqlite
+# Or manually via sqlite3:
+DB_BACKUP="backup_indi-allsky_sqlite_$(date +%Y%m%d_%H%M%S).sqlite"
+sqlite3 "/var/lib/indi-allsky/indi-allsky.sqlite" ".backup $DB_BACKUP"
+gzip "$DB_BACKUP"
+
+# Restore (backup API)
+gunzip -c backup_indi-allsky_sqlite_00000000.sqlite.gz > /var/lib/indi-allsky/indi-allsky.sqlite
+```
 
 *Note: You can backup the binary sqlite database file itself, but it is **NOT** portable between platforms (eg ARM -> Intel)*
 
@@ -108,7 +113,9 @@ Images and videos are normally located at `/var/www/html/allsky/images/`
 
          rsync -prv /var/www/html/allsky/images/. username@newallsky.local:/var/www/html/allsky/images/.
 
-10. Re-run `setup.sh` on the new system to fix any outstanding file permissions issues.
+10. Restore permissions on the new system:
+    *   **Debian packages**: `sudo indi-allsky-ctl fix-perms`
+    *   **Legacy `setup.sh`**: Re-run `./setup.sh` to fix any outstanding file permissions issues.
 
 11. If all is well, you should be able to view images in the Gallery, Image Viewer, and Timelapse views.
 
