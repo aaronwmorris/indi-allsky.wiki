@@ -28,7 +28,9 @@ The exposure from your camera should be at least 1.0s to ensure linearity of the
 
 The average ADU measurement \[Analog-to-Digital Unit] of the central part of the image is taken and a "raw magnitude" calculated using the following formula:
 
-    raw_magnitude = -log10(adu) * 2.5
+$$
+RawMagnitude = {-log\_{10}\left(adu\right)} \cdot 2.5
+$$
 
 This results in a negative relative magnitude which can be offset to determine absolute magnitude.
 
