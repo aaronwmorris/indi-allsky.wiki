@@ -1,28 +1,63 @@
-# Overview
+# Reset Configuration to Defaults
 
-Use these instructions if you want to revert all configurations to the defaults.
+Use these instructions to revert all camera configurations to their default initial values.
 
-1.  Stop indi-allsky
+***
 
-        systemctl --user stop indi-allsky
-        systemctl --user stop gunicorn-indi-allsky
+## Method 1: Debian Package Installations (`indi-allsky-ctl` — Recommended)
 
-2.  Activate the virtualenv
+On installations managed via the `.deb` package / APT repository, you can reset configuration directly:
 
-        source virtualenv/indi-allsky/bin/activate
+1.  **Stop services:**
+    ```bash
+    sudo systemctl stop indi-allsky.service gunicorn-indi-allsky.service
+    ```
 
-3.  Backup current config
+2.  *(Optional)* **Backup active configuration:**
+    ```bash
+    indi-allsky-ctl dump-config > indi_allsky_config_$(date +%Y%m%d_%H%M%S).json
+    ```
 
-        ./config.py dump > indi_allsky_config_$(date +%Y%m%d_%H%M%S).json
+3.  **Reset configuration to defaults:**
+    ```bash
+    sudo indi-allsky-ctl reset-config
+    ```
+    *(Direct CLI alternative without `indi-allsky-ctl`: `/var/lib/indi-allsky/venv/bin/python /usr/share/indi-allsky/config.py flush --force && /var/lib/indi-allsky/venv/bin/python /usr/share/indi-allsky/config.py bootstrap`)*
 
-4.  Flush all configs
+4.  **Restart services:**
+    ```bash
+    sudo systemctl start indi-allsky.service gunicorn-indi-allsky.service
+    ```
 
-        ./config.py flush
+***
 
-5.  Bootstrap a fresh config
+## Method 2: Git / Source Installations
 
-        ./config.py bootstrap
+1.  **Stop services:**
+    ```bash
+    systemctl --user stop indi-allsky
+    systemctl --user stop gunicorn-indi-allsky
+    ```
 
-6.  Restart the gunicorn service
+2.  **Activate the Python virtual environment:**
+    ```bash
+    cd indi-allsky
+    source virtualenv/indi-allsky/bin/activate
+    ```
 
-        systemctl --user restart gunicorn-indi-allsky
+3.  *(Optional)* **Backup active configuration:**
+    ```bash
+    ./config.py dump > indi_allsky_config_$(date +%Y%m%d_%H%M%S).json
+    ```
+
+4.  **Flush and bootstrap initial configuration:**
+    ```bash
+    ./config.py flush --force
+    ./config.py bootstrap
+    ```
+
+5.  **Restart services:**
+    ```bash
+    systemctl --user start gunicorn-indi-allsky
+    systemctl --user start indi-allsky
+    ```
