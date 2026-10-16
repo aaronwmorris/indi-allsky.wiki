@@ -68,12 +68,15 @@ File:  `/etc/indi-allsky/flask.json`
     *   https://github.com/aaronwmorris/indi-allsky/wiki/Database-conversion
 *   If you want to start from scratch, delete the existing migrations from the sqlite database and ensure the connection URL is updated in `/etc/indi-allsky/flask.json`
 
-          rm -f /var/lib/indi-allsky/migrations/versions/*.py
-          
-          # indi-allsky git folder
-          source virtualenv/indi-allsky/bin/activate
+> \[!NOTE]
+> On Debian package installations, invoke Flask and configuration commands using `/var/lib/indi-allsky/venv/bin/flask` and `/var/lib/indi-allsky/venv/bin/python /usr/lib/indi-allsky/config.py` rather than activating user virtual environments.
 
-          flask db revision --autogenerate
-          flask db upgrade head
-          
-          ./config.py bootstrap
+        rm -f /var/lib/indi-allsky/migrations/versions/*.py
+        
+        # indi-allsky git folder (source installations)
+        source virtualenv/indi-allsky/bin/activate
+
+        flask db revision --autogenerate
+        flask db upgrade head
+        
+        ./config.py bootstrap

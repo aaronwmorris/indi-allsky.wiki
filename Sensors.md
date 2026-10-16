@@ -14,11 +14,16 @@ https://github.com/aaronwmorris/indi-allsky/wiki/GPIO-Permissions
 
 ## Raspberry Pi 5 - RuntimeError: Cannot determine SOC peripheral base address
 
-    source virtualenv/indi-allsky/bin/activate
+> \[!IMPORTANT]
+> **Debian Package (`.deb`) Users**: Do **NOT** run `pip` or modify virtualenvs manually. The Debian package already bundles pre-compiled, compatible GPIO and `rpi.lgpio` drivers inside `/var/lib/indi-allsky/venv/`. Manual pip modifications will break the package virtual environment. The steps below apply **only** to manual git source checkouts.
 
-    pip uninstall RPi.GPIO rpi.lgpio
+```bash
+source virtualenv/indi-allsky/bin/activate
 
-    pip install --upgrade rpi.lgpio
+pip uninstall RPi.GPIO rpi.lgpio
+
+pip install --upgrade rpi.lgpio
+```
 
 ## Sensor Units
 
@@ -100,11 +105,13 @@ Default: `{name:s} - {label:s} - {probe:s}`
 
 ## Testing sensors
 
-There is a test script will will execute the same code that indi-allsky utilizes so you do not have to start the program to validate their behavior.
+There is a test command to validate sensor behavior:
 
-    source virtualenv/indi-allsky/bin/activate
+```bash
+indi-allsky-ctl test-sensors
+```
 
-    ./misc/sensor_test.py
+*(Or from a git checkout: `source virtualenv/indi-allsky/bin/activate && ./misc/sensor_test.py`).*
 
 ## Interfaces
 
