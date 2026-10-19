@@ -1,28 +1,58 @@
-# General
+# Purging Pre-Packaged INDI Repositories
 
-If you wish to manually compile indi, but you have already installed indi via Astroberry or other repository, you will need to uninstall the repository packages
+When compiling the INDI Library (`libindi`) and third-party driver suites (`indi-3rdparty`) directly from source, pre-existing binary packages installed via Astroberry, Launchpad PPAs, or external repositories must be purged. Failing to remove these packages causes header file discrepancies, library version collisions, and overwritten binaries during standard system updates.
 
-## Uninstall packages
+***
 
-    sudo apt-get remove indi-full libindi-data
+## 1. Uninstall Repository Packages
 
-    # cleanup orphaned packages
-    sudo apt-get autoremove
+Purge existing INDI packages and remove orphaned runtime dependencies:
 
-## Remove repo
+```bash
+sudo apt-get remove --purge -y \
+    indi-full \
+    indi-bin \
+    libindi-data \
+    libindi1 \
+    libindi-dev
 
-    # astroberry
-    sudo rm -i /etc/apt/sources.list.d/astroberry.list
+# Remove orphaned dependencies
+sudo apt-get autoremove --purge -y
+```
 
-    # indi PPA
-    sudo rm -i /etc/apt/sources.list.d/mutlaqja*.list
+***
 
-## Protecting Source-Built INDI from APT Overwrites
+## 2. Remove Third-Party Repository Sources
 
-After compiling and installing INDI from source, register your custom build with APT so package dependencies are satisfied and repository updates will not overwrite your compiled drivers:
+Remove the third-party APT source list configurations:
+
+```bash
+# Astroberry repository definitions
+sudo rm -f /etc/apt/sources.list.d/astroberry.list
+
+# Jasem Mutlaq INDI PPA repositories (Ubuntu / Debian derivatives)
+sudo rm -f /etc/apt/sources.list.d/mutlaqja*.list
+
+# Update package cache
+sudo apt-get update
+```
+
+***
+
+## 3. Protecting Source-Built INDI from APT Overwrite
+
+Following compilation and installation into `/usr` or `/usr/local`, register the custom build with APT. This informs the package manager that dependencies are satisfied and prevents `apt upgrade` from replacing source-built drivers with older repository binaries:
+
+### Debian Package (`.deb`) and System-wide Deployments
 
 ```bash
 sudo indi-allsky-ctl protect-source-indi
 ```
 
-See [`indi-allsky-ctl`](indi-allsky-ctl) for more driver and package management details.
+To verify the package hold status at any time:
+
+```bash
+sudo indi-allsky-ctl status-indi-hold
+```
+
+For comprehensive package management commands, refer to [`indi-allsky-ctl`](indi-allsky-ctl).

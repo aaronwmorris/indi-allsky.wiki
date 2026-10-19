@@ -1,147 +1,182 @@
-# General
+# Database Integrity Checking & Reconstruction
 
-## Integrity Check
+When filesystem corruption, hardware power interruptions, or migrations corrupt the database engine, `indi-allsky` provides tools to diagnose integrity, repair malformed structures, or reconstruct the database schema from disk assets.
 
-If the database has become corrupted, try to run an integrity check.  A common error for a corrupted database is `sqlite3.DatabaseError: database disk image is malformed`
+***
 
-    sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
+## 1. Integrity Verification & Low-Level Repair
 
-### Recover by dumping
+### SQLite Integrity Audit
 
-Another alternative is to run a `.dump`
-
-    cd /var/lib/indi-allsky
-
-    sqlite3 indi-allsky.sqlite ".dump" > recover_indi-allsky.sql
-
-    # move the corrupted files out of the way
-    mkdir bad_db
-    mv indi-allsky.sqlite* bad_db
-
-    cat recover_indi-allsky.sql | sqlite3 indi-allsky.sqlite
-
-    sqlite3 indi-allsky.sqlite "PRAGMA integrity_check;"
-
-## MySQL/MariaDB Integrity Check & Table Optimization
+Execute `PRAGMA integrity_check` directly against the database file:
 
 ```bash
-sudo mysqlcheck -u root indi_allsky --analyze
-sudo mysqlcheck -u root indi_allsky --repair
+sqlite3 /var/lib/indi-allsky/indi-allsky.sqlite "PRAGMA integrity_check;"
+```
 
-# Reclaim unused table space via indi-allsky-ctl:
+If the output is `ok`, the relational B-trees are physically sound. If errors appear (e.g. `database disk image is malformed`), proceed with SQL dump extraction.
+
+### SQLite Dump Recovery
+
+If the SQLite database exhibits structural errors, dumping surviving records into an ASCII SQL script often recovers all or most tabular data:
+
+```bash
+cd /var/lib/indi-allsky
+
+# Export salvageable SQL statements
+sqlite3 indi-allsky.sqlite ".dump" > /tmp/salvaged_indi-allsky.sql
+
+# Isolate corrupted database files
+sudo mkdir -p /var/lib/indi-allsky/corrupt_archive
+sudo mv indi-allsky.sqlite* /var/lib/indi-allsky/corrupt_archive/
+
+# Rebuild from SQL dump
+sqlite3 indi-allsky.sqlite < /tmp/salvaged_indi-allsky.sql
+
+# Verify physical structure of recovered database
+sqlite3 indi-allsky.sqlite "PRAGMA integrity_check;"
+
+# Fix filesystem permissions
+sudo indi-allsky-ctl fix-perms
+```
+
+### MySQL / MariaDB Table Check & Optimization
+
+```bash
+sudo mysqlcheck -u root -p indi-allsky --analyze
+sudo mysqlcheck -u root -p indi-allsky --repair
+
+# Reclaim allocated table space using indi-allsky-ctl
 sudo indi-allsky-ctl optimize-mysql
 ```
 
-## Rebuild
+***
 
-If the sqlite database becomes corrupted or you move the files to a new device, you can easily rebuild the sqlite DB.
+## 2. Clean Database Reconstruction from Filesystem Media
 
-The import process will try to reimport all images, dark frames, timelapse videos, and keograms.
+If database corruption is irreparable, or after migrating image folders to a new host, the database schema may be rebuilt from scratch and historical media indexed directly from disk.
 
-> \[!NOTE]
-> **Debian Package (`.deb`) Users**: On Debian package installations, manage services with `sudo systemctl stop indi-allsky gunicorn-indi-allsky.socket gunicorn-indi-allsky.service`. Execute database scripts using the package virtual environment (`/var/lib/indi-allsky/venv/bin/python`) without entering virtualenvs or git checkouts.
+### Step 1: Stop Services
 
-1.  Enter the indi-allsky git checkout folder
+#### Debian Package (`.deb`) Installations
 
-         cd indi-allsky
+```bash
+sudo systemctl stop indi-allsky.service gunicorn-indi-allsky.service
+```
 
-2.  Activate virtualenv
+#### Source / Git (`setup.sh`) Installations
 
-         source virtualenv/indi-allsky/bin/activate
+```bash
+# If using user-level systemd:
+systemctl --user stop indi-allsky gunicorn-indi-allsky
+# Or if using system-level services:
+sudo systemctl stop indi-allsky.service gunicorn-indi-allsky.service
+```
 
-3.  Stop services
+### Step 2: Purge Corrupted Database
 
-         systemctl --user stop indi-allsky
-         systemctl --user stop gunicorn-indi-allsky.socket
-         systemctl --user stop gunicorn-indi-allsky.service
+```bash
+sudo rm -f /var/lib/indi-allsky/indi-allsky.sqlite*
+```
 
-4.  Delete the old sqlite DB
+### Step 3: Initialize Schema & Default Configuration
 
-         rm -f /var/lib/indi-allsky/indi-allsky.sqlite
-         rm -f /var/lib/indi-allsky/indi-allsky.sqlite-shm
-         rm -f /var/lib/indi-allsky/indi-allsky.sqlite-wal
+#### Debian Package (`.deb`) Installations
 
-5.  Remove the previous alembic migrations
+```bash
+# Execute Alembic migrations to current head
+sudo -u indi-allsky /var/lib/indi-allsky/venv/bin/flask --app indi_allsky.wsgi:app db upgrade head
 
-         rm -f /var/lib/indi-allsky/migrations/versions/*.py
+# Bootstrap default camera configuration
+sudo indi-allsky-ctl reset-config
+```
 
-6.  Recreate the DB with alembic
+#### Source / Git (`setup.sh`) Installations
 
-         flask db revision --autogenerate
-         flask db upgrade head
+```bash
+source /var/lib/indi-allsky/virtualenv/bin/activate
+# Or from git checkout: source virtualenv/indi-allsky/bin/activate
 
-7.  Bootstrap the config in the DB
+flask --app indi_allsky.wsgi:app db upgrade head
+python ./config.py bootstrap
+```
 
-         ./config.py bootstrap
+### Step 4: Re-Index Existing Media Files
 
-8.  Find the camera driver name
-    This needs to be the driver name returned by INDI.  You may see multiple drivers listed here, pick the name of the camera.
-    *If you are using a libcamera type camera, the name should be something like `libcamera_imx477`*
-    *   Do not worry if you use the incorrect name.  You will just end up with two cameras in the web interface.  You can just restart this process again and use the correct name on the second run.
+Run the media ingestion routine to scan the image folder and generate database records for all existing images, timelapses, keograms, and star trails:
 
-               indi_getprop | grep DRIVER_NAME | awk -F= '{print $2}'
+#### Debian Package (`.deb`) Installations
 
-9.  Import images and videos
+```bash
+sudo -u indi-allsky /var/lib/indi-allsky/venv/bin/python /usr/share/indi-allsky/allsky.py dbImportImages
+```
 
-         ./allsky.py dbImportImages
+#### Source / Git (`setup.sh`) Installations
 
-10. Recreate thumbnails
+```bash
+python ./allsky.py dbImportImages
+```
 
-         sudo indi-allsky-ctl rebuild-thumbnails
-         # Or from git checkout: ./misc/create_thumbnails.py
+*Prompt: Enter the camera name when requested (e.g., `ZWO CCD ASI290MM` or `libcamera_imx477`).*
 
-11. Import dark frames
+### Step 5: Regenerate Thumbnails and Re-Import Calibration Darks
 
-         sudo indi-allsky-ctl import-darks
-         # Or from git checkout: ./misc/import_darks_frames.py
+#### Debian Package (`.deb`) Installations
 
-12. Restart web services
+```bash
+# Regenerate missing thumbnails
+sudo indi-allsky-ctl rebuild-thumbnails
 
-         systemctl --user start gunicorn-indi-allsky.socket
+# Re-import dark frames and bad pixel maps from disk
+sudo indi-allsky-ctl import-darks
+```
 
-13. If you need to create users, use this wiki guide:  https://github.com/aaronwmorris/indi-allsky/wiki/Web-Interface-Password
+#### Source / Git (`setup.sh`) Installations
 
-## Extracting an old configuration from a backup
+```bash
+python ./misc/create_thumbnails.py
+python ./misc/import_darks_frames.py
+```
 
-If you need to pull a config file from an old backup, you can use the following steps.
+### Step 6: Restart Services
 
-1.  Find the backup you want to restore in `/var/lib/indi-allsky/backup/`
+```bash
+# Debian Package:
+sudo systemctl start gunicorn-indi-allsky.service indi-allsky.service
 
-2.  Restore the database to a temporary file
+# Source / Git Checkout:
+systemctl --user start gunicorn-indi-allsky indi-allsky
+```
 
-         gunzip -c backup_00000000_0000000.sql.gz | sqlite3 /tmp/restore_indi-allsky.sqlite
+***
 
-3.  Identify a version (by id) you wish to extract
+## 3. Extracting and Restoring Configuration from Backup
 
-         sqlite3 /tmp/restore_indi-allsky.sqlite -header -table "SELECT id,level,note FROM config ORDER BY createDate DESC;"
+Database backups created via `indi-allsky-ctl backup-db` (or scheduled maintenance) reside in `/var/lib/indi-allsky/backup/`.
 
-4.  Extract the config (replace ##### with id number)
+### Inspect and Extract Archived Configuration
 
-         sqlite3 /tmp/restore_indi-allsky.sqlite "SELECT data FROM config WHERE id=#####;" | json_pp > /tmp/extracted_config.json
-         cat /tmp/extracted_config.json
+```bash
+# Uncompress backup to a temporary database
+gunzip -c /var/lib/indi-allsky/backup/backup_YYYYMMDD_HHMMSS.sql.gz | sqlite3 /tmp/restore_temp.sqlite
 
-5.  The config is available at `/tmp/extracted_config.json`
+# List configuration revisions stored in backup
+sqlite3 /tmp/restore_temp.sqlite -header -table "SELECT id, level, note, createDate FROM config ORDER BY createDate DESC;"
 
-## Restoring an extracted config into the current indi-allsky database
+# Extract configuration JSON for a target ID (e.g. ID 5)
+sqlite3 /tmp/restore_temp.sqlite "SELECT data FROM config WHERE id=5;" | jq . > /tmp/extracted_config.json
+```
 
-You may even restore a config into your current database.  WARNING: This will overwrite all of your existing settings.  The current config is still in the database and you have the option to revert the config.
+### Apply Extracted Configuration to Active System
 
-*   Restore a config
+#### Debian Package (`.deb`) Installations
 
-          source virtualenv/indi-allsky/bin/activate
-          
-          ./config.py load --config /tmp/extracted_config.json --force
+```bash
+sudo indi-allsky-ctl config load --config /tmp/extracted_config.json --force
+```
 
-### Revert a configuration
+#### Source / Git (`setup.sh`) Installations
 
-If you want to revert to an older configuration in the existing database, follow these steps
-
-1.  Identify the config version you wish to restore
-
-         source virtualenv/indi-allsky/bin/activate
-         
-         ./config.py list
-
-2.  Revert the config (replace ##### with the id)
-
-         ./config.py --id ##### revert
+```bash
+python ./config.py load --config /tmp/extracted_config.json --force
+```

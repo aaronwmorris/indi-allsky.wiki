@@ -1,82 +1,97 @@
-## Install
+# MySQL & MariaDB Configuration
 
-    sudo apt-get install mariadb-server
+While SQLite is the default database for `indi-allsky`, MySQL or MariaDB may be utilized for multi-camera deployments, network-attached clusters, or dedicated remote web portal servers.
 
-## Create database
+***
 
-    # assuming no password connecting to root from localhost
-    sudo mysql -u root
+## 1. Installation
 
-    CREATE DATABASE indi_allsky
-      CHARACTER SET utf8mb4
-      COLLATE utf8mb4_unicode_ci;
+Install MariaDB server on Debian, Ubuntu, or Raspberry Pi OS:
 
-## Create user
+```bash
+sudo apt-get install -y mariadb-server
+```
 
-    # no ssl
-    GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'localhost' IDENTIFIED BY 'password';
+***
 
-    # ssl
-    GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'%' IDENTIFIED BY 'password' REQUIRE SSL;
+## 2. Database & User Provisioning
 
-    FLUSH PRIVILEGES;
+Connect to the MariaDB CLI as root:
 
-## Connection strings
+```bash
+sudo mysql -u root
+```
 
-File:  `/etc/indi-allsky/flask.json`
+Create the dedicated `indi_allsky` database with full UTF-8 Unicode character support:
 
-### mysqlconnector (recommended)
+```sql
+CREATE DATABASE indi_allsky
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+```
 
-    # socket
-    "SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:password@/indi_allsky?charset=utf8mb4&collation=utf8mb4_unicode_ci&unix_socket=/var/run/mysqld/mysqld.sock",
+Create the service user and grant privileges:
 
-    # TCP no ssl
-    "SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:password@localhost:3306/indi_allsky?charset=utf8mb4&collation=utf8mb4_unicode_ci",
+```sql
+-- For local Unix socket or localhost connections
+GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'localhost' IDENTIFIED BY 'your_password';
 
-    # TCP with ssl
-    "SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:password@hostname:3306/indi_allsky?charset=utf8mb4&collation=utf8mb4_unicode_ci&ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity",
+-- For remote TCP connections requiring SSL
+GRANT ALL PRIVILEGES ON indi_allsky.* TO 'indi_allsky_own'@'%' IDENTIFIED BY 'your_password' REQUIRE SSL;
 
-*August 2023: mysql-connector changed the default collation to utf8mb4\_0900\_ai\_ci which is not available in MariaDB.  Update your DB URI to include the new charset and collation.*
+FLUSH PRIVILEGES;
+EXIT;
+```
 
-### PyMySQL
+***
 
-    # socket
-    "SQLALCHEMY_DATABASE_URI": "mysql+pymysql://indi_allsky_own:password@/indi_allsky?charset=utf8mb4&unix_socket=/var/run/mysqld/mysqld.sock",
+## 3. Connection Strings (`flask.json`)
 
-    # TCP no ssl
-    "SQLALCHEMY_DATABASE_URI": "mysql+pymysql://indi_allsky_own:password@localhost:3306/indi_allsky?charset=utf8mb4",
+Configure `SQLALCHEMY_DATABASE_URI` in `/etc/indi-allsky/flask.json`:
 
-    # TCP with ssl
-    "SQLALCHEMY_DATABASE_URI": "mysql+pymysql://indi_allsky_own:password@hostname:3306/indi_allsky?charset=utf8mb4&ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity=false",
+### Local Unix Domain Socket (Recommended for Local MariaDB)
 
-## DB tuning (optional)
+```json
+"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:your_password@/indi_allsky?charset=utf8mb4&collation=utf8mb4_unicode_ci&unix_socket=/var/run/mysqld/mysqld.sock"
+```
 
-*   File: /etc/mysql/mariadb.conf.d/50-server.cnf
+### Localhost TCP
 
-<!---->
+```json
+"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:your_password@localhost:3306/indi_allsky?charset=utf8mb4&collation=utf8mb4_unicode_ci"
+```
 
-    [mysqld]
-    ...
-    innodb_file_per_table = 1
-    lower_case_table_name = 0
-    innodb_flush_log_at_trx_commit = 0
-    ...
+### Remote Host with SSL
 
-## Database setup
-
-*   If you have existing configuration in a sqlite database, you can follow these instructions to convert
-    *   https://github.com/aaronwmorris/indi-allsky/wiki/Database-conversion
-*   If you want to start from scratch, delete the existing migrations from the sqlite database and ensure the connection URL is updated in `/etc/indi-allsky/flask.json`
+```json
+"SQLALCHEMY_DATABASE_URI": "mysql+mysqlconnector://indi_allsky_own:your_password@db.example.com:3306/indi_allsky?charset=utf8mb4&collation=utf8mb4_unicode_ci&ssl_ca=/etc/ssl/certs/ca-certificates.crt&ssl_verify_identity"
+```
 
 > \[!NOTE]
-> On Debian package installations, invoke Flask and configuration commands using `/var/lib/indi-allsky/venv/bin/flask` and `/var/lib/indi-allsky/venv/bin/python /usr/lib/indi-allsky/config.py` rather than activating user virtual environments.
+> MariaDB uses `utf8mb4_unicode_ci`. Specifying both `charset=utf8mb4` and `collation=utf8mb4_unicode_ci` ensures compatibility across modern versions of `mysql-connector-python`.
 
-        rm -f /var/lib/indi-allsky/migrations/versions/*.py
-        
-        # indi-allsky git folder (source installations)
-        source virtualenv/indi-allsky/bin/activate
+***
 
-        flask db revision --autogenerate
-        flask db upgrade head
-        
-        ./config.py bootstrap
+## 4. Server Engine Tuning
+
+For performance optimization under high frame rates, edit `/etc/mysql/mariadb.conf.d/50-server.cnf`:
+
+```ini
+[mysqld]
+innodb_file_per_table = 1
+innodb_flush_log_at_trx_commit = 2
+innodb_buffer_pool_size = 512M
+tmpdir = /var/tmp
+```
+
+Restart MariaDB:
+
+```bash
+sudo systemctl restart mariadb
+```
+
+***
+
+## 5. Converting Existing SQLite Data
+
+To migrate existing media history and camera parameters from SQLite into MariaDB, follow the [Database Conversion](Database-conversion) guide.
