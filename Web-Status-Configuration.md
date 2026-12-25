@@ -83,7 +83,7 @@ This is the default template
 
 ## Image Variables
 
-These values are populated from image data.  Will only be populated if the capture process is running within the last 15 minute.
+These values are populated from image data only when an image has been captured within the last 15 minutes.
 
 | Name           | Type         | Add Date   | Info |
 | -------------- | ------------ | ---------- | ---- |
