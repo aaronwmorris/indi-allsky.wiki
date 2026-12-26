@@ -218,6 +218,8 @@ OpenCV only supports ASCII characters and limited internal fonts.  Pillow is muc
 | dew\_heater\_status | str       | May 2024   | Dew Heater Status |
 | fan\_status     | str          | June 2024  | Fan Status |
 | wind\_dir       | str          | June 2024  | Wind direction |
+| rain\_rate      | float        | Oct 2026   | Rain rate (mm/hr) |
+| rain\_24h       | float        | Oct 2026   | Rainfall in last 24 hours (mm) |
 | camera\_sqm\_raw\_mag | float    | Feb 2026   | Camera SQM Raw Magnitude |
 | sensor\_user\_0  | float        | May 2024   | Camera Temperature |
 | sensor\_user\_1  | float        | May 2024   | Dew Heater Duty Cycle |
